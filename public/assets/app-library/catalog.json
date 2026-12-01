@@ -6481,7 +6481,7 @@
       "userbase": null,
       "financial_status": "No verified app-level revenue found in this pass; see separately scoped organization figures.",
       "research_status": "curated_organisation_draft",
-      "description": "A prayer-list organiser designed to help people remember requests and make time to pray.",
+      "description": "A prayer-list organizer designed to help people remember requests and make time to pray.",
       "target_audience": {
         "text": "People seeking to organize personal prayer requests and reminders.",
         "basis": "Editorial summary of the exact-bundle publisher App Store description; not measured demographics or independent feature testing",
@@ -7219,7 +7219,7 @@
       "userbase": null,
       "financial_status": "No verified app-level revenue found in this pass; see separately scoped organization figures.",
       "research_status": "curated_organisation_draft",
-      "description": "A prayer organiser from 24-7 Prayer.",
+      "description": "A prayer organizer from 24-7 Prayer.",
       "target_audience": {
         "text": "People organizing prayer needs and making space for personal prayer.",
         "basis": "Editorial summary of App Store listing and recorded capture context; not measured demographics",
@@ -7998,7 +7998,7 @@
       "userbase": null,
       "financial_status": "No verified app-level revenue found in this pass; see separately scoped organization figures.",
       "research_status": "curated_organisation_draft",
-      "description": "A prayer organiser for personal requests and shared ministry prayer information.",
+      "description": "A prayer organizer for personal requests and shared ministry prayer information.",
       "target_audience": {
         "text": "Individuals, churches and ministries organizing regular prayer.",
         "basis": "Editorial summary of App Store listing and recorded capture context; not measured demographics",
@@ -9190,7 +9190,7 @@
       "app_store_seller": "24-7 Prayer",
       "website": "https://www.24-7prayer.com/resource/inner-room/",
       "research_status": "curated_draft",
-      "description": "Prayer movement producing Lectio 365 devotionals and the Inner Room prayer organiser.",
+      "description": "Prayer movement producing Lectio 365 devotionals and the Inner Room prayer organizer.",
       "target_audience": {
         "text": "People seeking daily guided prayer; churches and prayer communities.",
         "basis": "Editorial summary of the linked publisher description; not a demographic measurement",
@@ -9285,7 +9285,8 @@
         "https://apps.apple.com/us/app/ai-jesus-bible-chat/id6739205160?uo=4"
       ],
       "slug": "aghdas-yilmaz",
-      "url": "/organizations/aghdas-yilmaz/"
+      "url": "/organizations/aghdas-yilmaz/",
+      "seller_type": "individual"
     },
     {
       "id": "C006",
@@ -9660,7 +9661,8 @@
         "https://apps.apple.com/us/app/talk-with-jesus-ai-bible-app/id6740727996?uo=4"
       ],
       "slug": "burak-can-ozdemir",
-      "url": "/organizations/burak-can-ozdemir/"
+      "url": "/organizations/burak-can-ozdemir/",
+      "seller_type": "individual"
     },
     {
       "id": "C018",
@@ -9941,7 +9943,8 @@
         "https://apps.apple.com/us/app/selah-bible-compass/id6748179918?uo=4"
       ],
       "slug": "cornel-zlibut",
-      "url": "/organizations/cornel-zlibut/"
+      "url": "/organizations/cornel-zlibut/",
+      "seller_type": "individual"
     },
     {
       "id": "C028",
@@ -10299,7 +10302,8 @@
         "https://apps.apple.com/us/app/orthodoxy-prayers-bible/id6476573435?uo=4"
       ],
       "slug": "evgenii-statnikov",
-      "url": "/organizations/evgenii-statnikov/"
+      "url": "/organizations/evgenii-statnikov/",
+      "seller_type": "individual"
     },
     {
       "id": "C040",
@@ -10347,7 +10351,8 @@
         "https://apps.apple.com/us/app/amen-bible-chat/id6744241928?uo=4"
       ],
       "slug": "ezra-maslaton",
-      "url": "/organizations/ezra-maslaton/"
+      "url": "/organizations/ezra-maslaton/",
+      "seller_type": "individual"
     },
     {
       "id": "C042",
@@ -11176,7 +11181,8 @@
         "https://apps.apple.com/us/app/die-bibel-app-f%C3%BCr-jeden-tag/id6473636923?uo=4"
       ],
       "slug": "pavel-vinnik",
-      "url": "/organizations/pavel-vinnik/"
+      "url": "/organizations/pavel-vinnik/",
+      "seller_type": "individual"
     },
     {
       "id": "C070",
@@ -11436,7 +11442,8 @@
         "https://apps.apple.com/us/app/unveiled-bible-word-study/id6787166446?uo=4"
       ],
       "slug": "samuel-oginni",
-      "url": "/organizations/samuel-oginni/"
+      "url": "/organizations/samuel-oginni/",
+      "seller_type": "individual"
     },
     {
       "id": "C079",
@@ -11583,7 +11590,8 @@
         "https://apps.apple.com/us/app/audibible-audio-bible-app/id6470448854?uo=4"
       ],
       "slug": "stephane-montlouis-calixte",
-      "url": "/organizations/stephane-montlouis-calixte/"
+      "url": "/organizations/stephane-montlouis-calixte/",
+      "seller_type": "individual"
     },
     {
       "id": "C085",
@@ -12151,7 +12159,8 @@
         "https://apps.apple.com/us/app/bible-shorts-watch-study/id6795921981?uo=4"
       ],
       "slug": "publisher-c104",
-      "url": "/organizations/publisher-c104/"
+      "url": "/organizations/publisher-c104/",
+      "seller_type": "individual"
     },
     {
       "id": "P001",
@@ -17204,7 +17213,7 @@
       "captured": "2026-10-25",
       "version": "1.0.9",
       "screen_name": "Optional prayer guide",
-      "caption": "Inner Room introduces its prayer organiser through a dismissible welcome sheet.",
+      "caption": "Inner Room introduces its prayer organizer through a dismissible welcome sheet.",
       "screen_type": "Onboarding",
       "tags": [],
       "components": [
@@ -29280,7 +29289,7 @@
       "captured": "2026-10-11",
       "version": null,
       "screen_name": "About and settings menu",
-      "caption": "Lectio 365 groups help, organisational information, settings and support actions.",
+      "caption": "Lectio 365 groups help, organizational information, settings and support actions.",
       "screen_type": "Settings",
       "tags": [],
       "components": [
@@ -43464,7 +43473,7 @@
       "flow_id": null,
       "flow_order": null,
       "article_slugs": [],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "Bible Study Tools; Continue to app; Search; Today’s Reading; READ the BIBLE; Advertisement; Ein Abend voller Abenteuer; Jetzt Tickets sichern; Tickets in Ihrer Stadt; Highlight Concerts GmbH; Öffnen; Romans 5:8; Show Verse of the Day; Home; Bible; Study; Tools; Plans",
       "checked": "2026-10-25",
       "screen_type_detail": "Home",
@@ -43512,7 +43521,7 @@
       "article_slugs": [
         "numbers-headings-and-notes"
       ],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "NIV; Mark 4; 31–41; That day when evening came, he said to his disciples, Let us go over to the other side.; Home; Bible; Study; Tools; Plans",
       "checked": "2026-10-25",
       "screen_type_detail": "Bible reader",
@@ -43557,7 +43566,7 @@
       "article_slugs": [
         "highlights-and-notes"
       ],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "NIV; Mark 4; Highlight; Bookmark; Add Note; Copy; Share; Ask Siri; Home; Bible; Study; Tools; Plans",
       "checked": "2026-10-25",
       "screen_type_detail": "Bible reader",
@@ -43605,7 +43614,7 @@
         "highlights-and-notes",
         "first-use"
       ],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "Bible Study Tools; Enjoy learning and connecting with the Bible like never before; Sign in with Apple; Sign in; or; Sign in with Email; Email; Password; Sign In; Forgot Password?; Create Account",
       "checked": "2026-10-25",
       "screen_type_detail": "Account",
@@ -43651,7 +43660,7 @@
       "article_slugs": [
         "how-much-text"
       ],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "NIV; Mark 4; Settings; Aa; Font; San Francisco",
       "checked": "2026-10-25",
       "screen_type_detail": "Settings",
@@ -43696,7 +43705,7 @@
         "first-use",
         "prayer"
       ],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "Skip; PRAYER; Hey, start with daily guided prayer of fresh scripture meditation to guide you into connection with God.",
       "checked": "2026-10-25",
       "screen_type_detail": "Onboarding",
@@ -43737,7 +43746,7 @@
       "article_slugs": [
         "first-use"
       ],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "WELCOME; Your journey starts here; SIGN UP/LOG IN; CONTINUE AS GUEST; Limited features available",
       "checked": "2026-10-25",
       "screen_type_detail": "Onboarding",
@@ -43780,7 +43789,7 @@
       "article_slugs": [
         "notifications"
       ],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "NEVER MISS THE ACTION -; Would you like us to notify you when live services and new Daily Guided Prayers are available?; REMIND ME LATER; YES PLEASE",
       "checked": "2026-10-25",
       "screen_type_detail": "Permissions",
@@ -43825,7 +43834,7 @@
       "article_slugs": [
         "giving"
       ],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "BROWSE CATEGORIES; THE STORY OF GOD; DAILY GUIDED PRAYER; MUSIC; MESSAGES; Give; Monthly Experiences; Playlists; About Churchome; Share App; Give Feedback; Privacy Policy; Terms & Conditions",
       "checked": "2026-10-25",
       "screen_type_detail": "Browse",
@@ -43872,7 +43881,7 @@
       "article_slugs": [
         "giving"
       ],
-      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now catalogued as The Story of God where applicable.",
+      "context": "Single retained capture; no personal input, transaction confirmation or verified outcome. Churchome is the visible historical branding of the app now cataloged as The Story of God where applicable.",
       "text": "churchome; THE CHURCHOME APP IS FREE TO ALL THANKS TO THE GENEROSITY OF PEOPLE LIKE YOU.; Gift Amount; $100.00; Give with PushPay; Give with Apple Pay; Give with PayPal; Recurring Giving; You are currently logged in as a guest.; Sign in to get the full Churchome experience.; Home; Bible; Search; Pastor Chat; More",
       "checked": "2026-10-25",
       "screen_type_detail": "Giving",
@@ -46432,7 +46441,7 @@
       "flow_id": null,
       "flow_order": null,
       "article_slugs": [],
-      "context": "Publisher promotional language; no behavioural or spiritual outcome is verified.",
+      "context": "Publisher promotional language; no behavioral or spiritual outcome is verified.",
       "text": "Get Addicted to the Bible Instead; The Bible app that keeps you coming back; No payment due now; Continue; Terms; Privacy; Already Subscribed? Restore Purchases",
       "checked": "2026-10-25",
       "screen_type_detail": "Subscription",
@@ -72799,7 +72808,7 @@
       "captured": "2026-10-27",
       "version": "6.21.1",
       "screen_name": "Notifications disabled at OS level",
-      "caption": "The screen states that notifications are disabled and links to iOS Settings. A General category toggle still appears on but greyed out, separating the in-app preference from OS permission.",
+      "caption": "The screen states that notifications are disabled and links to iOS Settings. A General category toggle still appears on but grayed out, separating the in-app preference from OS permission.",
       "screen_type": "Settings",
       "tags": [
         "Reminders"
@@ -74121,7 +74130,7 @@
       "captured": "2026-10-27",
       "version": "4.5.9",
       "screen_name": "Global notification overrides",
-      "caption": "Global Email and Push notifications are off, with a note that push must be turned on in system settings and that global settings override the choices below. Novena starting reminders for email and push appear on but greyed. A time zone row follows.",
+      "caption": "Global Email and Push notifications are off, with a note that push must be turned on in system settings and that global settings override the choices below. Novena starting reminders for email and push appear on but grayed. A time zone row follows.",
       "screen_type": "Settings",
       "tags": [
         "Reminders",
@@ -89141,7 +89150,7 @@
       "captured": "2026-10-28",
       "version": null,
       "screen_name": "Challenge collection with join count",
-      "caption": "The 'Stay Prayed Up!' collection lists guides Ferdinand Habsburg and Jonathan Roumie, says to join Habsburg in German or Mark Wahlberg and Jonathan Roumie in English, and shows '1320 beigetreten'. Day 1 'Lauf den Lauf!' (6 min) is playable; later days appear greyed out below a 'Reihe starten' button.",
+      "caption": "The 'Stay Prayed Up!' collection lists guides Ferdinand Habsburg and Jonathan Roumie, says to join Habsburg in German or Mark Wahlberg and Jonathan Roumie in English, and shows '1320 beigetreten'. Day 1 'Lauf den Lauf!' (6 min) is playable; later days appear grayed out below a 'Reihe starten' button.",
       "screen_type": "Content detail",
       "tags": [
         "Community",
@@ -119499,7 +119508,7 @@
       "captured": "2026-10-30",
       "version": null,
       "screen_name": "Sower badge page",
-      "caption": "Tapping Sower opens a badge page with a greyed 2026 Sower badge, the instruction \"Give a Recurring Gift\" and a Milestones line for 2026 (January 1 – December 31). The badge is earned by monthly giving.",
+      "caption": "Tapping Sower opens a badge page with a grayed 2026 Sower badge, the instruction \"Give a Recurring Gift\" and a Milestones line for 2026 (January 1 – December 31). The badge is earned by monthly giving.",
       "screen_type": "Progress",
       "tags": [
         "Donation",
@@ -125594,7 +125603,7 @@
       "captured": "2026-10-31",
       "version": null,
       "screen_name": "Prayer claimed",
-      "caption": "After Claim, Daily Prayer is greyed out with a tick.",
+      "caption": "After Claim, Daily Prayer is grayed out with a tick.",
       "screen_type": "Home",
       "tags": [
         "Progress",

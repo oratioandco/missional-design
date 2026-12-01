@@ -80,3 +80,11 @@
 .cmp-legend .cmp-mark svg,.cmp-cell .cmp-mark svg,.cmp-tally .cmp-mark svg,.cmp-also .cmp-mark svg{width:15px;height:15px}
 .cmp-mark.is-good{background:var(--paper-lo)}.cmp-mark.is-concern{background:var(--ink);color:var(--paper-hi)}.cmp-mark.is-mixed{background:linear-gradient(90deg,var(--ink) 50%,var(--paper-lo) 50%)}.cmp-mark.is-mixed svg{mix-blend-mode:difference;color:#fff}.cmp-mark.is-plain{border-style:dashed;border-color:var(--muted)}
 .cmp-cell{align-items:center}
+/* Annotated examples on app profiles (launch review B4, 1 Dec 2026) */
+.lib-example-list{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px 28px}
+.lib-example-list li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:start;padding-top:14px;border-top:1px solid var(--rule)}
+.lib-example-thumb img{display:block;width:72px;height:144px;object-fit:cover;object-position:top;border:1px solid var(--rule);border-radius:8px;background:var(--paper-lo)}
+.lib-example-title{font-family:var(--serif);font-size:18px;line-height:1.25;color:var(--ink)}
+.lib-example-list .lib-note{margin:6px 0 0}
+.lib-example-patterns{font-size:14px;color:var(--muted);margin:6px 0 0}
+.lib-screen-examples{margin-bottom:8px}

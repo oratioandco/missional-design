@@ -10,7 +10,7 @@
     e.preventDefault();
     var type = f.elements.type.value, msg = f.elements.message.value.trim(), pg = f.elements.page.value.trim(), name = f.elements.name.value.trim();
     if (!msg) { f.elements.message.focus(); return; }
-    var subject = '[Bible & Faith Patterns] ' + type + (pg ? ' · ' + pg.replace('https://missional.design', '') : '');
+    var subject = '[Missional by Design] ' + type + (pg ? ' · ' + pg.replace('https://missional.design', '') : '');
     var body = msg + '\n\n---\nType: ' + type + (pg ? '\nPage: ' + pg : '') + (name ? '\nFrom: ' + name : '');
     location.href = 'mailto:' + to() + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
     document.getElementById('feedback-sent').hidden = false;

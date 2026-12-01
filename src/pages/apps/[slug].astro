@@ -8,12 +8,12 @@ import AppStoreGallery from '../../components/library/AppStoreGallery.astro';
 import AppCaptureGallery from '../../components/library/AppCaptureGallery.astro';
 import AppCommercialFacts from '../../components/library/AppCommercialFacts.astro';
 import Layout from '../../layouts/LibraryLayout.astro';
-import {apps,screensFor,organisationFor,flows,dateLabel,articleTitle,patternInfo} from '../../lib/app-library';
+import {apps,screensFor,organisationFor,flows,dateLabel,articleTitle,patternInfo,isIndividual,sellerName,appTitle,examplesForApp} from '../../lib/app-library';
 export function getStaticPaths(){return apps.map(app=>({params:{slug:app.slug},props:{app}}));}
-const {app:a}=Astro.props;const org=organisationFor(a.organisation_id);const shots=screensFor(a.id);const sequences=flows.filter(f=>f.app_id===a.id);const articles=[...new Set(shots.flatMap(s=>s.article_slugs))];
+const {app:a}=Astro.props;const org=organisationFor(a.organisation_id);const individual=isIndividual(org);const examples=examplesForApp(a);const shots=screensFor(a.id);const sequences=flows.filter(f=>f.app_id===a.id);const articles=[...new Set(shots.flatMap(s=>s.article_slugs))];
 const previewShots=[];const previewTypes=new Set();for(const shot of shots){if(!previewTypes.has(shot.screen_type)){previewShots.push(shot);previewTypes.add(shot.screen_type);}if(previewShots.length===3)break;}
 ---
-<Layout title={a.name} description={a.description} active="apps" indexable compactNav>
+<Layout title={appTitle(a)} description={a.description} active="apps" indexable compactNav>
  <article class="lib-app-profile">
  <span hidden data-pagefind-meta="record_id">{'app:'+a.id}</span><span hidden data-pagefind-filter="kind">app</span>
  <div class="lib-maker-overview"><header class="lib-maker-intro">
@@ -21,18 +21,19 @@ const previewShots=[];const previewTypes=new Set();for(const shot of shots){if(!
   <div class="lib-app-heading"><AppIcon app={a} size={64} priority/><h1 data-pagefind-meta="title">{a.name}</h1></div>
   <p class="lib-maker-description" data-pagefind-meta="description">{a.description}</p>
   <p class="lib-maker-audience"><strong>For</strong> {a.target_audience.text}</p>
-  <p class="profile-publisher">By <a href={org.url}>{org.name}</a></p><p class="profile-links"><a href={a.app_store_url} target="_blank" rel="noreferrer">App Store</a>{a.website&&<a href={a.website} target="_blank" rel="noreferrer">Official website</a>}<a href={a.target_audience.source_url} target="_blank" rel="noreferrer">Audience source</a></p>
+  <p class="profile-publisher">{individual?<>By {sellerName(org)}{' '}<span class="lib-muted">(App Store seller)</span></>:<>By <a href={org.url}>{org.name}</a></>}</p><p class="profile-links"><a href={a.app_store_url} target="_blank" rel="noreferrer">App Store</a>{a.website&&<a href={a.website} target="_blank" rel="noreferrer">Official website</a>}<a href={a.target_audience.source_url} target="_blank" rel="noreferrer">Audience source</a></p>
   <dl class="profile-facts-row"><div><dt>Platform</dt><dd>{a.platform}</dd></div><div><dt>Category</dt><dd>{a.category}</dd></div><div><dt>First release</dt><dd>{dateLabel(a.first_store_release)}</dd></div><div><dt>Store ratings</dt><dd>{a.store_rating.count.toLocaleString('en-GB')} ({a.store_rating.country.toUpperCase()})</dd></div><div><dt>Research captures</dt><dd>{shots.length||'None yet'}</dd></div></dl>
  </header>
  <div class="lib-profile-filmstrip" aria-label="Research screenshot preview">{previewShots.map(s=><a href={s.url}><img src={s.image} width="1320" height="2868" alt={s.screen_name} loading="eager"/></a>)}{!shots.length&&<p>Research capture pending. <a href="#app-store">View publisher images</a>.</p>}</div></div>
- <nav class="profile-jump" aria-label="On this app profile"><a href="#assessment">Design review</a><a href="#research-captures">Screens ({shots.length})</a><a href="#ingredients">Features</a><a href="#cost-access">Cost &amp; access</a><a href={contextData.apps.some(x=>x.app_id===a.id)?'#wider-context':'#user-response'}>What others say</a>{articles.length>0&&<a href="#related-patterns">Related patterns</a>}</nav>
+ <nav class="profile-jump" aria-label="On this app profile"><a href="#assessment">Design review</a>{examples.length>0&&<a href="#annotated-examples">Annotated examples ({examples.length})</a>}<a href="#research-captures">Screens ({shots.length})</a><a href="#ingredients">Features</a><a href="#cost-access">Cost &amp; access</a><a href={contextData.apps.some(x=>x.app_id===a.id)?'#wider-context':'#user-response'}>What others say</a>{articles.length>0&&<a href="#related-patterns">Related patterns</a>}</nav>
  {[...chatCompare.apps,...chatCompare.also].some(x=>x.slug===a.slug)&&<p class="profile-compare"><a href="/apps/ai-chat/">See how {a.name} answered in our faith chat comparison</a>, beside other chat apps asked the same questions.</p>}
  <AppAssessment app={a} part="findings"/>
+ {examples.length>0&&<section class="lib-section" id="annotated-examples"><h2>Annotated examples</h2><p class="lib-note">Screens from {a.name} that the pattern reference annotates: what the screen shows, the design decision behind it and its limits. Each opens the example; the pattern links open the options and research.</p><ul class="lib-example-list">{examples.map(x=><li><a class="lib-example-thumb" href={x.href} tabindex="-1" aria-hidden="true"><img src={x.image} alt="" width="72" height="144" loading="lazy" decoding="async"/></a><div><a class="lib-example-title" href={x.href}>{x.title}</a><p class="lib-note">{x.platform.replace(' · device model not recorded','')} · {/^\d/.test(x.observed)?'observed '+x.observed:x.observed.charAt(0).toLowerCase()+x.observed.slice(1)}{x.screen&&<> · <a href={x.screen}>Library screen</a></>}</p>{x.patterns.length>0&&<p class="lib-example-patterns">In {x.patterns.map((s:string,i:number)=><>{i>0&&', '}<a href={'/patterns/'+s+'/'}>{articleTitle(s)}</a></>)}</p>}</div></li>)}</ul></section>}
  <AppCaptureGallery app={a} screens={shots}/>
  <AppAssessment app={a} part="ingredients"/>
  {sequences.length>0&&<section class="lib-section"><h2>Captured sequences</h2><ul class="lib-link-list">{sequences.map(f=><li><a href={f.url}>{f.title}</a><p>{f.context}</p></li>)}</ul></section>}
  <AppCommercialFacts app={a}/>
- <p class="lib-note profile-facts-note" id="app-facts">Store facts checked {dateLabel(a.checked)} (version {a.version}). Ratings are not downloads or active users. App-specific revenue and active users have not been verified; <a href={org.url+'#figures'}>see the organization profile</a> for separately scoped figures.</p>
+ <p class="lib-note profile-facts-note" id="app-facts">Store facts checked {dateLabel(a.checked)} (version {a.version}). Ratings are not downloads or active users. App-specific revenue and active users have not been verified{individual?'.':<>; <a href={org.url+'#figures'}>see the organization profile</a> for separately scoped figures.</>}</p>
  <AppContext app={a}/>
  <AppAssessment app={a} part="reviews"/>
  <AppStoreGallery app={a} collapsible/>

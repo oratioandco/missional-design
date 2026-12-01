@@ -717,7 +717,7 @@
    "kind": "Third-party analysis",
    "shows": "Reports that the app “asks five questions during onboarding - your season of life, your goals, your reading experience, how much time you have, what you are wrestling with”, and adapts the next reading from them and from ratings.",
    "application": "Questions about someone’s season of life and struggles can personalize a plan; they are also sensitive data, kept and reused.",
-   "limits": "A favourable third-party review; the app was not observed."
+   "limits": "A favorable third-party review; the app was not observed."
   },
   {
    "key": "the-bible-chat-store",
@@ -805,7 +805,7 @@
  "licence": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/",
-  "attribution": "Bible & Faith Patterns, Tobias Treppmann, Missional by Design (patterns.missional.design)",
+  "attribution": "Missional by Design, Tobias Treppmann (missional.design)",
   "exceptions": "Documentary photographs credited to Startup Life are used with permission and are not covered by this license. Screenshots of real apps belong to their publishers; quotations remain their authors’. Berean Standard Bible text is public domain. Luke 19:40 from The Voice™ © 2008 Ecclesia Bible Society, used by permission, is not covered."
  }
 }
