@@ -3,6 +3,19 @@ import argparse,hashlib,json,re,shutil,unicodedata
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 def slug(text):return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',text).encode('ascii','ignore').decode().lower()).strip('-')
+# Owner, 1 Dec 2026 (launch review): App Store sellers that are private individuals. No organization profile assesses a
+# private person; their apps show the seller name exactly as the store lists it. Review this list on every import.
+INDIVIDUAL_SELLERS={'C005','C017','C027','C039','C041','C069','C078','C084','C104'}
+def mark_individuals(orgs):
+ for o in orgs:
+  if o['id'] in INDIVIDUAL_SELLERS:o['seller_type']='individual'
+  else:o.pop('seller_type',None)
+def mark_existing():
+ """Apply INDIVIDUAL_SELLERS to the current public export without re-importing (both copies stay identical)."""
+ path=ROOT/'src/data/app-library.json';records=json.loads(path.read_text());mark_individuals(records['organisations'])
+ serialized=json.dumps(records,ensure_ascii=False,indent=2)+'\n'
+ path.write_text(serialized);(ROOT/'public/assets/app-library/catalog.json').write_text(serialized)
+ print(sum(o.get('seller_type')=='individual' for o in records['organisations']),'individual sellers marked')
 def main(source):
  data=json.loads((source/'library.json').read_text());assert data['schema_version']==1
  apps=[a for a in data['apps'] if a.get('description') and a.get('target_audience') and a.get('identity_status')=='exact_bundle_match']
@@ -18,6 +31,7 @@ def main(source):
   seen.add(name);a['slug']=name;a['url']='/apps/'+name+'/'
  for o in orgs:o['slug']=slug(o['name']) or 'publisher-'+o['id'].lower();o['url']='/organizations/'+o['slug']+'/'
  assert len({o['slug'] for o in orgs})==len(orgs)
+ mark_individuals(orgs)
  app_ids={a['id'] for a in apps};screens=data['screens']
  assert all(s['app_id'] in app_ids for s in screens),'Screenshot app needs an authored profile.'
  for s in screens:
@@ -46,4 +60,6 @@ def main(source):
  (ROOT/'public/assets/app-library/catalog.json').write_text(serialized)
  print(json.dumps(dict(apps=len(apps),organisations=len(orgs),screens=len(screens),flows=len(flows))))
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('export',type=Path);main(p.parse_args().export)
+ p=argparse.ArgumentParser();p.add_argument('export',type=Path,nargs='?');p.add_argument('--mark-existing',action='store_true');a=p.parse_args()
+ if a.mark_existing:mark_existing()
+ else:main(a.export)

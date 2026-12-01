@@ -1,7 +1,7 @@
 ---
 import data from '../../data/app-commercial-facts.json';
 import OrganisationFunding from './OrganisationFunding.astro';
-import {dateLabel,organisationFor} from '../../lib/app-library';
+import {dateLabel,organisationFor,isIndividual} from '../../lib/app-library';
 const {app}=Astro.props;const record=data.apps.find(r=>r.app_id===app.id);const org=organisationFor(app.organisation_id);
 const download=record?.download;
 const downloadLabel=download?.value===0?'Free download':download?.value!=null?new Intl.NumberFormat('en',{style:'currency',currency:download.currency}).format(download.value):'Download price unverified';
@@ -23,6 +23,6 @@ const scopeName=(value:string)=>scopeLabels[value]||value.replaceAll('_',' ');
   <p class="lib-note">Free samples, a free tier and the complete library are different scopes. Store and publisher evidence is separate from the dated captured-flow review in Design review. Coverage varies by offer and platform.</p>
   {record.iap.products.length>0&&<details class="lib-source-details"><summary>Store-listed products and prices ({record.iap.products.length})</summary><p class="lib-note">{record.iap.storefront.toUpperCase()} App Store · checked {dateLabel(record.iap.checked)}. Names and prices describe listed products, not a personal checkout quote. Other platforms, web offers and eligibility can differ.</p><ul class="lib-price-list">{record.iap.products.map(p=><li><span>{p.name}</span><strong>{p.display_price}</strong></li>)}</ul><a href={record.iap.source_url} target="_blank" rel="noreferrer">View the store listing</a></details>}
   {record.published_prices.length>0&&<details class="lib-source-details"><summary>Publisher website price information</summary><ul class="lib-access-scopes">{record.published_prices.map(p=><li><p><strong>{p.publisher_label}: {p.display_price}</strong>{p.publisher_stated_billing_period==='one_time'?' · one-time payment':p.publisher_stated_billing_period?' · per '+p.publisher_stated_billing_period:''}</p><p class="lib-note">Publisher website · <a href={p.source_url} target="_blank" rel="noreferrer">Source</a> · checked {dateLabel(p.checked)}</p></li>)}</ul></details>}
-  <OrganisationFunding organisation={org} compact/>
+  {!isIndividual(org)&&<OrganisationFunding organisation={org} compact/>}
  </details>
 </div>}

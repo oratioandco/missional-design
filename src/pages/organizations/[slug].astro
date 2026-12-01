@@ -3,16 +3,21 @@ import Layout from '../../layouts/LibraryLayout.astro';
 import Facts from '../../components/library/OrganisationFacts.astro';
 import AppIcon from '../../components/library/AppIcon.astro';
 import media from '../../data/app-store-media.json';
-import {organisations,apps,screensFor,articleTitle} from '../../lib/app-library';
+import {organisations,apps,screensFor,articleTitle,isIndividual,sellerName,appTitle} from '../../lib/app-library';
 export function getStaticPaths(){return organisations.map(organisation=>({params:{slug:organisation.slug},props:{organisation}}));}
 const {organisation:o}=Astro.props;
 const children=apps.filter(a=>a.organisation_id===o.id);
 const integrations=organisations.filter(c=>(c.relationships||[]).some(r=>r.organisation_id===o.id));
 const previews=children.flatMap(a=>(media[a.id]?.screenshots||[]).slice(0,children.length>1?2:3).map(image=>({app:a,...image}))).slice(0,3);
 const relatedApps=integrations.flatMap(c=>apps.filter(a=>a.organisation_id===c.id));
+const individual=isIndividual(o);
 const orgArticles=[...new Set(children.flatMap(a=>screensFor(a.id).flatMap(s=>s.article_slugs)))];
 ---
-<Layout title={o.name} description={o.description} active="organizations" indexable>
+{individual&&<Layout title={sellerName(o)+' — App Store seller'} description={'Apps sold on the App Store under the name '+sellerName(o)+'.'} active="organizations" noindex redirect={children.length===1?children[0].url:undefined}>
+ <header class="lib-intro"><a class="lib-back" href="/apps/">All apps</a><h1>{sellerName(o)}</h1><p>The App Store lists {children.length===1?'this app':'these apps'} under a developer’s own name. We keep no organization profile of a private person; the app {children.length===1?'profile shows':'profiles show'} the seller name as the store lists it.</p></header>
+ <ul class="lib-link-list">{children.map(a=><li><a href={a.url}>{appTitle(a)}</a></li>)}</ul>
+</Layout>}
+{!individual&&<Layout title={o.name} description={o.description} active="organizations" indexable>
  <span hidden data-pagefind-meta="record_id">{'organisation:'+o.id}</span><span hidden data-pagefind-filter="kind">organisation</span>
  <header class="lib-org-hero">
   <div class="lib-intro">
@@ -40,4 +45,4 @@ const orgArticles=[...new Set(children.flatMap(a=>screensFor(a.id).flatMap(s=>s.
    {orgArticles.length>0&&<section id="organisation-patterns"><h2>Design questions these apps illustrate</h2><ul class="lib-pattern-list">{orgArticles.map(x=><li><a href={'/patterns/'+x+'/'}>{articleTitle(x)}</a></li>)}</ul></section>}
   </aside>
  </div>
-</Layout>
+</Layout>}
