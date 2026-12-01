@@ -1,0 +1,21 @@
+---
+// A moved or alias address: forwards at once, stays out of search engines and the sitemap,
+// and keeps a plain link for browsers without JavaScript or meta refresh.
+interface Props { to: string; title: string; lang?: 'en' | 'de'; text?: string }
+const { to, title, lang = 'en', text } = Astro.props;
+const canonical = to.startsWith('http') ? to : `https://missional.design${to}`;
+const body = text ?? (lang === 'de' ? `Weiter zu ${title}.` : `Continue to ${title}.`);
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+<meta charset="utf-8" />
+<title>{title} · Missional by Design</title>
+<script is:inline define:vars={{ to }}>location.replace(to + location.hash);</script>
+<meta http-equiv="refresh" content={`0; url=${to}`} />
+<link rel="canonical" href={canonical} />
+<meta name="robots" content="noindex" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+</head>
+<body><p><a href={to}>{body}</a></p></body>
+</html>
