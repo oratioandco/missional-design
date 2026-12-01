@@ -166,7 +166,7 @@
    "url": "https://aianddesign.systems/",
    "author": "Brad Frost, Ian Frost and TJ Pitre",
    "kind": "Curated AI design reference",
-   "shows": "Connects AI use with reusable components, product development and organisational practice.",
+   "shows": "Connects AI use with reusable components, product development and organizational practice.",
    "application": "Implementation lens: the same state, provenance and permission semantics should survive across components.",
    "limits": "Paid lessons and community discussions were not reviewed. Course claims are not research evidence."
   },
@@ -444,7 +444,7 @@
    "key": "bounded-study",
    "title": "Evidence-bounded study method",
    "url": "https://missional.design/patterns/bounded-interpretation/",
-   "author": "Bible & Faith Patterns",
+   "author": "Missional by Design",
    "kind": "Editorial proposal",
    "shows": "Separate evidence, interpretation and missing data.",
    "application": "Apply provenance and uncertainty to lexical study.",
@@ -454,7 +454,7 @@
    "key": "formation-agenda",
    "title": "Digital Spiritual Formation research agenda",
    "url": "https://missional.design/research/formation/",
-   "author": "Bible & Faith Patterns",
+   "author": "Missional by Design",
    "kind": "Research agenda",
    "shows": "Defines questions about actual reading, motivation, autonomy and formation.",
    "application": "Proposed habit, progress and community patterns.",
@@ -518,7 +518,7 @@
    "kind": "Practice framework",
    "shows": "Principles include safety, transparency, collaboration, empowerment and cultural sensitivity.",
    "application": "Design lens for predictable transitions, voluntary disclosure and accountable data practices.",
-   "limits": "An organisational approach, not a validated AI script. The full guide needs deeper review before claiming implementation fidelity."
+   "limits": "An organizational approach, not a validated AI script. The full guide needs deeper review before claiming implementation fidelity."
   },
   {
    "key": "who",
@@ -1476,7 +1476,7 @@
    "url": "https://link.springer.com/article/10.1186/s41239-021-00314-6",
    "author": "Rodrigues et al. · 2022",
    "kind": "Longitudinal quasi-experiment",
-   "shows": "Behavioural benefits declined after four weeks and partly recovered in a 14-week programming-course study.",
+   "shows": "Behavioral benefits declined after four weeks and partly recovered in a 14-week programming-course study.",
    "application": "Evaluate beyond initial novelty.",
    "limits": "756 students in a specific educational setting; not proof of intrinsic-motivation loss at four weeks."
   },
@@ -4858,7 +4858,7 @@
    "kind": "Third-party analysis",
    "shows": "Reports that the app “asks five questions during onboarding - your season of life, your goals, your reading experience, how much time you have, what you are wrestling with”, and adapts the next reading from them and from ratings.",
    "application": "Questions about someone’s season of life and struggles can personalize a plan; they are also sensitive data, kept and reused.",
-   "limits": "A favourable third-party review; the app was not observed."
+   "limits": "A favorable third-party review; the app was not observed."
   },
   {
    "key": "the-bible-chat-store",
@@ -5314,7 +5314,7 @@
  "licence": {
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/",
-  "attribution": "Bible & Faith Patterns, Tobias Treppmann, Missional by Design (patterns.missional.design)",
+  "attribution": "Missional by Design, Tobias Treppmann (missional.design)",
   "exceptions": "Documentary photographs credited to Startup Life are used with permission and are not covered by this license. Screenshots of real apps belong to their publishers; quotations remain their authors’. Berean Standard Bible text is public domain. Luke 19:40 from The Voice™ © 2008 Ecclesia Bible Society, used by permission, is not covered."
  }
 }

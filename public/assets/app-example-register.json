@@ -19,7 +19,8 @@
       "adaptive-reading-workspace"
     ],
     "version": "Web interface observed on the capture date",
-    "credit": "YouVersion · interface and imagery remain the rights holders’ property."
+    "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "youversion-web-parallel",
@@ -41,7 +42,8 @@
       "verse-by-verse-comparison"
     ],
     "version": "Web interface observed on the capture date",
-    "credit": "YouVersion · interface and imagery remain the rights holders’ property."
+    "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "youversion-annotation-density",
@@ -62,7 +64,8 @@
       "readable-overflow"
     ],
     "version": "Not stated by publisher",
-    "credit": "YouVersion · interface and imagery remain the rights holders’ property."
+    "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "dwell-player-options",
@@ -85,7 +88,8 @@
       "read-along"
     ],
     "version": "Not stated by publisher",
-    "credit": "Dwell · interface and imagery remain the rights holders’ property."
+    "credit": "Dwell · interface and imagery remain the rights holders’ property.",
+    "app_profile": "/apps/dwell/"
   },
   {
     "slug": "olivetree-study-center",
@@ -107,7 +111,8 @@
       "adaptive-reading-workspace"
     ],
     "version": "Not stated by publisher",
-    "credit": "Olive Tree · interface and imagery remain the rights holders’ property."
+    "credit": "Olive Tree · interface and imagery remain the rights holders’ property.",
+    "app_profile": "/apps/olive-tree-bible/"
   },
   {
     "slug": "olivetree-link-modes",
@@ -128,7 +133,8 @@
       "reading-position"
     ],
     "version": "Not stated by publisher",
-    "credit": "Olive Tree · interface and imagery remain the rights holders’ property."
+    "credit": "Olive Tree · interface and imagery remain the rights holders’ property.",
+    "app_profile": "/apps/olive-tree-bible/"
   },
   {
     "slug": "hellobible-home",
@@ -151,7 +157,8 @@
       "verse-feed"
     ],
     "version": "Not stated by publisher",
-    "credit": "HelloBible · interface and imagery remain the rights holders’ property."
+    "credit": "HelloBible · interface and imagery remain the rights holders’ property.",
+    "app_profile": "/apps/hellobible/"
   },
   {
     "slug": "aperto-intention",
@@ -216,7 +223,8 @@
       "content-layers"
     ],
     "version": "Web interface observed on the capture date",
-    "credit": "Bible Gateway · interface and imagery remain the rights holders’ property."
+    "credit": "Bible Gateway · interface and imagery remain the rights holders’ property.",
+    "app_profile": "/apps/bible-gateway/"
   },
   {
     "slug": "vsb-verse-study",
@@ -229,7 +237,7 @@
     "reviewed": "5 October 2026",
     "source": null,
     "observation": "The sheet identifies a verse and edition, lists two video contributions with titles and reference ranges, and presents a summary with numbered source markers. It labels the summary as AI-generated and potentially fallible.",
-    "decision": "Keep Scripture, source media and generated interpretation recognisably separate. Give each contribution a route back to its source rather than presenting a synthesis as the Bible text.",
+    "decision": "Keep Scripture, source media and generated interpretation recognizably separate. Give each contribution a route back to its source rather than presenting a synthesis as the Bible text.",
     "limit": "The installed prototype state was captured directly. Video playback, timestamp accuracy and summary grounding were not evaluated. No personal conversation is shown. Interface language is German. Scripture: Lutherbibel 2017; media imagery retains its respective rights.",
     "patterns": [
       "media-evidence",
@@ -407,7 +415,8 @@
         "image": "/assets/examples/mere-bible-6.jpg",
         "caption": "The large indicator shows 25 while the visible reading location is chapter 17. Exact preview and commit behavior needs interaction testing."
       }
-    ]
+    ],
+    "app_profile": "/apps/mere-bible/"
   },
   {
     "slug": "mere-expandable-picker",
@@ -440,7 +449,9 @@
         "image": "/assets/examples/mere-bible-2.jpg",
         "caption": "A second frame shows the book browser and part of the adjacent reading surface; the transition itself was not recorded."
       }
-    ]
+    ],
+    "app_profile": "/apps/mere-bible/",
+    "screen": "/screens/shot-d4bf0c6cd6620ed3bb25/"
   },
   {
     "slug": "mere-reading-settings",
@@ -464,7 +475,9 @@
     "version": "Build not provided",
     "credit": "Mere Bible (formerly NeuBible) · interface and imagery remain the rights holders’ property.",
     "capture_note": "Screenshots supplied by Tobias Treppmann for this design reference. Reproduced unchanged. Mere Bible is identified by the contributor; the publisher listing independently confirms the rename from Neu Bible. Interface and Scripture rights remain with their respective rights holders.",
-    "flow": []
+    "flow": [],
+    "app_profile": "/apps/mere-bible/",
+    "screen": "/screens/shot-a9d9ec7b43032e834fee/"
   },
   {
     "slug": "mere-translation-sheet",
@@ -486,7 +499,8 @@
     "version": "Build not provided",
     "credit": "Mere Bible (formerly NeuBible) · interface and imagery remain the rights holders’ property.",
     "capture_note": "Screenshots supplied by Tobias Treppmann for this design reference. Reproduced unchanged. Mere Bible is identified by the contributor; the publisher listing independently confirms the rename from Neu Bible. Interface and Scripture rights remain with their respective rights holders.",
-    "flow": []
+    "flow": [],
+    "app_profile": "/apps/mere-bible/"
   },
   {
     "slug": "neubible-chapter-strip",
@@ -507,7 +521,8 @@
     ],
     "version": "Not recorded",
     "credit": "NeuBible (now Mere Bible) · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/mere-bible/"
   },
   {
     "slug": "youversion-book-list",
@@ -528,7 +543,8 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "youversion-chapter-grid",
@@ -549,7 +565,8 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "olivetree-book-codes",
@@ -570,7 +587,8 @@
     ],
     "version": "Not recorded",
     "credit": "Olive Tree Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/olive-tree-bible/"
   },
   {
     "slug": "hallow-versions",
@@ -590,7 +608,8 @@
     ],
     "version": "Not recorded",
     "credit": "Hallow · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/hallow/"
   },
   {
     "slug": "esv-when-feeling",
@@ -611,7 +630,8 @@
     ],
     "version": "Not recorded",
     "credit": "ESV Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/esv-bible/"
   },
   {
     "slug": "glorify-emotion-search",
@@ -632,7 +652,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "bibleai-cited-answer",
@@ -722,7 +743,8 @@
     ],
     "version": "Not recorded",
     "credit": "Hallow · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/hallow/"
   },
   {
     "slug": "sparkbible-ai-feedback",
@@ -744,7 +766,8 @@
     ],
     "version": "Not recorded",
     "credit": "Spark Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/spark-bible/"
   },
   {
     "slug": "olivetree-plan-bar",
@@ -766,7 +789,8 @@
     ],
     "version": "Not recorded",
     "credit": "Olive Tree Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/olive-tree-bible/"
   },
   {
     "slug": "abide-streaks",
@@ -788,7 +812,8 @@
     ],
     "version": "Not recorded",
     "credit": "Abide · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/abide/"
   },
   {
     "slug": "beblessed-gift-streak",
@@ -808,7 +833,8 @@
     ],
     "version": "Not recorded",
     "credit": "BeBlessed · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/beblessed/"
   },
   {
     "slug": "glorify-tree",
@@ -828,7 +854,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "dwell-bible-resume",
@@ -849,7 +876,8 @@
     ],
     "version": "Not recorded",
     "credit": "Dwell · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/dwell/"
   },
   {
     "slug": "glorify-verse-stepper",
@@ -870,7 +898,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "soultime-focus-verse",
@@ -890,7 +919,8 @@
     ],
     "version": "Not recorded",
     "credit": "Soultime · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/soultime/"
   },
   {
     "slug": "dwell-listen-focus",
@@ -911,7 +941,8 @@
     ],
     "version": "Not recorded",
     "credit": "Dwell · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/dwell/"
   },
   {
     "slug": "glorify-passage-audio",
@@ -931,7 +962,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "youversion-section-headings",
@@ -952,7 +984,8 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "jp-verse-media",
@@ -972,7 +1005,8 @@
     ],
     "version": "Not recorded",
     "credit": "Joseph Prince · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/gospel-partner/"
   },
   {
     "slug": "jp-study-toggle",
@@ -992,7 +1026,8 @@
     ],
     "version": "Not recorded",
     "credit": "Joseph Prince · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/gospel-partner/"
   },
   {
     "slug": "faith-voice-personas",
@@ -1058,7 +1093,8 @@
     ],
     "version": "Not recorded",
     "credit": "Bible BFF · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/bible-bff/"
   },
   {
     "slug": "olivetree-parallel-sync",
@@ -1079,7 +1115,8 @@
     ],
     "version": "Not recorded",
     "credit": "Olive Tree Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/olive-tree-bible/"
   },
   {
     "slug": "glorify-public-notes",
@@ -1100,7 +1137,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "jp-highlight-added",
@@ -1121,7 +1159,8 @@
     ],
     "version": "Not recorded",
     "credit": "Joseph Prince · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/gospel-partner/"
   },
   {
     "slug": "neubible-verse-menu",
@@ -1141,7 +1180,8 @@
     ],
     "version": "Not recorded",
     "credit": "NeuBible (now Mere Bible) · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/mere-bible/"
   },
   {
     "slug": "payg-script",
@@ -1162,7 +1202,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray As You Go · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-as-you-go/"
   },
   {
     "slug": "abide-narrator",
@@ -1182,7 +1223,8 @@
     ],
     "version": "Not recorded",
     "credit": "Abide · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/abide/"
   },
   {
     "slug": "beblessed-background-sound",
@@ -1202,7 +1244,8 @@
     ],
     "version": "Not recorded",
     "credit": "BeBlessed · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/beblessed/"
   },
   {
     "slug": "jp-chapter-player",
@@ -1222,7 +1265,8 @@
     ],
     "version": "Not recorded",
     "credit": "Joseph Prince · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/gospel-partner/"
   },
   {
     "slug": "sparkbible-psalm23-marker",
@@ -1242,7 +1286,8 @@
     ],
     "version": "Not recorded",
     "credit": "Spark Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/spark-bible/"
   },
   {
     "slug": "sparkbible-video-sheet",
@@ -1262,7 +1307,8 @@
     ],
     "version": "Not recorded",
     "credit": "Spark Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/spark-bible/"
   },
   {
     "slug": "sparkbible-transcript",
@@ -1283,7 +1329,8 @@
     ],
     "version": "Not recorded",
     "credit": "Spark Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/spark-bible/"
   },
   {
     "slug": "olivetree-resource-guide",
@@ -1303,7 +1350,8 @@
     ],
     "version": "Not recorded",
     "credit": "Olive Tree Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/olive-tree-bible/"
   },
   {
     "slug": "esv-plan-settings",
@@ -1323,7 +1371,8 @@
     ],
     "version": "Not recorded",
     "credit": "ESV Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/esv-bible/"
   },
   {
     "slug": "bibleis-change-start",
@@ -1343,7 +1392,8 @@
     ],
     "version": "Not recorded",
     "credit": "Bible.is · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/bible-is/"
   },
   {
     "slug": "hallow-daily-readings",
@@ -1363,7 +1413,8 @@
     ],
     "version": "Not recorded",
     "credit": "Hallow · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/hallow/"
   },
   {
     "slug": "lebensliturgien-hour",
@@ -1383,7 +1434,8 @@
     ],
     "version": "Not recorded",
     "credit": "Lebens Liturgien · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/lebensliturgien/"
   },
   {
     "slug": "hallow-intention",
@@ -1403,7 +1455,8 @@
     ],
     "version": "Not recorded",
     "credit": "Hallow · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/hallow/"
   },
   {
     "slug": "praycom-streak",
@@ -1423,7 +1476,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray.com · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-com/"
   },
   {
     "slug": "soultime-friends",
@@ -1443,7 +1497,8 @@
     ],
     "version": "Not recorded",
     "credit": "Soultime · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/soultime/"
   },
   {
     "slug": "soultime-friends-settings",
@@ -1464,7 +1519,8 @@
     ],
     "version": "Not recorded",
     "credit": "Soultime · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/soultime/"
   },
   {
     "slug": "startblock-group-code",
@@ -1485,7 +1541,8 @@
     ],
     "version": "Not recorded",
     "credit": "Startblock · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/startblock/"
   },
   {
     "slug": "hallow-community",
@@ -1508,7 +1565,8 @@
     ],
     "version": "Not recorded",
     "credit": "Hallow · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/hallow/"
   },
   {
     "slug": "glorify-prayer-requests",
@@ -1529,7 +1587,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "youversion-notifications",
@@ -1550,7 +1609,8 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "praycom-board",
@@ -1571,7 +1631,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray.com · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-com/"
   },
   {
     "slug": "youversion-plan-participants",
@@ -1592,7 +1653,8 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "youversion-profile-activity",
@@ -1613,7 +1675,8 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "youversion-related-notes",
@@ -1634,7 +1697,8 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "glorify-verse-thread",
@@ -1655,7 +1719,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "startblock-unit-question",
@@ -1675,7 +1740,8 @@
     ],
     "version": "Not recorded",
     "credit": "Startblock · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web, with other users’ names blurred; otherwise unchanged. Interface and imagery remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web, with other users’ names blurred; otherwise unchanged. Interface and imagery remain the property of their respective rights holders.",
+    "app_profile": "/apps/startblock/"
   },
   {
     "slug": "abide-goal-grid",
@@ -1697,7 +1763,8 @@
     ],
     "version": "Not recorded",
     "credit": "Abide · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/abide/"
   },
   {
     "slug": "payg-kids-prayer",
@@ -1717,7 +1784,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray As You Go · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-as-you-go/"
   },
   {
     "slug": "payg-family-examen",
@@ -1737,7 +1805,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray As You Go · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-as-you-go/"
   },
   {
     "slug": "glorify-kids-rail",
@@ -1757,7 +1826,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "youversion-kids-experience",
@@ -1777,7 +1847,8 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; with names and photos blurred. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; with names and photos blurred. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "youversion-family-plans",
@@ -1798,7 +1869,8 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/youversion-bible/"
   },
   {
     "slug": "faith-kids-fall",
@@ -1878,7 +1950,9 @@
     ],
     "version": "Not recorded",
     "credit": "Startblock · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/startblock/",
+    "screen": "/screens/shot-88e3707f9552db2f21a2/"
   },
   {
     "slug": "startblock-what-you-need",
@@ -1898,7 +1972,9 @@
     ],
     "version": "Not recorded",
     "credit": "Startblock · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/startblock/",
+    "screen": "/screens/shot-35925bbd3b0d7e5ee757/"
   },
   {
     "slug": "bibleis-account-later",
@@ -1918,7 +1994,8 @@
     ],
     "version": "Not recorded",
     "credit": "Bible.is · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/bible-is/"
   },
   {
     "slug": "jp-guest-sheet",
@@ -1938,7 +2015,8 @@
     ],
     "version": "Not recorded",
     "credit": "Joseph Prince · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/gospel-partner/"
   },
   {
     "slug": "jp-highlight-account",
@@ -1959,7 +2037,8 @@
     ],
     "version": "Not recorded",
     "credit": "Joseph Prince · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/gospel-partner/"
   },
   {
     "slug": "bff-rate-first",
@@ -1979,7 +2058,8 @@
     ],
     "version": "Not recorded",
     "credit": "Bible BFF · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/bible-bff/"
   },
   {
     "slug": "bff-weekly-trial",
@@ -1999,7 +2079,8 @@
     ],
     "version": "Not recorded",
     "credit": "Bible BFF · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/bible-bff/"
   },
   {
     "slug": "abide-trial-timeline",
@@ -2019,7 +2100,8 @@
     ],
     "version": "Not recorded",
     "credit": "Abide · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/abide/"
   },
   {
     "slug": "abide-greater-purpose",
@@ -2040,7 +2122,8 @@
     ],
     "version": "Not recorded",
     "credit": "Abide · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/abide/"
   },
   {
     "slug": "sparkbible-last-free-study",
@@ -2061,7 +2144,8 @@
     ],
     "version": "Not recorded",
     "credit": "Spark Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/spark-bible/"
   },
   {
     "slug": "praycom-mobile-number",
@@ -2081,7 +2165,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray.com · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; with the entered phone number blurred. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; with the entered phone number blurred. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-com/"
   },
   {
     "slug": "faith-age-question",
@@ -2125,7 +2210,8 @@
     ],
     "version": "Not recorded",
     "credit": "Spark Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/spark-bible/"
   },
   {
     "slug": "hallow-tracking-ask",
@@ -2145,7 +2231,8 @@
     ],
     "version": "Not recorded",
     "credit": "Hallow · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/hallow/"
   },
   {
     "slug": "biblebff-quiz",
@@ -2167,7 +2254,8 @@
     ],
     "version": "Not recorded",
     "credit": "Bible BFF · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/bible-bff/"
   },
   {
     "slug": "soultime-mood-checkin",
@@ -2187,7 +2275,8 @@
     ],
     "version": "Not recorded",
     "credit": "Soultime · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/soultime/"
   },
   {
     "slug": "soultime-mood-stats",
@@ -2207,7 +2296,8 @@
     ],
     "version": "Not recorded",
     "credit": "Soultime · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/soultime/"
   },
   {
     "slug": "soultime-personality-test",
@@ -2227,7 +2317,8 @@
     ],
     "version": "Not recorded",
     "credit": "Soultime · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/soultime/"
   },
   {
     "slug": "soultime-health-report",
@@ -2247,7 +2338,8 @@
     ],
     "version": "Not recorded",
     "credit": "Soultime · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; the name on the report is blurred. Interface and imagery remain the property of their rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; the name on the report is blurred. Interface and imagery remain the property of their rights holders.",
+    "app_profile": "/apps/soultime/"
   },
   {
     "slug": "hellobible-profile-stats",
@@ -2269,7 +2361,8 @@
     ],
     "version": "2.7.2",
     "credit": "HelloBible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Captured by the editor on his own signed-in account for this design reference. Resized for the web; name and avatar blurred. Interface remains the property of HelloBox."
+    "capture_note": "Captured by the editor on his own signed-in account for this design reference. Resized for the web; name and avatar blurred. Interface remains the property of HelloBox.",
+    "app_profile": "/apps/hellobible/"
   },
   {
     "slug": "hellobible-gender",
@@ -2290,7 +2383,8 @@
     ],
     "version": "2.7.2",
     "credit": "HelloBible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Captured by the editor for this design reference during a signed-out onboarding, without accepting the terms. Resized for the web. Interface remains the property of HelloBox."
+    "capture_note": "Captured by the editor for this design reference during a signed-out onboarding, without accepting the terms. Resized for the web. Interface remains the property of HelloBox.",
+    "app_profile": "/apps/hellobible/"
   },
   {
     "slug": "hellobible-faith-consent",
@@ -2313,7 +2407,8 @@
     ],
     "version": "2.7.2",
     "credit": "HelloBible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Captured by the editor for this design reference during a signed-out onboarding, without accepting the terms. Resized for the web. Interface remains the property of HelloBox."
+    "capture_note": "Captured by the editor for this design reference during a signed-out onboarding, without accepting the terms. Resized for the web. Interface remains the property of HelloBox.",
+    "app_profile": "/apps/hellobible/"
   },
   {
     "slug": "hellobible-promise",
@@ -2337,7 +2432,8 @@
     ],
     "version": "2.7.2",
     "credit": "HelloBible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Captured by the editor for this design reference during a signed-out onboarding, without accepting the terms. Resized for the web. Interface remains the property of HelloBox."
+    "capture_note": "Captured by the editor for this design reference during a signed-out onboarding, without accepting the terms. Resized for the web. Interface remains the property of HelloBox.",
+    "app_profile": "/apps/hellobible/"
   },
   {
     "slug": "payg-music-info",
@@ -2357,7 +2453,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray As You Go · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-as-you-go/"
   },
   {
     "slug": "abide-audio-length",
@@ -2378,7 +2475,8 @@
     ],
     "version": "Not recorded",
     "credit": "Abide · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/abide/"
   },
   {
     "slug": "abide-sleep-shelf",
@@ -2398,7 +2496,8 @@
     ],
     "version": "Not recorded",
     "credit": "Abide · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/abide/"
   },
   {
     "slug": "dwell-sleep-scripture",
@@ -2418,7 +2517,8 @@
     ],
     "version": "Not recorded",
     "credit": "Dwell · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/dwell/"
   },
   {
     "slug": "wondery-next-from",
@@ -2458,7 +2558,8 @@
     ],
     "version": "Not recorded",
     "credit": "Hallow · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/hallow/"
   },
   {
     "slug": "praycom-remind-friends",
@@ -2480,7 +2581,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray.com · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; with other users’ names and photos blurred. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; with other users’ names and photos blurred. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-com/"
   },
   {
     "slug": "soultime-auto-nudge",
@@ -2503,7 +2605,8 @@
     ],
     "version": "Not recorded",
     "credit": "Soultime · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/soultime/"
   },
   {
     "slug": "esv-reminder-days",
@@ -2524,7 +2627,8 @@
     ],
     "version": "Not recorded",
     "credit": "ESV Bible · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/esv-bible/"
   },
   {
     "slug": "glorify-wake-wind-down",
@@ -2545,7 +2649,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "jp-schedule-permission",
@@ -2566,7 +2671,8 @@
     ],
     "version": "Not recorded",
     "credit": "Joseph Prince · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/gospel-partner/"
   },
   {
     "slug": "praycom-support-ad-free",
@@ -2587,7 +2693,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray.com · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-com/"
   },
   {
     "slug": "glorify-pay-it-forward",
@@ -2607,7 +2714,8 @@
     ],
     "version": "Not recorded",
     "credit": "Glorify · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/glorify/"
   },
   {
     "slug": "abide-donate-sheet",
@@ -2627,7 +2735,9 @@
     ],
     "version": "Not recorded",
     "credit": "Abide · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; with the email address blurred. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; with the email address blurred. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/abide/",
+    "screen": "/screens/shot-35fe38a788fff803f6db/"
   },
   {
     "slug": "startblock-support",
@@ -2647,7 +2757,8 @@
     ],
     "version": "Not recorded",
     "credit": "Startblock · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/startblock/"
   },
   {
     "slug": "payg-gratitude",
@@ -2667,7 +2778,8 @@
     ],
     "version": "Not recorded",
     "credit": "Pray As You Go · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/pray-as-you-go/"
   },
   {
     "slug": "bibleis-oral-cultures",
@@ -2687,7 +2799,8 @@
     ],
     "version": "Not recorded",
     "credit": "Bible.is · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders."
+    "capture_note": "Screenshot captured by Tobias Treppmann for his app-pattern research and supplied for this design reference. Resized for the web; content unchanged. Interface, imagery and Scripture text remain the property of their respective rights holders.",
+    "app_profile": "/apps/bible-is/"
   },
   {
     "slug": "youversion-give",
@@ -2707,7 +2820,9 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, without giving. Resized for the web; the account holder’s name is blurred where it appears. Interface, imagery and text remain the property of Life.Church."
+    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, without giving. Resized for the web; the account holder’s name is blurred where it appears. Interface, imagery and text remain the property of Life.Church.",
+    "app_profile": "/apps/youversion-bible/",
+    "screen": "/screens/shot-601a4d67e3adf71dc95b/"
   },
   {
     "slug": "youversion-give-to",
@@ -2727,7 +2842,9 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, without giving. Resized for the web; the account holder’s name is blurred where it appears. Interface, imagery and text remain the property of Life.Church."
+    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, without giving. Resized for the web; the account holder’s name is blurred where it appears. Interface, imagery and text remain the property of Life.Church.",
+    "app_profile": "/apps/youversion-bible/",
+    "screen": "/screens/shot-be5c37c976d222d667d1/"
   },
   {
     "slug": "youversion-sowers",
@@ -2747,7 +2864,9 @@
     ],
     "version": "Not recorded",
     "credit": "YouVersion · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, without giving. Resized for the web; the account holder’s name is blurred where it appears. Interface, imagery and text remain the property of Life.Church."
+    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, without giving. Resized for the web; the account holder’s name is blurred where it appears. Interface, imagery and text remain the property of Life.Church.",
+    "app_profile": "/apps/youversion-bible/",
+    "screen": "/screens/shot-fcf3fb8056de3e029e6d/"
   },
   {
     "slug": "churchome-give-preset",
@@ -2767,7 +2886,9 @@
     ],
     "version": "Not recorded",
     "credit": "Churchome · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, as a guest, without giving. Resized for the web; content unchanged. Interface, imagery and text remain the property of Churchome."
+    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, as a guest, without giving. Resized for the web; content unchanged. Interface, imagery and text remain the property of Churchome.",
+    "app_profile": "/apps/the-story-of-god/",
+    "screen": "/screens/shot-144845d3019e2badc261/"
   },
   {
     "slug": "churchome-recurring-pushpay",
@@ -2787,6 +2908,8 @@
     ],
     "version": "Not recorded",
     "credit": "Churchome · interface and imagery remain the rights holders’ property.",
-    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, as a guest, without giving. Resized for the web; content unchanged. Interface, imagery and text remain the property of Churchome."
+    "capture_note": "Screenshot captured by Tobias Treppmann on his own phone for this page, as a guest, without giving. Resized for the web; content unchanged. Interface, imagery and text remain the property of Churchome.",
+    "app_profile": "/apps/the-story-of-god/",
+    "screen": "/screens/shot-9ee1d5440533f565d957/"
   }
 ]
