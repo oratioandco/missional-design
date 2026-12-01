@@ -3,24 +3,32 @@
     "id": "apps",
     "href": "/apps/",
     "label": "Apps",
-    "description": "What the apps do"
+    "description": "What the apps do",
+    "label_de": "Apps",
+    "description_de": "Was die Apps tun"
   },
   {
     "id": "organisations",
     "href": "/organizations/",
     "label": "Organizations",
-    "description": "The people and companies behind them"
+    "description": "The people and companies behind them",
+    "label_de": "Organisationen",
+    "description_de": "Die Menschen und Firmen dahinter"
   },
   {
     "id": "screens",
     "href": "/screens/",
     "label": "Screens",
-    "description": "Browse captured interfaces"
+    "description": "Browse captured interfaces",
+    "label_de": "Ansichten",
+    "description_de": "Erfasste Bildschirme durchsuchen"
   },
   {
     "id": "flows",
     "href": "/flows/",
     "label": "Flows",
-    "description": "Follow captured sequences"
+    "description": "Follow captured sequences",
+    "label_de": "Abläufe",
+    "description_de": "Erfasste Abfolgen nachvollziehen"
   }
 ]

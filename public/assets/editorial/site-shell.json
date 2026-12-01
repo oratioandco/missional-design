@@ -1,0 +1,70 @@
+{
+  "_about": "One header and one footer for every page. EditorialLayout.astro renders it for Astro pages; scripts/finalize-reference.py renders the English set into imported reference pages. Menus: library = research-navigation.json, canvas = canvas-menu.json, principles = below.",
+  "nav": {
+    "en": [
+      { "label": "Start here", "href": "/guides/", "match": "^/guides(/|$)" },
+      { "type": "patterns", "label": "Patterns", "href": "/patterns/" },
+      { "type": "menu", "menu": "library", "label": "App library", "match": "^/(apps|organizations|screens|flows)(/|$)" },
+      { "type": "menu", "menu": "principles", "label": "Principles", "match": "^/(framework|principles|calling|building-tools|research)(/|$)" },
+      { "type": "menu", "menu": "canvas", "label": "Canvas", "match": "^/(missional-canvas|canvas-guide|ministry-model-canvas)(/|$)" },
+      { "label": "Writing", "href": "/blog/", "match": "^/(blog|writing)(/|$)" },
+      { "type": "search", "label": "Search", "href": "/search/" },
+      { "type": "sep" },
+      { "label": "About", "href": "/about/", "match": "^/about(/|$)", "about": true }
+    ],
+    "de": [
+      { "label": "Prinzipien", "href": "/de/framework/", "match": "^/de/framework(/|$)" },
+      { "type": "menu", "menu": "canvas", "label": "Canvas", "match": "^/de/(canvas-guide|ministry-model-canvas)(/|$)" },
+      { "label": "Texte", "href": "/de/blog/", "match": "^/de/blog(/|$)" },
+      { "type": "sep" },
+      { "type": "patterns", "label": "Muster", "href": "/patterns/", "english": true },
+      { "type": "menu", "menu": "library", "label": "App-Bibliothek", "english": true },
+      { "type": "sep" },
+      { "label": "Über mich", "href": "/de/about/", "match": "^/de/about(/|$)", "about": true }
+    ]
+  },
+  "english_tag": { "en": "", "de": "englisch" },
+  "principles_menu": [
+    { "href": "/framework/", "label": "The ten principles", "description": "What people building for faith owe the people they serve" },
+    { "href": "/calling/", "label": "Calling", "description": "The theological grounding: the joy and the weight of the work" },
+    { "href": "/building-tools/", "label": "Tools", "description": "Worksheets for testing a product decision as a team" },
+    { "href": "/research/", "label": "Research", "description": "Studies, reading reviews and the app landscape" }
+  ],
+  "footer": {
+    "en": {
+      "line": "An open resource by Tobias Treppmann.",
+      "blurb": "Design patterns, Christian reflection and research for people building technology for faith.",
+      "groups": [
+        { "title": "Explore", "links": [
+          ["Start here", "/guides/"], ["Patterns", "/patterns/"], ["App library", "/apps/"], ["Principles", "/framework/"], ["Canvas", "/missional-canvas/"], ["Writing", "/blog/"], ["Research", "/research/"], ["Search", "/search/"]
+        ] },
+        { "title": "About", "links": [
+          ["About the work", "/about/"], ["Contact", "/about/#contact"], ["An occasional letter", "https://missionalbydesign.substack.com/"], ["Feedback and topic requests", "/feedback/"], ["Our editorial approach", "/reference/about/approach/"], ["Sources and evidence", "/sources/"], ["Content API", "/api/"], ["License: CC BY 4.0", "/reference/about/#reuse"]
+        ] },
+        { "title": "Legal", "links": [
+          ["Legal notice", "/impressum"], ["Privacy", "/datenschutz"], ["Accessibility", "/barrierefreiheit"]
+        ] }
+      ],
+      "credits": "Image credits"
+    },
+    "de": {
+      "line": "Eine offene Ressource von Tobias Treppmann.",
+      "blurb": "Gestaltungsmuster, christliche Reflexion und Forschung für alle, die Technologie für den Glauben entwickeln.",
+      "groups": [
+        { "title": "Auf Deutsch", "links": [
+          ["Startseite", "/de/"], ["Prinzipien", "/de/framework/"], ["Workshop-Leitfaden", "/de/canvas-guide/"], ["Texte", "/de/blog/"]
+        ] },
+        { "title": "Auf Englisch", "links": [
+          ["Muster", "/patterns/"], ["App-Bibliothek", "/apps/"], ["Canvas", "/missional-canvas/"], ["Forschung", "/research/"]
+        ] },
+        { "title": "Über", "links": [
+          ["Über diese Arbeit", "/de/about/"], ["Kontakt", "/de/about/#kontakt"], ["Gelegentlicher Rundbrief (englisch)", "https://missionalbydesign.substack.com/"]
+        ] },
+        { "title": "Rechtliches", "links": [
+          ["Impressum", "/impressum"], ["Datenschutz", "/datenschutz"], ["Barrierefreiheit", "/barrierefreiheit"]
+        ] }
+      ],
+      "credits": "Bildnachweise"
+    }
+  }
+}

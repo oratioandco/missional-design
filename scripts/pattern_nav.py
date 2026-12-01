@@ -24,18 +24,22 @@ def title(slug):
     return DIVES[slug]['title']
 
 
-def menu(label='Patterns', current=None, slug=None, de=False):
+def menu(label='Patterns', current=None, slug=None, de=False, tag=''):
     """Split control: the link opens the overview, the button opens every pattern by area."""
     cur = f' aria-current="{current}"' if current else ''
-    toggle = 'Alle Patterns nach Bereich anzeigen' if de else 'Show all patterns by area'
+    toggle = 'Alle Muster nach Bereich anzeigen' if de else 'Show all patterns by area'
     areas = []
     for area in AREAS:
         links = ''.join('<li><a href="/patterns/'+s+'/"'+(' aria-current="page"' if s == slug else '')+'>'+escape(title(s))+'</a></li>' for s in area['slugs'])
         areas.append('<section class="pmenu-area"><h2 class="pmenu-area-head"><button class="pmenu-area-btn" type="button" aria-expanded="true" aria-controls="pmenu-l-'+area['id']+'">'
                      + escape(area['label'])+' <span class="pmenu-count">'+str(len(area['slugs']))+'</span>'+CHEVRON+'</button></h2><ul id="pmenu-l-'+area['id']+'">'+links+'</ul></section>')
-    foot = ('<p class="pmenu-foot"><a href="/patterns/">All patterns by area</a><a href="/patterns/tensions/">Where patterns pull against each other</a>'
-            '<a href="/screens/">Screens from real apps</a></p>')
-    return ('<div class="pmenu" data-pmenu><a class="pmenu-link" href="/patterns/"'+cur+'>'+escape(label)+'</a>'
+    foot_links = ([('/patterns/', 'Alle Muster nach Bereich'), ('/patterns/tensions/', 'Wo Muster einander widersprechen'),
+                   ('/screens/', 'Ansichten aus echten Apps'), ('/research/', 'Die Forschung dahinter')] if de else
+                  [('/patterns/', 'All patterns by area'), ('/patterns/tensions/', 'Where patterns pull against each other'),
+                   ('/examples/', 'Annotated examples'), ('/screens/', 'Screens from real apps'), ('/research/', 'Research behind the patterns')])
+    foot = '<p class="pmenu-foot">' + ''.join('<a href="'+h+'">'+escape(t)+'</a>' for h, t in foot_links) + '</p>'
+    shown = escape(label) + ('<span class="en-tag"> ('+escape(tag)+')</span>' if tag else '')
+    return ('<div class="pmenu" data-pmenu><a class="pmenu-link" href="/patterns/"'+cur+'>'+shown+'</a>'
             '<button class="pmenu-toggle" type="button" aria-expanded="false" aria-controls="pmenu-panel" aria-label="'+toggle+'">'+CHEVRON+'</button>'
             '<div class="pmenu-panel" id="pmenu-panel" hidden><div class="pmenu-grid">'+''.join(areas)+'</div>'+foot+'</div></div>')
 
@@ -47,7 +51,8 @@ def add_menu(text, rel):
     de = rel == 'de' or rel.startswith('de/')
 
     def native(m):
-        return menu(m.group(2), current or (re.search(r'aria-current="([^"]+)"', m.group(1)) or [None, None])[1], slug, de)
+        tag = re.search(r'data-patterns-menu="([^"]*)"', m.group(1))
+        return menu(m.group(2), current or (re.search(r'aria-current="([^"]+)"', m.group(1)) or [None, None])[1], slug, de, tag.group(1) if tag else '')
     text = re.sub(r'<a ([^>]*\bdata-patterns-menu\b[^>]*)>([^<]*)</a>', native, text)
     start = text.find('<nav class="e-nav"')
     if start >= 0 and 'data-pmenu' not in text[start:text.find('</nav>', start)]:
