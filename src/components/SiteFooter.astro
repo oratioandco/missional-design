@@ -1,0 +1,22 @@
+---
+// The one site footer. Content lives in public/assets/editorial/site-shell.json; scripts/finalize-reference.py
+// renders the same markup (with the e- prefixed wrapper) into imported reference pages. Styles: site-shell.css.
+import shell from '../../public/assets/editorial/site-shell.json';
+
+interface Props { de?: boolean; credits?: string[] }
+const { de = false, credits = [] } = Astro.props;
+const f = shell.footer[de ? 'de' : 'en'];
+const brand = '/assets/brand';
+---
+<footer class="foot site-foot">
+  <div class="wrap sf-g">
+    <div class="sf-who">
+      <img class="on-light" src={`${brand}/wordmark-rule-horizontal-light.svg`} alt="Missional by Design" width="135" height="20" /><img class="on-dark" src={`${brand}/wordmark-rule-horizontal-dark.svg`} alt="Missional by Design" width="135" height="20" />
+      <p>{f.line}</p>
+      <p>{f.blurb}</p>
+      <p>© 2026</p>
+    </div>
+    {f.groups.map(g => <nav class="sf-col" aria-label={g.title}><b>{g.title}</b>{g.links.map(([label, href]) => <a href={href}>{label}</a>)}</nav>)}
+    {credits.length > 0 && <div class="sf-colophon"><b>{f.credits}</b>{credits.map(c => <p>{c}</p>)}</div>}
+  </div>
+</footer>

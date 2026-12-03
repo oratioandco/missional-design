@@ -1,0 +1,71 @@
+---
+// Site search over every indexed page, built by Pagefind after the build. finalize-reference.py marks each page's
+// content with data-pagefind-body and a section filter; library pages carry their own kind filter. Results are
+// grouped so a pattern or guide is not buried under hundreds of matching screens.
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Search" description="Search patterns, guides, principles, writing and the app library on Missional by Design." lang="en">
+  <section class="srch container">
+    <p class="hero-label">Search</p>
+    <h1>Search the site.</h1>
+    <form class="sr-form" role="search" action="/search/" method="get">
+      <label for="sr-q">Patterns, guides, principles, writing, apps and screens from real apps</label>
+      <div><input id="sr-q" name="q" type="search" placeholder="Prayer, AI memory, reading plans…" autocomplete="off" /><button type="submit">Search</button></div>
+    </form>
+    <p id="sr-status" class="sr-status" role="status" aria-live="polite"></p>
+    <div id="sr-results"></div>
+    <noscript><p>Search needs JavaScript. Browse <a href="/patterns/">all patterns</a>, <a href="/guides/">the guides</a> or <a href="/apps/">the app library</a> instead.</p></noscript>
+  </section>
+  <script is:inline>
+  (function(){
+    var GROUPS=['Patterns','Guides','Principles','Canvas','Writing','Research','Apps','Organizations','Screens','Pages'];
+    var KIND={app:'Apps',organisation:'Organizations',screen:'Screens',flow:'Screens'};
+    var form=document.querySelector('.sr-form'),input=document.getElementById('sr-q'),status=document.getElementById('sr-status'),out=document.getElementById('sr-results');
+    var pf=null,ticket=0;
+    function el(tag,attrs,text){var e=document.createElement(tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;return e;}
+    function excerpt(html){var d=el('p',{class:'sr-excerpt'});d.innerHTML=html.replace(/<(?!\/?mark>)[^>]*>/g,'');return d;}
+    async function run(q){
+      var id=++ticket;out.replaceChildren();
+      if(!q.trim()){status.textContent='';return;}
+      status.textContent='Searching…';
+      try{if(!pf){pf=await import('/pagefind/pagefind.js');}}catch(e){status.textContent='Search is not available right now. Browse the patterns or the app library instead.';return;}
+      var r=await pf.search(q);if(id!==ticket)return;
+      var top=await Promise.all(r.results.slice(0,120).map(function(h){return h.data();}));if(id!==ticket)return;
+      var groups={};
+      top.forEach(function(d){var f=d.filters||{};var g=(f.section&&f.section[0])||(f.kind&&KIND[f.kind[0]])||'Pages';(groups[g]=groups[g]||[]).push(d);});
+      var total=r.results.length;
+      status.textContent=total?(total+(total===1?' page matches ':' pages match ')+'“'+q+'”.'+(total>120?' The closest are grouped below.':'')):'Nothing matches “'+q+'”. Try a shorter or more general word.';
+      GROUPS.forEach(function(g){var list=groups[g];if(!list)return;
+        var sec=el('section',{class:'sr-group','aria-labelledby':'sr-g-'+g});sec.append(el('h2',{id:'sr-g-'+g},g));
+        var ul=el('ul',{});list.forEach(function(d,i){var li=el('li',{});if(i>=5)li.hidden=true;var a=el('a',{href:d.url},(d.meta&&d.meta.title)||d.url);li.append(a,excerpt(d.excerpt||''));ul.append(li);});
+        sec.append(ul);
+        if(list.length>5){var more=el('button',{type:'button',class:'sr-more'},'Show '+(list.length-5)+' more');more.onclick=function(){ul.querySelectorAll('li[hidden]').forEach(function(li){li.hidden=false;});more.remove();};sec.append(more);}
+        out.append(sec);});
+    }
+    form.addEventListener('submit',function(e){e.preventDefault();var q=input.value;history.replaceState(null,'',q?'?q='+encodeURIComponent(q):location.pathname);run(q);});
+    var q=new URLSearchParams(location.search).get('q')||'';input.value=q;if(q)run(q);else input.focus();
+  })();
+  </script>
+</BaseLayout>
+
+<style is:global>
+.srch{padding-block:clamp(48px,7vw,112px) clamp(64px,8vw,120px)}
+.srch h1{font:400 clamp(44px,6vw,88px)/1 var(--mbd-editorial,var(--serif));letter-spacing:-.02em;margin:0 0 32px}
+.srch .sr-form{max-width:42rem;margin-bottom:20px}
+.srch .sr-form label{display:block;font:400 17px/1.5 var(--sans);color:var(--muted);margin-bottom:12px}
+.srch .sr-form div{display:flex;gap:10px}
+.srch .sr-form input{flex:1;min-width:0;font:400 17px/1.4 var(--sans);color:var(--ink);background:var(--paper-hi);border:1px solid var(--rule-strong);border-radius:4px;padding:12px 14px}
+.srch .sr-form button,.srch .sr-more{font:500 15px/1 var(--sans);color:var(--paper);background:var(--ink);border:0;border-radius:4px;padding:0 20px;cursor:pointer}
+.srch .sr-form input:focus-visible,.srch .sr-form button:focus-visible,.srch .sr-more:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.srch .sr-status{color:var(--muted);font-size:15px;margin:0 0 32px;min-height:1.5em}
+.srch #sr-results{max-width:52rem}
+.srch .sr-group{border-top:1px solid var(--rule);padding:20px 0 28px}
+.srch .sr-group h2{font:500 var(--t-small,14px)/1.3 var(--sans);color:var(--faint);margin:0 0 8px}
+.srch .sr-group ul{list-style:none;padding:0;margin:0}
+.srch .sr-group li{padding:12px 0}
+.srch .sr-group a{font:400 clamp(22px,2vw,26px)/1.2 var(--mbd-editorial,var(--serif));color:var(--ink);text-decoration:none}
+.srch .sr-group a:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.srch .sr-excerpt{margin:6px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
+.srch .sr-excerpt mark{background:none;color:var(--ink);font-weight:600}
+.srch .sr-more{background:none;color:var(--link,var(--ink));padding:8px 0;text-decoration:underline;text-underline-offset:4px}
+</style>

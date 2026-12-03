@@ -16,17 +16,20 @@ export interface Props {
   lang?: Locale;
   /** Image credits shown in the footer colophon. */
   credits?: string[];
+  /** Reachable by URL, kept out of search engines, the sitemap and site search. */
+  noindex?: boolean;
 }
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pathname = new URL(Astro.request.url).pathname;
 const detectedLocale = getLocaleFromPath(pathname, base);
-const { title, description, ogImage, lang = detectedLocale, credits = [] } = Astro.props;
+const { title, description, ogImage, lang = detectedLocale, credits = [], noindex = false } = Astro.props;
 const finalDescription = description ?? (lang === 'de'
   ? "Missional by Design — Strategische Gestaltung, theologische Reflexion und Innovation im Dienst für Gemeinden, Gründungen und alle, die Technologie für menschliches Gedeihen entwickeln."
   : "Missional by Design — Strategic design, theological reflection, and ministry innovation for churches, startups, and the teams building technology for human flourishing.");
 ---
-<EditorialLayout title={title} description={finalDescription} ogImage={ogImage} lang={lang} credits={credits} bodyClass="site-page">
+<EditorialLayout title={title} description={finalDescription} ogImage={ogImage} lang={lang} credits={credits} noindex={noindex} bodyClass="site-page">
   <link slot="head" rel="stylesheet" href={`${base}/assets/editorial/site.css?v=1`} />
+  <slot name="head" slot="head" />
   <slot />
 </EditorialLayout>

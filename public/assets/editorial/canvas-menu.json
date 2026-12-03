@@ -4,21 +4,21 @@
     "label": "Church canvas",
     "label_de": "Canvas für Gemeinden",
     "description": "Listen, clarify your missional identity, shape a next step",
-    "description_de": "Zuhören, die missionale Identität klären, einen nächsten Schritt gestalten"
+    "description_de": "Die aktuelle Fassung, auf Englisch"
   },
   {
     "href": "/missional-canvas/#nonprofit",
     "label": "Christian nonprofit",
-    "label_de": "Christliche Nonprofits",
-    "description": "Draft adaptation for review",
-    "description_de": "Entwurf zur Prüfung"
+    "label_de": "Christliche Werke",
+    "description": "The same nine areas for a mission-driven organization",
+    "description_de": "Für gemeinnützige Werke, auf Englisch"
   },
   {
     "href": "/missional-canvas/#business",
     "label": "Christian business",
     "label_de": "Christliche Unternehmen",
-    "description": "Draft adaptation for review",
-    "description_de": "Entwurf zur Prüfung"
+    "description": "The same nine areas for a business run as a calling",
+    "description_de": "Für Unternehmen mit christlichem Auftrag, auf Englisch"
   },
   {
     "href": "/canvas-guide/",
@@ -27,5 +27,11 @@
     "label_de": "Workshop-Leitfaden",
     "description": "Run the canvas with your team",
     "description_de": "Den Canvas im Team durchführen"
+  },
+  {
+    "href": "/de/ministry-model-canvas/",
+    "only": "de",
+    "label_de": "Canvas von 2024",
+    "description_de": "Die frühere Fassung, vollständig auf Deutsch"
   }
 ]

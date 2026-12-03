@@ -1,9 +1,8 @@
 ---
 // The editorial system from study 4 (23 October 2026): light-first, dark as an option, scroll-linked light.
 // Styles and motion live in public/assets/editorial/ (editorial.css, editorial.js) so the reference deep dives can share them.
-import LibraryMenu from '../components/library/LibraryMenu.astro';
-import ResearchMenu from '../components/library/ResearchMenu.astro';
-import CanvasMenu from '../components/library/CanvasMenu.astro';
+import SiteNav from '../components/SiteNav.astro';
+import SiteFooter from '../components/SiteFooter.astro';
 import { altLocalePath, type Locale } from '../i18n/ui';
 
 export interface Props {
@@ -15,11 +14,13 @@ export interface Props {
   credits?: string[];
   /** Optional body class, used by the content pages that share this frame (see BaseLayout). */
   bodyClass?: string;
+  /** Keep the page reachable by URL but out of search engines, the sitemap and site search. */
+  noindex?: boolean;
 }
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pathname = new URL(Astro.request.url).pathname;
-const { title, description, lang = 'en', credits = [], bodyClass } = Astro.props;
+const { title, description, lang = 'en', credits = [], bodyClass, noindex = false } = Astro.props;
 const de = lang === 'de';
 const ogImage = Astro.props.ogImage ?? (pathname.includes('framework') ? '/assets/og/missional-framework.jpg' : '/assets/og/missional-home.jpg');
 const siteUrl = 'https://missional.design';
@@ -28,22 +29,11 @@ const otherHref = altLocalePath(pathname, de ? 'en' : 'de', base);
 const ed = `${base}/assets/editorial`;
 const brand = `${base}/assets/brand`;
 const fullTitle = title === 'Missional by Design' ? title : `${title} — Missional by Design`;
-const links = [
-  { href: `${prefix}/framework/`, label: de ? 'Prinzipien' : 'Principles' },
-  { href: `${base}/patterns/`, label: de ? 'Patterns (EN)' : 'Patterns' },
-  { href: `${base}/apps/`, label: de ? 'App-Bibliothek (EN)' : 'App library', library: true },
-  { href: `${base}/research/`, label: de ? 'Forschung (EN)' : 'Research', research: true },
-  { href: `${base}/building-tools/`, label: de ? 'Werkzeuge' : 'Tools', en: de },
-  { href: '', label: '', sep: true },
-  { href: `${base}/missional-canvas/`, label: de ? 'Canvas (EN)' : 'Canvas', canvas: true },
-  { href: `${prefix}/about/`, label: de ? 'Über mich' : 'About' },
-];
-const current = (href: string) => pathname.replace(/\/$/, '') === href.replace(/\/$/, '') ? 'page' : pathname.startsWith(href) ? 'location' : undefined;
 // Pages without a counterpart: the legal pages carry both languages; the canvas exists in English only.
 const bare = pathname.replace(/\/$/, '');
 const bilingual = [`${base}/impressum`, `${base}/datenschutz`, `${base}/barrierefreiheit`].includes(bare);
-const englishOnly = bare === `${base}/missional-canvas` || bare === `${base}/research/digital-spiritual-formation` || /^\/(apps|organizations|screens|flows|building-tools)(\/|$)/.test(bare);
-const englishNote = bare === `${base}/research/digital-spiritual-formation` ? 'paper in English' : bare.startsWith(`${base}/building-tools`) ? 'building tools in English' : bare === `${base}/missional-canvas` ? 'canvas in English' : 'app library in English';
+// English-only pages offer German readers a way back to the German entry instead of a switch.
+const englishOnly = !de && !bilingual && (bare === `${base}/missional-canvas` || bare === `${base}/research/digital-spiritual-formation` || bare === `${base}/search` || bare === `${base}/404` || /^\/(apps|organizations|screens|flows|building-tools)(\/|$)/.test(bare));
 ---
 <!doctype html>
 <html lang={lang}>
@@ -54,6 +44,8 @@ const englishNote = bare === `${base}/research/digital-spiritual-formation` ? 'p
 {description && <meta name="description" content={description} />}
 <link rel="icon" type="image/svg+xml" href={`${brand}/rock-mark-light.svg`} />
 <link rel="apple-touch-icon" href={`${brand}/rock-mark-180.png?v=identity-1`} />
+{noindex && <meta name="robots" content="noindex" />}
+<meta property="og:site_name" content="Missional by Design" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content={`${siteUrl}${pathname}`} />
 <meta property="og:title" content={title} />
@@ -63,8 +55,8 @@ const englishNote = bare === `${base}/research/digital-spiritual-formation` ? 'p
 <meta property="twitter:title" content={title} />
 {description && <meta property="twitter:description" content={description} />}
 <meta property="twitter:image" content={`${siteUrl}${ogImage}`} />
-<link rel="canonical" href={`${siteUrl}${pathname}`} />
-{!englishOnly && !bilingual && <link rel="alternate" hreflang={de ? 'en' : 'de'} href={`${siteUrl}${otherHref}`} />}
+{!noindex && <link rel="canonical" href={`${siteUrl}${pathname}`} />}
+{!noindex && !englishOnly && !bilingual && <link rel="alternate" hreflang={de ? 'en' : 'de'} href={`${siteUrl}${otherHref}`} />}
 <meta name="theme-color" content="#f6f8fa" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#0a141e" media="(prefers-color-scheme: dark)" />
 <link rel="preload" href={`${brand}/instrument-serif.woff2`} as="font" type="font/woff2" crossorigin />
@@ -72,6 +64,7 @@ const englishNote = bare === `${base}/research/digital-spiritual-formation` ? 'p
 <script is:inline src={`${ed}/editorial.js?v=3`}></script>
 <link rel="stylesheet" href={`${ed}/research-nav.css`} />
 <script is:inline defer src={`${ed}/research-nav.js`}></script>
+<link rel="stylesheet" href={`${ed}/site-shell.css?v=1`} />
 <slot name="head" />
 </head>
 <body class={bodyClass}>
@@ -103,8 +96,8 @@ const englishNote = bare === `${base}/research/digital-spiritual-formation` ? 'p
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">{de ? 'Menü' : 'Menu'}</button>
     <nav class="nav" id="nav" aria-label={de ? 'Hauptnavigation' : 'Main'}>
-      {links.map(l => l.sep ? <span class="nav-sep" aria-hidden="true"></span> : l.canvas ? <CanvasMenu de={de}/> : l.library ? <LibraryMenu de={de}/> : l.research ? <ResearchMenu de={de}/> : <a href={l.href} aria-current={current(l.href)} data-patterns-menu={l.href === `${base}/patterns/` ? '' : undefined}>{l.label}{l.en && <span class="en-tag"> (EN)</span>}</a>)}
-      <span class="meta">{bilingual ? <span class="lang-note" aria-label="This page contains both languages">EN / DE</span> : englishOnly ? <span class="lang-note">EN <small>({englishNote})</small></span> : <span class="lang-switch" role="group" aria-label={de ? 'Sprache' : 'Language'}>{de ? <><a href={otherHref} lang="en" hreflang="en" title="English">EN</a><span aria-hidden="true">/</span><span class="lang-current" aria-current="true" title="Deutsch">DE</span></> : <><span class="lang-current" aria-current="true" title="English">EN</span><span aria-hidden="true">/</span><a href={otherHref} lang="de" hreflang="de" title="Deutsch">DE</a></>}</span>}<button class="theme-btn" type="button" data-theme-toggle aria-label={de ? 'Zum dunklen Design wechseln' : 'Switch to dark theme'} title={de ? 'Dunkles Design' : 'Dark theme'}><svg class="i-moon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path fill="currentColor" d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></svg><svg class="i-sun" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path fill="currentColor" d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></svg></button></span>
+      <SiteNav de={de} pathname={bare.replace(base, '') + '/'} />
+      <span class="meta">{bilingual ? <span class="lang-note" aria-label="This page contains both languages">EN / DE</span> : englishOnly ? <span class="lang-switch shell-lang" role="group" aria-label="Language"><span class="lang-current" aria-current="true" title="English">EN</span><span aria-hidden="true">/</span><a href={`${base}/de/`} lang="de" hreflang="de" title="Zur deutschen Startseite (diese Seite gibt es nur auf Englisch)">DE</a></span> : <span class="lang-switch" role="group" aria-label={de ? 'Sprache' : 'Language'}>{de ? <><a href={otherHref} lang="en" hreflang="en" title="English">EN</a><span aria-hidden="true">/</span><span class="lang-current" aria-current="true" title="Deutsch">DE</span></> : <><span class="lang-current" aria-current="true" title="English">EN</span><span aria-hidden="true">/</span><a href={otherHref} lang="de" hreflang="de" title="Deutsch">DE</a></>}</span>}<button class="theme-btn" type="button" data-theme-toggle aria-label={de ? 'Zum dunklen Design wechseln' : 'Switch to dark theme'} title={de ? 'Dunkles Design' : 'Dark theme'}><svg class="i-moon" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path fill="currentColor" d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,104.84,104.84,0,0,0-52.91,37A104,104,0,0,0,136,224a103.09,103.09,0,0,0,62.52-20.88,104.84,104.84,0,0,0,37-52.91A8,8,0,0,0,233.54,142.23ZM188.9,190.34A88,88,0,0,1,65.66,67.11a89,89,0,0,1,31.4-26A106,106,0,0,0,96,56,104.11,104.11,0,0,0,200,160a106,106,0,0,0,14.92-1.06A89,89,0,0,1,188.9,190.34Z"/></svg><svg class="i-sun" viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path fill="currentColor" d="M120,40V16a8,8,0,0,1,16,0V40a8,8,0,0,1-16,0Zm72,88a64,64,0,1,1-64-64A64.07,64.07,0,0,1,192,128Zm-16,0a48,48,0,1,0-48,48A48.05,48.05,0,0,0,176,128ZM58.34,69.66A8,8,0,0,0,69.66,58.34l-16-16A8,8,0,0,0,42.34,53.66Zm0,116.68-16,16a8,8,0,0,0,11.32,11.32l16-16a8,8,0,0,0-11.32-11.32ZM192,72a8,8,0,0,0,5.66-2.34l16-16a8,8,0,0,0-11.32-11.32l-16,16A8,8,0,0,0,192,72Zm5.66,114.34a8,8,0,0,0-11.32,11.32l16,16a8,8,0,0,0,11.32-11.32ZM48,128a8,8,0,0,0-8-8H16a8,8,0,0,0,0,16H40A8,8,0,0,0,48,128Zm80,80a8,8,0,0,0-8,8v24a8,8,0,0,0,16,0V216A8,8,0,0,0,128,208Zm112-88H216a8,8,0,0,0,0,16h24a8,8,0,0,0,0-16Z"/></svg></button></span>
     </nav>
   </div>
   <div class="progress" aria-hidden="true"><i></i></div>
@@ -114,21 +107,6 @@ const englishNote = bare === `${base}/research/digital-spiritual-formation` ? 'p
   <slot />
 </main>
 
-<footer class="foot">
-  <div class="wrap g">
-    <div class="who">
-      <span class="wordmark"><img class="on-light" src={`${brand}/wordmark-rule-horizontal-light.svg`} alt="Missional by Design" width="135" height="20" /><img class="on-dark" src={`${brand}/wordmark-rule-horizontal-dark.svg`} alt="Missional by Design" width="135" height="20" /></span>
-      <p>{de ? 'Eine offene Ressource von Tobias Treppmann.' : 'An open resource by Tobias Treppmann.'}</p>
-      <p>© 2026</p>
-    </div>
-    <nav aria-label={de ? 'Weitere Seiten' : 'More'}>
-      <a href={`${prefix}/blog/`}>{de ? 'Texte' : 'Writing'}</a><a href="https://missionalbydesign.substack.com/">{de ? 'Newsletter (EN)' : 'Newsletter'}</a><a href={`${base}/impressum`}>Impressum</a><a href={`${base}/datenschutz`}>Datenschutz</a><a href={`${base}/barrierefreiheit`}>Barrierefreiheit</a>
-    </nav>
-    {credits.length > 0 && <div class="colophon">
-      <b>{de ? 'Bildnachweise' : 'Image credits'}</b>
-      {credits.map((c, i) => <>{i > 0 && <br />}<span>{c}</span></>)}
-    </div>}
-  </div>
-</footer>
+<SiteFooter de={de} credits={credits} />
 </body>
 </html>

@@ -4,6 +4,7 @@ import json, re, struct
 from html import escape as html_escape
 from xml.sax.saxutils import escape
 import pattern_nav
+import site_shell
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / 'dist'
@@ -100,7 +101,9 @@ for path in sorted(DIST.rglob('index.html')):
         if a and lead_end > 0:
             text = text[:lead_end+4] + '<p class="lib-example-app" data-app-profile-link>Observed in <a href="'+a['url']+'">'+html_escape(a['name'])+'</a>: app profile, research screenshots and design review.</p>' + text[lead_end+4:]
     text = text.replace('href="https://missional.design/reference/" aria-current="page">Patterns<', 'href="https://missional.design/patterns/" aria-current="location">Patterns<').replace('href="https://missional.design/reference/">Patterns<', 'href="https://missional.design/patterns/">Patterns<')
-    # One Patterns menu in every header; the overview by area; wayfinding on each pattern page.
+    # One header and footer on every page (site_shell), then one Patterns menu in every header; the overview by area; wayfinding on each pattern page.
+    text = site_shell.imported(text, rel)
+    text = site_shell.brand(text)
     text = pattern_nav.add_menu(text, rel)
     if rel == 'patterns':
         text = pattern_nav.overview(text)
@@ -116,41 +119,12 @@ for path in sorted(DIST.rglob('index.html')):
     # Social cards keep their file names; a version query makes LinkedIn, Slack and others fetch the current image.
     # Raise OG_VERSION whenever cards in public/assets/og are regenerated. Covers Astro and imported pages alike.
     text = OG_IMAGE.sub(lambda m: m.group(1) + '?v=' + OG_VERSION, text)
-    # Add the same native disclosure menu to imported reference mastheads.
-    about = '<a href="https://missional.design/about/" data-site-about>'
-    if about in text:
-        text = text.replace('<a href="/screens/">Apps</a>', '')
-        items = json.loads((ROOT / 'public/assets/editorial/research-navigation.json').read_text())
-        links = ''.join('<a href="'+i['href']+'"><strong>'+html_escape(i['label'])+'</strong><span>'+html_escape(i['description'])+'</span></a>' for i in items)
-        menu = '<details class="research-menu"><summary>App library<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary><div class="research-menu-links" role="group" aria-label="App library and patterns">'+links+'</div></details>'
-        if 'class="research-menu"' not in text:
-            tools = '<a href="https://missional.design/building-tools/">'
-            text = text.replace(tools, menu + tools, 1) if tools in text else text.replace(about, menu + about, 1)
-    # Canvas (churches and mission) moves out of the product-design group: after Tools, behind a divider.
-    canvas_link = '<a href="https://missional.design/missional-canvas/">Canvas</a>'
-    about_link = '<a href="https://missional.design/about/" data-site-about>'
-    if canvas_link in text and about_link in text and 'data-canvas-menu' not in text:
-        items = json.loads((ROOT / 'public/assets/editorial/canvas-menu.json').read_text())
-        clinks = ''.join('<a href="'+i['href']+'"><strong>'+html_escape(i['label'])+'</strong><span>'+html_escape(i['description'])+'</span></a>' for i in items)
-        cmenu = ('<span class="nav-sep" aria-hidden="true"></span><details class="research-menu" data-canvas-menu><summary>Canvas<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary>'
-                 '<div class="research-menu-links" role="group" aria-label="Canvas for churches and mission">'+clinks+'</div></details>')
-        text = text.replace(canvas_link, '', 1).replace(about_link, cmenu + about_link, 1)
-    # Research menu after the App library menu, on native and imported mastheads alike.
-    if 'class="research-menu"' in text and 'data-research-sections' not in text:
-        sections = json.loads((ROOT / 'public/assets/editorial/research-sections.json').read_text())
-        here = '/' + rel + '/'
-        in_research = rel == 'research' or rel.startswith('research/')
-        rlinks = ''.join('<a href="'+i['href']+'"'+(' aria-current="page"' if i['href'] == here else '')+'><strong>'+html_escape(i['label'])+'</strong><span>'+html_escape(i['description'])+'</span></a>' for i in sections)
-        rmenu = ('<details class="research-menu" data-research-sections><summary'+(' class="is-current"' if in_research else '')+'>Research<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></summary>'
-                 '<div class="research-menu-links" role="group" aria-label="Research">'+rlinks+'</div></details>')
-        end = text.find('</details>', text.find('class="research-menu"')) + len('</details>')
-        text = text[:end] + rmenu + text[end:]
-        if in_research:  # imported research pages marked Patterns as the current section
-            text = text.replace('<a class="pmenu-link" href="/patterns/" aria-current="location">', '<a class="pmenu-link" href="/patterns/">', 1)
-        if '/assets/editorial/research-nav.css' not in text:
-            text = text.replace('</head>', '<link rel="stylesheet" href="/assets/editorial/research-nav.css"><script defer src="/assets/editorial/research-nav.js"></script></head>')
-        if 'src="/editorial.js' not in text:
-            text = text.replace('</head>', '<script defer src="/editorial.js"></script></head>')
+    # Imported mastheads load the shared menu behavior.
+    if '<nav class="e-nav"' in text and '/assets/editorial/research-nav.css' not in text:
+        text = text.replace('</head>', '<link rel="stylesheet" href="/assets/editorial/research-nav.css"><script defer src="/assets/editorial/research-nav.js"></script></head>')
+    if '<nav class="e-nav"' in text and 'src="/editorial.js' not in text:
+        text = text.replace('</head>', '<script defer src="/editorial.js"></script></head>')
+    text = site_shell.searchable(text, rel)
     path.write_text(text)
     rel = path.parent.relative_to(DIST).as_posix()
     if rel.startswith('demos') or 'content="noindex"' in text or 'http-equiv="refresh"' in text or 'http-equiv="Refresh"' in text:
@@ -158,6 +132,10 @@ for path in sorted(DIST.rglob('index.html')):
     rel = path.parent.relative_to(DIST).as_posix()
     url = 'https://missional.design/' + ('' if rel == '.' else rel + '/')
     urls.append(url)
+# The not-found page (served by GitHub Pages for any unknown address) gets the same Patterns menu; it stays out of the sitemap and search.
+nf = DIST / '404.html'
+if nf.exists():
+    nf.write_text(pattern_nav.add_menu(site_shell.brand(nf.read_text()), '404'))
 (DIST / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join('<url><loc>' + escape(u) + '</loc></url>\n' for u in urls) + '</urlset>\n')
 (DIST / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://missional.design/sitemap.xml\n')
 print('Unified sitemap:', len(urls), 'pages')

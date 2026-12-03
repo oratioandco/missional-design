@@ -1,0 +1,52 @@
+---
+// GitHub Pages serves dist/404.html for any unknown address, so every link here is root-absolute.
+// noindex: kept out of search engines, the sitemap and site search (finalize-reference.py skips it too).
+import BaseLayout from '../layouts/BaseLayout.astro';
+const routes = [
+  { href: '/guides/', label: 'Start here', text: 'Decision guides for what you are working on' },
+  { href: '/patterns/', label: 'Patterns', text: 'Design options side by side, with the research' },
+  { href: '/apps/', label: 'App library', text: 'Faith apps, their screens and how they treat people' },
+  { href: '/framework/', label: 'Principles', text: 'Ten principles for building technology for faith' },
+  { href: '/missional-canvas/', label: 'Canvas', text: 'Discern a next step with your church or team' },
+  { href: '/blog/', label: 'Writing', text: 'Essays on faith, design and technology' },
+];
+---
+<BaseLayout title="Page not found" description="This address does not lead to a page on Missional by Design." lang="en" noindex>
+  <section class="nf container">
+    <p class="hero-label">Page not found</p>
+    <h1>Nothing is here,<br />but you are not lost.</h1>
+    <p class="nf-lead">The address may have changed, or a letter slipped. Search for what you came for, or take one of the main ways in.</p>
+    <form class="nf-search" action="/search/" method="get" role="search">
+      <label for="nf-q">Search the site</label>
+      <div><input id="nf-q" name="q" type="search" placeholder="Prayer, AI memory, reading plans…" autocomplete="off" /><button type="submit">Search</button></div>
+    </form>
+    <ul class="nf-routes">
+      {routes.map(r => <li><a href={r.href}><strong>{r.label}</strong><span>{r.text}</span></a></li>)}
+    </ul>
+    <p class="nf-home"><a href="/">Go to the home page</a></p>
+    <p class="nf-de" lang="de" hidden>Diese Seite gibt es nicht. <a href="/de/">Zur deutschen Startseite</a></p>
+  </section>
+  <script is:inline>if(/^\/de(\/|$)/.test(location.pathname)){var d=document.querySelector('.nf-de');if(d)d.hidden=false;}</script>
+</BaseLayout>
+
+<style>
+.nf{padding-block:clamp(48px,8vw,128px) clamp(64px,8vw,120px)}
+.nf h1{font:400 clamp(44px,6.4vw,96px)/.98 var(--mbd-editorial,var(--serif));letter-spacing:-.022em;margin:0 0 28px;max-width:16ch}
+.nf-lead{max-width:38rem;font-size:clamp(18px,1.6vw,21px);line-height:1.6;color:var(--muted);margin:0 0 40px}
+.nf-search{max-width:38rem;margin-bottom:56px}
+.nf-search label{display:block;font:500 var(--t-small,14px)/1.4 var(--sans);color:var(--ink);margin-bottom:10px}
+.nf-search div{display:flex;gap:10px}
+.nf-search input{flex:1;min-width:0;font:400 17px/1.4 var(--sans);color:var(--ink);background:var(--paper-hi);border:1px solid var(--rule-strong);border-radius:4px;padding:12px 14px}
+.nf-search button{font:500 15px/1 var(--sans);color:var(--paper);background:var(--ink);border:0;border-radius:4px;padding:0 20px;cursor:pointer}
+.nf-search input:focus-visible,.nf-search button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.nf-routes{list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--rule)}
+.nf-routes li{border-bottom:1px solid var(--rule)}
+.nf-routes a{display:block;padding:20px 24px 22px 0;text-decoration:none;color:var(--ink)}
+.nf-routes strong{display:block;font:400 clamp(24px,2.2vw,30px)/1.15 var(--mbd-editorial,var(--serif));margin-bottom:6px}
+.nf-routes span{display:block;font-size:15px;line-height:1.5;color:var(--muted)}
+.nf-routes a:hover strong{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.nf-home a,.nf-de a{text-decoration:underline;text-underline-offset:4px}
+.nf-de{margin-top:12px;color:var(--muted)}
+@media(max-width:900px){.nf-routes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.nf-routes{grid-template-columns:1fr}.nf-routes a{padding-right:0}.nf h1{font-size:44px}}
+</style>
