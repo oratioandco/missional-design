@@ -1,0 +1,80 @@
+// Published essays for the RSS feeds (/rss.xml in English, /de/rss.xml in German).
+// Title, description and full text are read from the built page at build time, so
+// nothing here repeats an essay's words. Add an essay when it is published and
+// listed on /blog/ or /de/blog/; drafts and noindex pages (e.g. churches-and-startups) stay out.
+// Dates: first commit of each essay (calling pieces: in the bible-faith-patterns reference).
+
+import type { Locale } from '../i18n/ui';
+
+export type ArticleSource =
+  /** An Astro page in src/pages. */
+  | { kind: 'page'; load: () => Promise<{ default: unknown }> }
+  /** Public HTML imported from the reference checkout (public/…/index.html). */
+  | { kind: 'public'; file: string };
+
+export interface Article {
+  locale: Locale;
+  /** Site path with trailing slash; the absolute URL is the feed item's link and guid. */
+  path: string;
+  /** ISO date (YYYY-MM-DD) of first publication. */
+  datePublished: string;
+  source: ArticleSource;
+}
+
+export const site = 'https://missional.design';
+
+export const articles: Article[] = [
+  {
+    locale: 'en',
+    path: '/blog/who-does-the-thinking/',
+    datePublished: '2026-11-20',
+    source: { kind: 'page', load: () => import('../pages/blog/who-does-the-thinking.astro') },
+  },
+  {
+    locale: 'en',
+    path: '/blog/which-rock/',
+    datePublished: '2026-10-15',
+    source: { kind: 'page', load: () => import('../pages/blog/which-rock.astro') },
+  },
+  {
+    locale: 'en',
+    path: '/calling/rocks/',
+    datePublished: '2026-10-11',
+    source: { kind: 'public', file: 'public/calling/rocks/index.html' },
+  },
+  {
+    locale: 'en',
+    path: '/calling/',
+    datePublished: '2026-10-09',
+    source: { kind: 'public', file: 'public/calling/index.html' },
+  },
+  {
+    locale: 'de',
+    path: '/de/blog/who-does-the-thinking/',
+    datePublished: '2026-11-20',
+    source: { kind: 'page', load: () => import('../pages/de/blog/who-does-the-thinking.astro') },
+  },
+  {
+    locale: 'de',
+    path: '/de/blog/which-rock/',
+    datePublished: '2026-10-15',
+    source: { kind: 'page', load: () => import('../pages/de/blog/which-rock.astro') },
+  },
+];
+
+export const feeds: Record<Locale, { path: string; title: string; description: string; language: string; home: string }> = {
+  en: {
+    path: '/rss.xml',
+    title: 'Missional by Design – Writing',
+    description: 'Essays on missional design, digital formation and the calling of people who build technology for faith.',
+    language: 'en',
+    home: `${site}/blog/`,
+  },
+  de: {
+    path: '/de/rss.xml',
+    title: 'Missional by Design – Texte',
+    description: 'Essays über missionale Gestaltung, digitale Prägung und die Berufung derer, die Technologie für den Glauben entwickeln.',
+    language: 'de',
+    home: `${site}/de/blog/`,
+  },
+};
