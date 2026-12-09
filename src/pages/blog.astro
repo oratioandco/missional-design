@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { publishedLabel } from '../lib/articles';
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 ---
 
@@ -17,28 +18,28 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
     <div class="container">
       <div style="max-width: 900px;">
         <a href={`${base}/blog/who-does-the-thinking/`} class="post-card">
-          <div class="post-card-meta"><span class="post-card-tag">Essay · 2026</span></div>
+          <div class="post-card-meta"><span class="post-card-tag">Essay · {publishedLabel('/blog/who-does-the-thinking/', 'en')}</span></div>
           <h2 class="post-card-title">Who Does the Thinking?</h2>
           <p class="post-card-excerpt">AI help, Bible study and the parts of faith we shouldn’t hand over. Most help gives access to the text; some does the person’s own part. Where is the line for a study, a prayer or a sermon?</p>
           <div class="post-card-read">Read the essay →</div>
         </a>
 
         <a href={`${base}/blog/which-rock/`} class="post-card">
-          <div class="post-card-meta"><span class="post-card-tag">Essay · 2026</span></div>
+          <div class="post-card-meta"><span class="post-card-tag">Essay · {publishedLabel('/blog/which-rock/', 'en')}</span></div>
           <h2 class="post-card-title">On Which Rock Are We Building?</h2>
           <p class="post-card-excerpt">AI, spiritual formation and our responsibilities toward God, the church and our neighbors. What does success mean when people need a product less?</p>
           <div class="post-card-read">Read the essay →</div>
         </a>
 
         <a href="/calling/" class="post-card">
-          <div class="post-card-meta"><span class="post-card-tag">Calling · 2026</span></div>
+          <div class="post-card-meta"><span class="post-card-tag">Calling · {publishedLabel('/calling/', 'en')}</span></div>
           <h2 class="post-card-title">Workers in God’s field</h2>
           <p class="post-card-excerpt">The calling of people who build technology for faith: its joy and its weight, and the spiritual, theological, ethical and legal responsibility it carries.</p>
           <div class="post-card-read">Read the essay →</div>
         </a>
 
         <a href="/calling/rocks/" class="post-card">
-          <div class="post-card-meta"><span class="post-card-tag">Essay · 2026</span></div>
+          <div class="post-card-meta"><span class="post-card-tag">Essay · {publishedLabel('/calling/rocks/', 'en')}</span></div>
           <h2 class="post-card-title">When Silicon Catches the Light</h2>
           <p class="post-card-excerpt">Rocks that speak, tools that reflect, and the calling to make Christ known: silicon, Berlin’s television tower, and the design decisions that carry our intent.</p>
           <div class="post-card-read">Read the essay →</div>
