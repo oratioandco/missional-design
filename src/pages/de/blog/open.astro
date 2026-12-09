@@ -1,0 +1,41 @@
+---
+import ReflectionLayout from '../../../layouts/ReflectionLayout.astro';
+import EmailLink from '../../../components/EmailLink.astro';
+import library from '../../../data/app-library.json';
+import patternAreas from '../../../data/pattern-areas.json';
+// Ankündigung zum Start (Launch-Review Phase 2, 9. Dez. 2026), aus denselben Fakten wie /blog/open/ neu geschrieben.
+// Zahlen kommen beim Build aus den Daten. Share-Karte: public/assets/og/essay-open-de.jpg.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const nf = new Intl.NumberFormat('de-DE');
+const patterns = patternAreas.areas.reduce((n: number, a: { slugs: string[] }) => n + a.slugs.length, 0);
+const apps = nf.format(library.apps.length);
+const screens = nf.format(library.screens.length);
+---
+<ReflectionLayout lang="de" title="Missional by Design ist online" subtitle="Gestaltungsmuster, eine App-Bibliothek und Werkzeuge für alle, die Bibel-, Gebets- und KI-Apps entwickeln, und für die Gemeinden, die sie einsetzen.">
+ <p>Um sechs Uhr morgens öffnet jemand eine Bibel-App. Um Mitternacht tippt jemand ein Gebet. Jemand fragt eine KI, was ein Vers bedeutet. Hinter jedem dieser Momente stehen Dutzende kleiner Entscheidungen eines Teams: Was fragt die App ab, was merkt sie sich, wie antwortet sie, was zählt sie?</p>
+ <p>Missional by Design hilft, diese Entscheidungen gut zu treffen. Die Seite ist frei zugänglich, kostenlos nutzbar und steht unter CC BY 4.0. Die Muster und die App-Bibliothek gibt es nur auf Englisch.</p>
+
+ <h2>Am besten gleich ausprobieren</h2>
+ <p>Der schnellste Einstieg ist das <a href={`${base}/patterns/giving/#try-give`} hreflang="en">Muster zum Spenden</a>. Es zeigt in einem bedienbaren Handy-Prototyp elf Wege, wie eine Glaubens-App um Geld bitten kann. Die Spanne reicht von einer App, die jede Gabe an die Gemeinde der spendenden Person weiterleitet, über eine offene Kostenaufstellung bis zu Druck und Versprechen, wie sie manche Apps noch einsetzen. Man kann die Perspektive wechseln, etwa zu jemandem, dem das Geld diesen Monat knapp ist, oder zu jemandem, der gerade ein Gebetsanliegen geteilt hat. Dann sieht man, was jede Option mit diesen Menschen macht. Bezahlt wird dabei nichts.</p>
+ <p>Alle Muster sind so aufgebaut. Die Optionen stehen nebeneinander auf einem Spektrum. Zu jeder Option gibt es die Apps, in denen sie vorkommt, die Forschung dazu und was sie erleichtert oder erschwert.</p>
+
+ <h2>Was es hier gibt</h2>
+ <ul>
+  <li><strong><a href={`${base}/patterns/`} hreflang="en">{patterns} Gestaltungsmuster</a></strong> zu Bibellesen, Gebet, Gemeinschaft, KI, Angeboten für Kinder und Geld, jedes mit einem funktionierenden Prototyp.</li>
+  <li><strong><a href={`${base}/apps/`} hreflang="en">Eine App-Bibliothek</a></strong> mit {apps} Bibel- und Glaubens-Apps und {screens} annotierten Screenshots.</li>
+  <li><strong><a href={`${base}/de/framework/`}>Zehn Prinzipien</a></strong>, die christliche Berufung mit der Verantwortung in der Produktgestaltung verbinden.</li>
+  <li><strong><a href={`${base}/de/building-tools/`}>Werkzeuge für Teams</a></strong>: den <a href={`${base}/missional-canvas/`} hreflang="en">Missional Canvas</a>, um den eigenen Kontext zu erkunden, ein <a href={`${base}/building-tools/worksheet/`} hreflang="en">Arbeitsblatt zu den Prinzipien</a> und eine <a href={`${base}/guides/decision-review/`} hreflang="en">Entscheidungsprüfung</a>.</li>
+  <li><strong><a href={`${base}/de/blog/`}>Essays</a></strong>, zum Beispiel <a href={`${base}/de/blog/who-does-the-thinking/`}>Wer denkt hier eigentlich?</a> über KI-Hilfe, Bibelstudium und das, was wir im Glauben nicht aus der Hand geben sollten.</li>
+ </ul>
+
+ <h2>Für wen die Seite gedacht ist</h2>
+ <p>Für Teams in Produkt, Gestaltung und Entwicklung, die Bibel-, Gebets-, Gemeinde- und KI-Apps bauen. Für Leitende in Gemeinden und Werken, die digitale Werkzeuge auswählen oder in Auftrag geben. Und für alle, die fragen, wie Technologie aussehen kann, die dem Glauben dient.</p>
+
+ <h2>Die Grundfrage</h2>
+ <p>Hinter allem steht eine einzige Frage: Was ist wirklich die gute Nachricht in unserem Kontext? Bewährte Methoden für Aufmerksamkeit, Wachstum und Abonnements sind an sich nicht falsch. Hier geht es darum, wann sie Menschen dienen, wann sie eine Grenze überschreiten und was ein Team stattdessen tun könnte. Regelmäßige Nutzung kann eine wertvolle Praxis stützen. Ein Beleg für geistliches Wachstum ist sie für sich genommen nicht.</p>
+
+ <h2>Helfen Sie mit</h2>
+ <p>Diese Arbeit spricht von Gott und prägt Werkzeuge, mit denen Menschen ihren Glauben leben. Deshalb bleibt sie offen für Korrektur. Jedes Muster nennt die Prüfung, die noch aussteht: theologisch, seelsorglich, rechtlich oder durch Menschen, die die beschriebene Situation selbst erlebt haben. Wenn Sie eine solche Prüfung übernehmen können oder jemanden kennen, der das kann, <a href={`${base}/feedback/`} hreflang="en">melden Sie sich gern</a>.</p>
+ <p>Wenn Sie selbst in diesem Feld arbeiten, <EmailLink label="schreiben Sie mir" /> gern, woran Sie arbeiten und wo die Muster helfen oder zu kurz greifen.</p>
+ <p>Tobias Treppmann</p>
+</ReflectionLayout>

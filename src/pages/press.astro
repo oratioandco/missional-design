@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EmailLink from '../components/EmailLink.astro';
+import library from '../data/app-library.json';
+import patternAreas from '../data/pattern-areas.json';
+// Press kit (launch review Phase 2, 9 Dec 2026). Facts only from the site; counts from the data at build time.
+// Bio follows the About page. Share card: public/assets/og/press.jpg.
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const nf = new Intl.NumberFormat('en-US');
+const patterns = patternAreas.areas.reduce((n: number, a: { slugs: string[] }) => n + a.slugs.length, 0);
+const apps = nf.format(library.apps.length);
+const screens = nf.format(library.screens.length);
+const brand = `${base}/assets/brand`;
+const downloads = [
+  ['Wordmark, horizontal, for light backgrounds', `${brand}/wordmark-rule-horizontal-light.svg`, 'SVG'],
+  ['Wordmark, horizontal, for dark backgrounds', `${brand}/wordmark-rule-horizontal-dark.svg`, 'SVG'],
+  ['Wordmark, stacked, for light backgrounds', `${brand}/wordmark-rule-stacked-light.svg`, 'SVG'],
+  ['Wordmark, stacked, for dark backgrounds', `${brand}/wordmark-rule-stacked-dark.svg`, 'SVG'],
+  ['Rock mark, for light backgrounds', `${brand}/rock-mark-light.svg`, 'SVG'],
+  ['Rock mark, 512 px', `${brand}/rock-mark-512.png`, 'PNG'],
+];
+const images = [
+  ['Share image: home', `${base}/assets/og/missional-home.jpg`],
+  ['Share image: announcement', `${base}/assets/og/essay-open.jpg`],
+  ['Share image: app library', `${base}/assets/og/app-library.jpg`],
+  ['Share image: press', `${base}/assets/og/press.jpg`],
+];
+---
+<BaseLayout title="Press kit" lang="en" ogImage="/assets/og/press.jpg" description="Facts, descriptions, logos and images for writing about Missional by Design.">
+  <section class="hero text-hero">
+    <div class="hero-label">Press kit</div>
+    <h1>Writing about Missional by Design.</h1>
+    <p class="hero-subtitle">Facts, descriptions you can quote, logos and images. Everything here may be used to write about the project.</p>
+  </section>
+
+  <section class="section">
+    <div class="container-narrow press">
+      <h2>In one line</h2>
+      <p class="quote">Missional by Design is an open design reference for the people who build Bible, prayer and AI apps: working patterns, an app library and principles, grounded in Christian reflection.</p>
+
+      <h2>Short description</h2>
+      <p class="quote">Missional by Design helps teams make the small decisions that shape faith apps well. It sets real design options side by side, each in a working prototype, with the apps where it was observed and the research behind it. It is open, free to use and published under CC BY 4.0.</p>
+
+      <h2>Longer description</h2>
+      <div class="quote">
+        <p>Someone opens a Bible app at six in the morning, types a prayer at midnight or asks an AI what a verse means. Each moment rests on decisions a product team made: what the app asks for, what it remembers, how it answers, what it counts.</p>
+        <p>Missional by Design collects those decisions as design patterns. Each pattern sets the options side by side on a spectrum, from conventions in use today to options no app ships yet, and lets visitors try them in a working phone. An app library documents {apps} Bible and faith apps and {screens} screens. Ten principles connect Christian calling with responsibilities in product design, and a missional canvas helps churches and organizations discern their context.</p>
+        <p>The work starts from one question: what really is the good news in our context? It asks when proven practices for attention, growth and subscriptions serve people and when they cross a line. Each pattern names the specialist review it still needs.</p>
+      </div>
+
+      <h2>Facts</h2>
+      <dl class="facts">
+        <dt>Design patterns</dt><dd>{patterns}, each with a working prototype</dd>
+        <dt>App library</dt><dd>{apps} apps, {screens} screens</dd>
+        <dt>Principles</dt><dd>Ten, in five areas</dd>
+        <dt>Tools</dt><dd>Missional canvas, principle worksheet, decision review</dd>
+        <dt>License</dt><dd>CC BY 4.0</dd>
+        <dt>Languages</dt><dd>English, with a German entry for the essays and principles</dd>
+        <dt>Author</dt><dd>Tobias Treppmann</dd>
+        <dt>Website</dt><dd><a href="https://missional.design/">missional.design</a></dd>
+      </dl>
+
+      <h2>About Tobias Treppmann</h2>
+      <p class="quote">Tobias Treppmann is a product designer, theologian and founder of Oratio&amp;Co. He is pursuing an M.A. in Leadership at Kairos University while building Aperto, a digital spiritual formation platform. The Missional by Design framework grew from his 2026 research paper <em>Digital Spiritual Formation in Post-Christian Europe</em>.</p>
+
+      <h2>Logos</h2>
+      <ul class="dl">
+        {downloads.map(([label, href, kind]) => <li><a href={href} download>{label}</a> <span>{kind}</span></li>)}
+      </ul>
+      <p class="note">Please keep the wordmark’s proportions and leave clear space around it. The name is written “Missional by Design”.</p>
+
+      <h2>Images</h2>
+      <ul class="shots">
+        {images.map(([label, src]) => <li><a href={src} download><img src={src} alt={label} width="1200" height="630" /></a><span>{label}</span></li>)}
+      </ul>
+      <p class="note">Screens in the app library show third-party apps for research and commentary; their rights stay with their owners. Prototype screens and share images may be used with credit to Missional by Design.</p>
+
+      <h2>Contact</h2>
+      <p><EmailLink label="Email Tobias" /> · <a href={`${base}/blog/open/`}>Read the announcement</a> · <a href={`${base}/about/`}>About the work</a></p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+.press h2{font:400 clamp(28px,3.4vw,38px)/1.15 var(--mbd-editorial);margin:48px 0 18px}
+.press p,.press dd,.press li{font-size:18px;line-height:1.7}
+.press .quote{border-left:2px solid var(--rule-strong,var(--rule));padding-left:20px}
+.press .quote p{margin-bottom:16px}
+.press .facts{display:grid;grid-template-columns:minmax(140px,max-content) 1fr;gap:10px 28px;margin:0}
+.press .facts dt{font-weight:600}.press .facts dd{margin:0}
+.press .dl{list-style:none;padding:0}.press .dl li{padding:10px 0;border-top:1px solid var(--rule)}.press .dl span{color:var(--muted);font-size:14px;margin-left:8px}
+.press .shots{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px}
+.press .shots img{width:100%;height:auto;border:1px solid var(--rule);border-radius:8px;display:block}
+.press .shots span{display:block;font-size:14px;color:var(--muted);margin-top:8px}
+.press .note{font-size:15px;color:var(--muted)}
+.press a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){.press .facts{grid-template-columns:1fr}.press .facts dd{margin-bottom:10px}}
+</style>

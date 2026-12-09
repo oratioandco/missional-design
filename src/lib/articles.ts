@@ -26,6 +26,12 @@ export const site = 'https://missional.design';
 export const articles: Article[] = [
   {
     locale: 'en',
+    path: '/blog/open/',
+    datePublished: '2026-12-09',
+    source: { kind: 'page', load: () => import('../pages/blog/open.astro') },
+  },
+  {
+    locale: 'en',
     path: '/blog/who-does-the-thinking/',
     datePublished: '2026-11-25',
     source: { kind: 'page', load: () => import('../pages/blog/who-does-the-thinking.astro') },
@@ -47,6 +53,12 @@ export const articles: Article[] = [
     path: '/calling/',
     datePublished: '2026-10-12',
     source: { kind: 'public', file: 'public/calling/index.html' },
+  },
+  {
+    locale: 'de',
+    path: '/de/blog/open/',
+    datePublished: '2026-12-09',
+    source: { kind: 'page', load: () => import('../pages/de/blog/open.astro') },
   },
   {
     locale: 'de',

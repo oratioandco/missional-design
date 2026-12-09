@@ -1,0 +1,41 @@
+---
+import ReflectionLayout from '../../layouts/ReflectionLayout.astro';
+import EmailLink from '../../components/EmailLink.astro';
+import library from '../../data/app-library.json';
+import patternAreas from '../../data/pattern-areas.json';
+// Launch announcement (launch review Phase 2, 9 Dec 2026). Counts come from the data at build time.
+// Share card: public/assets/og/essay-open.jpg (scripts/og-cards.mjs).
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const nf = new Intl.NumberFormat('en-US');
+const patterns = patternAreas.areas.reduce((n: number, a: { slugs: string[] }) => n + a.slugs.length, 0);
+const apps = nf.format(library.apps.length);
+const screens = nf.format(library.screens.length);
+---
+<ReflectionLayout lang="en" title="Missional by Design is open" subtitle="Design patterns, an app library and tools for the people who build Bible, prayer and AI apps, and for the churches who use them.">
+ <p>Someone opens a Bible app at six in the morning. Someone types a prayer at midnight. Someone asks an AI what a verse means. Each of those moments was designed by a team that made dozens of small decisions: what the app asks for, what it remembers, how it answers, what it counts.</p>
+ <p>Missional by Design is a place to make those decisions well. It is open, free to use and published under CC BY 4.0.</p>
+
+ <h2>Start by trying something</h2>
+ <p>The quickest way in is the <a href={`${base}/patterns/giving/#try-give`}>giving pattern</a>. It puts eleven ways a faith app can ask for money into one working phone: from an app that sends every gift to the giver’s own church, through an open cost ledger, to the pressure and promises some apps still use. Switch between givers, including someone short of money this month and someone who has just shared a prayer request, and see what each option does to them. Nothing is paid.</p>
+ <p>Every pattern works the same way. The options sit side by side on a spectrum, each with the apps where it was observed, the research behind it, and what it makes easier and harder.</p>
+
+ <h2>What is here</h2>
+ <ul>
+  <li><strong><a href={`${base}/patterns/`}>{patterns} design patterns</a></strong> for reading, prayer, community, AI, children and money, each with a working prototype.</li>
+  <li><strong><a href={`${base}/apps/`}>An app library</a></strong> of {apps} Bible and faith apps and {screens} screens, captured and annotated.</li>
+  <li><strong><a href={`${base}/framework/`}>Ten principles</a></strong> that connect Christian calling with responsibilities in product design.</li>
+  <li><strong><a href={`${base}/building-tools/`}>Tools for teams</a></strong>: the <a href={`${base}/missional-canvas/`}>missional canvas</a> for discerning a context, a <a href={`${base}/building-tools/worksheet/`}>principle worksheet</a> and a <a href={`${base}/guides/decision-review/`}>decision review</a>.</li>
+  <li><strong><a href={`${base}/blog/`}>Essays</a></strong>, starting with <a href={`${base}/blog/who-does-the-thinking/`}>Who Does the Thinking?</a> on AI help, Bible study and the parts of faith we shouldn’t hand over.</li>
+ </ul>
+
+ <h2>Who it is for</h2>
+ <p>Product teams, designers and developers building Bible, prayer, church and AI apps. Church and ministry leaders choosing or commissioning digital tools. And anyone asking what faithful technology could look like.</p>
+
+ <h2>One question underneath</h2>
+ <p>Behind all of it is one question: what really is the good news in our context? Proven practices for attention, growth and subscriptions are not wrong in themselves. The work here asks when they serve people, when they cross a line, and what a team might do instead. Continued use can support a meaningful practice; it is not, by itself, evidence of spiritual growth.</p>
+
+ <h2>Help us get it right</h2>
+ <p>This work speaks about God and shapes tools people bring their faith to, so it stays open to correction. Each pattern names the review it still needs: theological, pastoral, legal or from people who have lived the situation it describes. If you can offer that kind of review, or know someone who can, please <a href={`${base}/feedback/`}>say so</a>.</p>
+ <p>If you build in this space, <EmailLink label="write to me" /> about what you are working on and where the patterns help or fall short.</p>
+ <p>Tobias Treppmann</p>
+</ReflectionLayout>

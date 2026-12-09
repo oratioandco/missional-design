@@ -93,6 +93,11 @@ function* jobs() {
   yield ['default', card({ kicker: 'A design reference', title: 'Missional by Design', line: 'For the people who build Bible, prayer and AI products.', url: 'missional.design', place: 'assets/brand/silicon-window-v7.webp', pos: '72% center', credit: 'Generated editorial illustration' })];
   const libShots = ['assets/stills/try-citations-inline.jpg', 'assets/stills/try-scope-life.jpg'];
   yield ['app-library', card({ kicker: 'App library', title: 'Faith apps, in practice', line: `${nApps} Bible and faith apps and ${en.format(nScreens)} screens, captured and annotated.`, url: 'missional.design/apps', shots: libShots })];
+  // Launch announcement (blog post /blog/open/): the giving prototype is the way in.
+  const openShots = ['assets/stills/try-give-church.jpg', 'assets/stills/try-give-quiet.jpg'];
+  yield ['essay-open', card({ kicker: `Announcement · ${dateEn('2026-12-09')}`, title: 'Missional by Design is open', line: `Try 11 ways a faith app can ask for money, then browse ${nPatterns} patterns and ${nApps} apps.`, url: 'missional.design/blog/open', shots: openShots })];
+  yield ['essay-open-de', card({ kicker: `Ankündigung · ${dateDe('2026-12-09')}`, title: 'Missional by Design ist online', line: `Elf Wege ausprobieren, wie eine Glaubens-App um Geld bitten kann. Dazu ${nPatterns} Gestaltungsmuster und ${nApps} Apps.`, url: 'missional.design/de/blog/open', shots: openShots })];
+  yield ['press', card({ kicker: 'Press kit', title: 'Missional by Design', line: `${nPatterns} design patterns, ${nApps} apps and ${en.format(nScreens)} screens for teams building faith apps.`, url: 'missional.design/press', shots: homeShots })];
   const essays = [
     ['who-does-the-thinking', '2026-11-25', 'Who Does the Thinking?', 'AI help, Bible study and the parts of faith we shouldn’t hand over.', 'Wer denkt hier eigentlich?', 'KI-Hilfe, Bibelstudium und was wir im Glauben nicht aus der Hand geben sollten.'],
     ['which-rock', '2026-10-15', 'On Which Rock Are We Building?', 'AI, spiritual formation and the calling of Christian technologists.', 'Auf welchen Fels bauen wir?', 'KI, geistliche Prägung und die Berufung von Christen, die Technologie gestalten.'],
