@@ -39,7 +39,7 @@
           ["Start here", "/guides/"], ["Patterns", "/patterns/"], ["App library", "/apps/"], ["Principles", "/framework/"], ["Canvas", "/missional-canvas/"], ["Writing", "/blog/"], ["Research", "/research/"], ["Search", "/search/"]
         ] },
         { "title": "About", "links": [
-          ["About the work", "/about/"], ["Contact", "/about/#contact"], ["An occasional letter", "https://missionalbydesign.substack.com/"], ["Feedback and topic requests", "/feedback/"], ["Our editorial approach", "/reference/about/approach/"], ["Sources and evidence", "/sources/"], ["Content API", "/api/"], ["License: CC BY 4.0", "/reference/about/#reuse"]
+          ["About the work", "/about/"], ["Contact", "/about/#contact"], ["Press kit", "/press/"], ["An occasional letter", "https://missionalbydesign.substack.com/"], ["Feedback and topic requests", "/feedback/"], ["Our editorial approach", "/reference/about/approach/"], ["Sources and evidence", "/sources/"], ["Content API", "/api/"], ["License: CC BY 4.0", "/reference/about/#reuse"]
         ] },
         { "title": "Legal", "links": [
           ["Legal notice", "/impressum"], ["Privacy", "/datenschutz"], ["Accessibility", "/barrierefreiheit"]
@@ -58,7 +58,7 @@
           ["Muster", "/patterns/"], ["App-Bibliothek", "/apps/"], ["Canvas", "/missional-canvas/"], ["Forschung", "/research/"]
         ] },
         { "title": "Über", "links": [
-          ["Über diese Arbeit", "/de/about/"], ["Kontakt", "/de/about/#kontakt"], ["Gelegentlicher Rundbrief (englisch)", "https://missionalbydesign.substack.com/"]
+          ["Über diese Arbeit", "/de/about/"], ["Kontakt", "/de/about/#kontakt"], ["Presse (englisch)", "/press/"], ["Gelegentlicher Rundbrief (englisch)", "https://missionalbydesign.substack.com/"]
         ] },
         { "title": "Rechtliches", "links": [
           ["Impressum", "/impressum"], ["Datenschutz", "/datenschutz"], ["Barrierefreiheit", "/barrierefreiheit"]

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from './BaseLayout.astro';
 import { articles, publishedLabel } from '../lib/articles';
+import LetterSignup from '../components/LetterSignup.astro';
 interface Props { title: string; subtitle: string; lang: 'en' | 'de'; ogImage?: string }
 const { title, subtitle, lang, ogImage } = Astro.props;
 const path = Astro.url.pathname.replace(/\/?$/, '/');
@@ -10,7 +11,7 @@ const shown = publishedLabel(path, lang);
 <BaseLayout title={title} description={subtitle} lang={lang} ogImage={ogImage}>
  <article class="reflection">
   <header class="reflection-head container"><h1>{title}</h1><p class="lead">{subtitle}</p>{iso && <p class="published"><time datetime={iso}>{shown}</time></p>}</header>
-  <div class="reflection-body"><slot /></div>
+  <div class="reflection-body"><slot /><LetterSignup lang={lang} /></div>
  </article>
 </BaseLayout>
 <style>

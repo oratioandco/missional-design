@@ -1,0 +1,22 @@
+---
+// Inline invitation to the occasional letter on Substack (launch review, Phase 2). A plain link, no embedded form:
+// no third-party script or cookie on our pages. No cadence promise (owner, 1 Dec 2026).
+interface Props { lang?: 'en' | 'de' }
+const { lang = 'en' } = Astro.props;
+const de = lang === 'de';
+---
+<aside class="letter-signup" aria-labelledby="letter-signup-title">
+  <p class="ls-kicker">{de ? 'Rundbrief' : 'The letter'}</p>
+  <h2 id="letter-signup-title">{de ? 'Neue Essays und Muster per E-Mail' : 'New essays and patterns by email'}</h2>
+  <p>{de
+    ? 'Ab und zu schreibt Tobias einen kostenlosen Rundbrief auf Englisch, wenn ein neuer Essay oder ein neues Muster erscheint. Er kommt nur, wenn es etwas zu sagen gibt.'
+    : 'Now and then Tobias sends a free letter when a new essay or pattern is ready. It arrives only when there is something worth sending.'}</p>
+  <p><a class="ls-go" href="https://missionalbydesign.substack.com/" rel="noopener">{de ? 'Auf Substack abonnieren (auf Englisch)' : 'Subscribe on Substack'}</a></p>
+</aside>
+<style>
+.letter-signup{max-width:42rem;margin:56px 0 0;padding:28px 0 4px;border-top:1px solid var(--rule-strong,var(--rule))}
+.letter-signup .ls-kicker{font:500 var(--t-micro,13px)/1.3 var(--sans);letter-spacing:.04em;color:var(--muted);margin:0 0 10px}
+.letter-signup h2{font:400 clamp(26px,3vw,34px)/1.15 var(--mbd-editorial);margin:0 0 14px}
+.letter-signup p{font:400 17px/1.7 var(--font-body);margin:0 0 16px}
+.letter-signup .ls-go{display:inline-block;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+</style>

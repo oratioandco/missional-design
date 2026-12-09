@@ -17,6 +17,12 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   <section class="section">
     <div class="container">
       <div style="max-width: 900px;">
+        <a href={`${base}/de/blog/open/`} class="post-card">
+          <div class="post-card-meta"><span class="post-card-tag">Ankündigung · {publishedLabel('/de/blog/open/', 'de')}</span></div>
+          <h2 class="post-card-title">Missional by Design ist online</h2>
+          <p class="post-card-excerpt">Gestaltungsmuster, eine App-Bibliothek und Werkzeuge für alle, die Bibel-, Gebets- und KI-Apps entwickeln. Zum Einstieg: elf Wege, wie eine Glaubens-App um Geld bitten kann.</p>
+          <div class="post-card-read">Ankündigung lesen →</div>
+        </a>
         <a href={`${base}/de/blog/who-does-the-thinking/`} class="post-card">
           <div class="post-card-meta"><span class="post-card-tag">Essay · {publishedLabel('/de/blog/who-does-the-thinking/', 'de')}</span></div>
           <h2 class="post-card-title">Wer denkt hier eigentlich?</h2>
