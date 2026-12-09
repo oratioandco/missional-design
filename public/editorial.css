@@ -812,8 +812,7 @@ html:not(.motion) .e-line .e-bead{left:100%}
 :root:root body.ed .e-compact .e-fm-shot img{height:150px;object-fit:cover;object-position:top}
 @media (max-width:700px){:root:root body.ed .e-compact .e-fm-shot img{height:120px}}
 
-/* spectrum: the summary map above already shows every still */
-:root:root body.ed .e-mapped .e-spectrum .e-shot,:root:root body.ed .e-mapped .e-spectrum .e-stills{display:none}
+/* spectrum: the stills stay on the rail even where the summary map shows them too (owner, 3 Dec: the spectrum is the signature feature) */
 :root:root body.ed .e-mapped .e-spectrum .e-glance-note{display:none}
 
 /* do and don't: the scope list folded */
@@ -915,3 +914,6 @@ html:not(.motion) .e-line .e-bead{left:100%}
   :root:root body.ed .studio-head>:not(.kicker):not(h2)+:not(.kicker):not(h2){margin-top:12px}
   :root:root body.ed .studio-body{padding-top:24px}
 }
+
+/* The review invitation at the end of a pattern (one line near the top, the full invitation here; EDITORIAL_FORMATS.md). */
+:root:root body.ed .e-status.e-review-end{margin:28px 0;max-width:46rem}
