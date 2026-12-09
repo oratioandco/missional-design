@@ -2,7 +2,7 @@
 // Title, description and full text are read from the built page at build time, so
 // nothing here repeats an essay's words. Add an essay when it is published and
 // listed on /blog/ or /de/blog/; drafts and noindex pages (e.g. churches-and-startups) stay out.
-// Dates: first commit of each essay (calling pieces: in the bible-faith-patterns reference).
+// Dates: the day each essay first went live on missional.design (the merge to master that published it).
 
 import type { Locale } from '../i18n/ui';
 
@@ -27,7 +27,7 @@ export const articles: Article[] = [
   {
     locale: 'en',
     path: '/blog/who-does-the-thinking/',
-    datePublished: '2026-11-20',
+    datePublished: '2026-11-25',
     source: { kind: 'page', load: () => import('../pages/blog/who-does-the-thinking.astro') },
   },
   {
@@ -39,19 +39,19 @@ export const articles: Article[] = [
   {
     locale: 'en',
     path: '/calling/rocks/',
-    datePublished: '2026-10-11',
+    datePublished: '2026-10-12',
     source: { kind: 'public', file: 'public/calling/rocks/index.html' },
   },
   {
     locale: 'en',
     path: '/calling/',
-    datePublished: '2026-10-09',
+    datePublished: '2026-10-12',
     source: { kind: 'public', file: 'public/calling/index.html' },
   },
   {
     locale: 'de',
     path: '/de/blog/who-does-the-thinking/',
-    datePublished: '2026-11-20',
+    datePublished: '2026-11-25',
     source: { kind: 'page', load: () => import('../pages/de/blog/who-does-the-thinking.astro') },
   },
   {
@@ -79,7 +79,7 @@ export const feeds: Record<Locale, { path: string; title: string; description: s
   },
 };
 
-/** The publication date shown on essay cards and essay pages, e.g. "November 20, 2026" / "20. November 2026". */
+/** The publication date shown on essay cards and essay pages, e.g. "November 25, 2026" / "25. November 2026". */
 export function publishedLabel(path: string, lang: Locale): string | undefined {
   const a = articles.find((x) => x.path === path);
   if (!a) return undefined;

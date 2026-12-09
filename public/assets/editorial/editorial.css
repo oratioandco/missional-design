@@ -772,3 +772,7 @@ main{overflow-x:clip}
 /* Tagline (owner, 11 Nov 2026): caption under the rock, line on the product starting point */
 .specimen-cap{position:relative;z-index:2;margin:10px 0 0;text-align:center;font:italic 400 var(--t-micro,14px)/1.4 var(--serif);letter-spacing:.01em;color:var(--muted)}
 .way .way-tag{margin:-6px 0 0;font:italic 400 1.05rem/1.4 var(--serif);color:var(--ink)}
+
+/* Contrast (9 Dec 2026): the large route numbers on the homepage reach 3:1 in light mode; dark mode keeps --metal-3. */
+:root:not([data-theme="dark"]) .way .num{color:#71859a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .way .num{color:var(--metal-3)}}

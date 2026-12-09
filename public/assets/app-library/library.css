@@ -54,3 +54,9 @@
 .lib-filter-label{font-size:13px;font-weight:600;margin:16px 0 0}
 .lib-pattern-compare{font-size:16px;margin:0 0 18px}
 .lib-pattern-count{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}.lib-pattern-area{color:inherit}
+
+/* App list: up to three of our own screens beside each app (thumbnails from scripts/make-thumbs.py). */
+.lib-app-row .lib-directory-count{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.lib-app-thumbs{display:flex;gap:6px}
+.lib-app-thumbs img{width:44px;height:96px;object-fit:cover;object-position:top;border-radius:6px;background:var(--paper-lo);box-shadow:0 0 0 1px var(--rule);filter:none!important}
+@media(max-width:700px){.lib-app-row .lib-directory-count{align-items:flex-start;grid-column:2}.lib-app-thumbs img{width:38px;height:82px}}

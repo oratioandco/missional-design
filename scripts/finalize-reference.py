@@ -15,6 +15,19 @@ pattern_nav.check()
 library = json.loads((ROOT / 'src/data/app-library.json').read_text())
 app_by_id = {a['id']: a for a in library['apps']}
 chat_compare = json.loads((ROOT / 'src/data/ai-chat-comparison.json').read_text())
+def thumb(image):
+    # Grids load the 420 px thumbnail from scripts/make-thumbs.py; the screen page keeps the full capture.
+    t = image.replace('/app-library/screens/', '/app-library/thumbs/')
+    return t if (ROOT / 'public' / t.lstrip('/')).exists() else image
+IMG_NO_LOADING = re.compile(r'<img(?![^>]*\bloading=)([^>]*>)')
+def lazy_after(text, keep=6):
+    # Images past the first few load lazily; the /patterns/ overview alone carried about 10 MB of eager stills.
+    n = 0
+    def sub(m):
+        nonlocal n
+        n += 1
+        return m.group(0) if n <= keep else '<img loading="lazy" decoding="async"' + m.group(1)
+    return IMG_NO_LOADING.sub(sub, text)
 def capture_gallery(slug, limit=8):
     shots = [s for s in library['screens'] if slug in s['article_slugs']]
     if not shots: return '', 0
@@ -30,7 +43,7 @@ def capture_gallery(slug, limit=8):
         if image_bytes.startswith(b'\x89PNG\r\n\x1a\n'):
             width, height = struct.unpack('>II', image_bytes[16:24])
             size = ' width="'+str(width)+'" height="'+str(height)+'"'
-        figures.append('<figure><a class="lib-image" href="'+s['url']+'"><img src="'+s['image']+'" alt="'+html_escape(s['screen_name'], quote=True)+'" loading="lazy"'+size+'></a><figcaption><strong><a href="'+s['url']+'">'+html_escape(s['screen_name'])+'</a></strong><p>'+html_escape(s['caption'])+'</p><small><a href="'+a['url']+'">'+html_escape(a['name'])+'</a> · '+html_escape(s['captured'])+'</small></figcaption></figure>')
+        figures.append('<figure><a class="lib-image" href="'+s['url']+'"><img src="'+thumb(s['image'])+'" alt="'+html_escape(s['screen_name'], quote=True)+'" loading="lazy"'+size+'></a><figcaption><strong><a href="'+s['url']+'">'+html_escape(s['screen_name'])+'</a></strong><p>'+html_escape(s['caption'])+'</p><small><a href="'+a['url']+'">'+html_escape(a['name'])+'</a> · '+html_escape(s['captured'])+'</small></figcaption></figure>')
     gallery = '<div class="lib-grid lib-pattern-captures">'+''.join(figures)+'</div>'
     compared = [q for q in chat_compare['questions'] if slug in q['patterns']]
     if compared:
@@ -125,6 +138,7 @@ for path in sorted(DIST.rglob('index.html')):
     if '<nav class="e-nav"' in text and 'src="/editorial.js' not in text:
         text = text.replace('</head>', '<script defer src="/editorial.js"></script></head>')
     text = site_shell.searchable(text, rel)
+    text = lazy_after(text)
     path.write_text(text)
     rel = path.parent.relative_to(DIST).as_posix()
     if rel.startswith('demos') or 'content="noindex"' in text or 'http-equiv="refresh"' in text or 'http-equiv="Refresh"' in text:

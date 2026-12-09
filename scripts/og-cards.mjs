@@ -94,7 +94,7 @@ function* jobs() {
   const libShots = ['assets/stills/try-citations-inline.jpg', 'assets/stills/try-scope-life.jpg'];
   yield ['app-library', card({ kicker: 'App library', title: 'Faith apps, in practice', line: `${nApps} Bible and faith apps and ${en.format(nScreens)} screens, captured and annotated.`, url: 'missional.design/apps', shots: libShots })];
   const essays = [
-    ['who-does-the-thinking', '2026-11-20', 'Who Does the Thinking?', 'AI help, Bible study and the parts of faith we shouldn’t hand over.', 'Wer denkt hier eigentlich?', 'KI-Hilfe, Bibelstudium und was wir im Glauben nicht aus der Hand geben sollten.'],
+    ['who-does-the-thinking', '2026-11-25', 'Who Does the Thinking?', 'AI help, Bible study and the parts of faith we shouldn’t hand over.', 'Wer denkt hier eigentlich?', 'KI-Hilfe, Bibelstudium und was wir im Glauben nicht aus der Hand geben sollten.'],
     ['which-rock', '2026-10-15', 'On Which Rock Are We Building?', 'AI, spiritual formation and the calling of Christian technologists.', 'Auf welchen Fels bauen wir?', 'KI, geistliche Prägung und die Berufung von Christen, die Technologie gestalten.'],
   ];
   for (const [slug, iso, t, s, tDe, sDe] of essays) {
