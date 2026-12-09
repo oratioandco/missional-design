@@ -96,7 +96,7 @@ function* jobs() {
   // Launch announcement (blog post /blog/open/): the giving prototype is the way in.
   const openShots = ['assets/stills/try-give-church.jpg', 'assets/stills/try-give-quiet.jpg'];
   yield ['essay-open', card({ kicker: `Announcement · ${dateEn('2026-12-09')}`, title: 'Missional by Design is open', line: `Try 11 ways a faith app can ask for money, then browse ${nPatterns} patterns and ${nApps} apps.`, url: 'missional.design/blog/open', shots: openShots })];
-  yield ['essay-open-de', card({ kicker: `Ankündigung · ${dateDe('2026-12-09')}`, title: 'Missional by Design ist online', line: `Elf Wege, wie eine Glaubens-App um Geld bitten kann, dazu ${nPatterns} Gestaltungsmuster und ${nApps} Apps.`, url: 'missional.design/de/blog/open', shots: openShots })];
+  yield ['essay-open-de', card({ kicker: `Ankündigung · ${dateDe('2026-12-09')}`, title: 'Missional by Design ist online', line: `Elf Wege ausprobieren, wie eine Glaubens-App um Geld bitten kann. Dazu ${nPatterns} Gestaltungsmuster und ${nApps} Apps.`, url: 'missional.design/de/blog/open', shots: openShots })];
   yield ['press', card({ kicker: 'Press kit', title: 'Missional by Design', line: `${nPatterns} design patterns, ${nApps} apps and ${en.format(nScreens)} screens for teams building faith apps.`, url: 'missional.design/press', shots: homeShots })];
   const essays = [
     ['who-does-the-thinking', '2026-11-20', 'Who Does the Thinking?', 'AI help, Bible study and the parts of faith we shouldn’t hand over.', 'Wer denkt hier eigentlich?', 'KI-Hilfe, Bibelstudium und was wir im Glauben nicht aus der Hand geben sollten.'],

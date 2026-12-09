@@ -58,7 +58,7 @@
           ["Muster", "/patterns/"], ["App-Bibliothek", "/apps/"], ["Canvas", "/missional-canvas/"], ["Forschung", "/research/"]
         ] },
         { "title": "Über", "links": [
-          ["Über diese Arbeit", "/de/about/"], ["Kontakt", "/de/about/#kontakt"], ["Presse (englisch)", "/press/"], ["Gelegentlicher Rundbrief (englisch)", "https://missionalbydesign.substack.com/"]
+          ["Über diese Arbeit", "/de/about/"], ["Kontakt", "/de/about/#kontakt"], ["Pressematerial (englisch)", "/press/"], ["Rundbrief (englisch)", "https://missionalbydesign.substack.com/"]
         ] },
         { "title": "Rechtliches", "links": [
           ["Impressum", "/impressum"], ["Datenschutz", "/datenschutz"], ["Barrierefreiheit", "/barrierefreiheit"]
