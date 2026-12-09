@@ -78,3 +78,10 @@ export const feeds: Record<Locale, { path: string; title: string; description: s
     home: `${site}/de/blog/`,
   },
 };
+
+/** The publication date shown on essay cards and essay pages, e.g. "November 20, 2026" / "20. November 2026". */
+export function publishedLabel(path: string, lang: Locale): string | undefined {
+  const a = articles.find((x) => x.path === path);
+  if (!a) return undefined;
+  return new Intl.DateTimeFormat(lang === 'de' ? 'de-DE' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }).format(new Date(`${a.datePublished}T00:00:00Z`));
+}

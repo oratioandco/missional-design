@@ -1,6 +1,8 @@
 ---
 // Home page in the editorial system (study 4, 23 October 2026). Copy is the live site's, from the earlier
 // ReflectedHome and HomeDecisions (both removed 7 November 2026), StartRoutes, and /calling/rocks/; German follows the existing German copy.
+import library from '../data/app-library.json';
+import patternAreas from '../data/pattern-areas.json';
 interface Props { lang: 'en' | 'de' }
 const { lang } = Astro.props;
 const de = lang === 'de';
@@ -13,24 +15,39 @@ const TAGLINE_EN = 'Silicon reflecting Christ';
 const TAGLINE_DE = 'Silizium, in dem sich Christus spiegelt';
 const PRODUCT_LINE_EN = 'Apps that point to God';
 const PRODUCT_LINE_DE = 'Apps, die auf Gott hinweisen';
+// Scale of the reference, counted from the data at build time so the numbers never drift.
+const nf = new Intl.NumberFormat(de ? 'de-DE' : 'en-US');
+const patternCount = nf.format(patternAreas.areas.reduce((n: number, a: { slugs: string[] }) => n + a.slugs.length, 0));
+const appCount = nf.format(library.apps.length);
+const screenCount = nf.format(library.screens.length);
 const areas = de ? ['Das Wort', 'Der Mensch', 'Die Praxis', 'Die Gemeinschaft', 'Das Team'] : ['The Word', 'The person', 'The practice', 'The people', 'The makers'];
 ---
-<!-- 1 · Opening: the central question over the window-lit room (light on the right) -->
+<!-- 1 · Opening: what this is, in five seconds, over the window-lit room. The central question stays as the line beneath (owner, 9 Dec 2026: fixes before sharing). -->
 <section class="open wrap" aria-labelledby="title">
   <div class="g">
-    <p class="kicker rv">{de ? 'Eine offene Ressource für christliche Technologie- und Gemeindeverantwortliche' : 'An open resource for Christian technologists and ministry leaders'}</p>
+    <p class="kicker rv">{de ? 'Für Teams, die Bibel- und Glaubens-Apps entwickeln, und für Gemeinden, die sie einsetzen' : 'For teams building Bible and faith apps, and the churches who use them'}</p>
     <h1 id="title" class="display">{de
-      ? <>Was ist wirklich die gute&nbsp;Nachricht <em>in unserem <span class="nw">Kontext?<span class="glint" aria-hidden="true"><svg><use href="#g"/></svg></span></span></em></>
-      : <>What really is the good&nbsp;news <em>in our <span class="nw">context?<span class="glint" aria-hidden="true"><svg><use href="#g"/></svg></span></span></em></>}</h1>
+      ? <>Apps, die auf <em>Gott</em> <span class="nw">hinweisen<span class="glint" aria-hidden="true"><svg><use href="#g"/></svg></span></span></>
+      : <>Apps that point to <span class="nw"><em>God</em><span class="glint" aria-hidden="true"><svg><use href="#g"/></svg></span></span></>}</h1>
     <div class="hero-text">
     <div class="deck lead rv d1">
-      <p>{de ? 'Christliche Reflexion und praktische Werkzeuge für einen sich wandelnden Kontext.' : 'Christian reflection and practical tools for a changing context.'}</p>
+      <p>{de ? 'Gestaltungsmuster mit funktionierenden Prototypen, zehn Prinzipien und eine Bibliothek veröffentlichter Apps. Recherchiert, offen und kostenlos nutzbar.' : 'Design patterns you can try in a working phone, ten principles, and a library of real apps. Researched, open and free to use.'}</p>
+      <p class="question">{de ? <>Hinter allem steht eine einzige Frage: <em>Was ist wirklich die gute Nachricht in unserem Kontext?</em></> : <>Behind all of it is one question: <em>what really is the good news in our context?</em></>}</p>
     </div>
     <div class="hero-note rv d2">
-      <p>{de ? 'Prinzipien, ein missionaler Canvas und Gestaltungsoptionen für Bibel- und Glaubensprodukte.' : 'Principles, a missional canvas and design options for Bible and faith products.'}</p>
+      <ul class="scale" aria-label={de ? 'Was die Sammlung enthält' : 'What the reference holds'}>
+        <li><a href={`${base}/patterns/`}><b>{patternCount}</b> {de ? 'Muster' : 'patterns'}</a></li>
+        <li><a href={`${base}/apps/`}><b>{appCount}</b> {de ? 'Apps' : 'apps'}</a></li>
+        <li><a href={`${base}/screens/`}><b>{screenCount}</b> {de ? 'Screenshots' : 'screens'}</a></li>
+      </ul>
+      {de && <p class="scale-note">Muster und Bibliothek gibt es nur auf Englisch.</p>}
       <a class="go" href="#ways">{de ? 'Einen Einstieg finden' : 'Find your starting point'}</a>
     </div>
     </div>
+    <a class="hero-try rv d2" href={`${base}/patterns/giving/`} lang="en">
+      <span class="phone"><img class="on-light" src={`${base}/assets/stills/try-give-church.jpg`} width="300" height="584" alt="" fetchpriority="high" /><img class="on-dark" src={`${base}/assets/stills/try-give-church-dark.jpg`} width="300" height="584" alt="" /></span>
+      <span class="hero-try-cap" lang={lang}>{de ? <><b>Ausprobieren:</b> elf Wege, wie eine Glaubens-App um Spenden bitten kann <span class="small">(auf Englisch)</span></> : <><b>Try it:</b> 11 ways a faith app can ask for money</>}</span>
+    </a>
   </div>
   <figure class="hero-ground" aria-hidden="true">
     <img class="room on-light" src={`${ed}/img/hero-window-light.webp`} width="1110" height="836" alt="" fetchpriority="high" />
@@ -225,6 +242,18 @@ const areas = de ? ['Das Wort', 'Der Mensch', 'Die Praxis', 'Die Gemeinschaft', 
   <div class="wrap"><div class="sheen horizon" aria-hidden="true"><span class="bead"><svg><use href="#g"/></svg></span></div></div>
 </section>
 <style>
+ .open .question{margin-top:22px;font-size:var(--t-small);color:var(--muted);max-width:26rem}
+ .open .question em{font-family:var(--serif);font-style:italic;color:var(--ink)}
+ .open .scale{list-style:none;margin:0;padding:0;display:flex;gap:clamp(18px,2.4vw,32px);flex-wrap:wrap}
+ .open .scale a{display:flex;flex-direction:column;color:var(--muted);text-decoration:none;font-size:var(--t-small)}
+ .open .scale b{font:400 clamp(30px,3.2vw,44px)/1 var(--serif);color:var(--ink);font-variant-numeric:tabular-nums;margin-bottom:6px}
+ .open .scale a:hover b,.open .scale a:focus-visible b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+ .open .scale-note{margin-top:14px;max-width:none}
+ .hero-try{grid-column:9/12;grid-row:3;align-self:end;justify-self:end;display:flex;flex-direction:column;gap:14px;max-width:240px;color:var(--ink);text-decoration:none;position:relative;z-index:1}
+ .hero-try .phone{position:relative;bottom:auto;left:auto;display:block;width:100%;--p:.5}
+ .hero-try-cap{font-size:var(--t-small);line-height:1.4}
+ .hero-try:hover .hero-try-cap b,.hero-try:focus-visible .hero-try-cap b{text-decoration:underline;text-underline-offset:4px}
+ @media(max-width:900px){.hero-try{grid-column:1/-1;grid-row:auto;justify-self:start;flex-direction:row;align-items:center;max-width:none;margin-top:32px}.hero-try .phone{width:132px;flex:none;border-radius:20px;padding:5px}.hero-try .phone img{border-radius:16px}.hero-try-cap{max-width:16rem}.open .question{max-width:none}}
  .tools-entry .prose{grid-column:2/12;max-width:850px}
  .tools-entry h2{font-family:var(--serif);font-size:clamp(34px,4vw,52px);font-weight:400;line-height:1.15;margin-bottom:22px}
  .tools-entry p{font-size:clamp(19px,2vw,23px);line-height:1.6;max-width:65ch;margin-bottom:22px}

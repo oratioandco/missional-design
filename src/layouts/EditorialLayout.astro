@@ -1,4 +1,6 @@
 ---
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 // The editorial system from study 4 (23 October 2026): light-first, dark as an option, scroll-linked light.
 // Styles and motion live in public/assets/editorial/ (editorial.css, editorial.js) so the reference deep dives can share them.
 import SiteNav from '../components/SiteNav.astro';
@@ -23,7 +25,20 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const pathname = new URL(Astro.request.url).pathname;
 const { title, description, lang = 'en', credits = [], bodyClass, noindex = false } = Astro.props;
 const de = lang === 'de';
-const ogImage = Astro.props.ogImage ?? (pathname.includes('framework') ? '/assets/og/missional-framework.jpg' : '/assets/og/missional-home.jpg');
+// Share card by page type (scripts/og-cards.mjs); a card is used only if its file exists, else the home card.
+const card = (name: string) => (existsSync(join(process.cwd(), 'public/assets/og', `${name}.jpg`)) ? `/assets/og/${name}.jpg` : undefined);
+const path = pathname.replace(/^\/+|\/+$/g, '');
+const essay = path.match(/^(de\/)?blog\/([^/]+)$/);
+const app = path.match(/^apps\/([^/]+)$/);
+const ogImage = Astro.props.ogImage
+  ?? (path.includes('framework') ? '/assets/og/missional-framework.jpg' : undefined)
+  ?? (path === 'de' ? card('missional-home-de') : undefined)
+  ?? (/^(de\/)?(missional-canvas|ministry-model-canvas|canvas-guide)$/.test(path) ? card('missional-canvas') : undefined)
+  ?? (essay ? card(`essay-${essay[2]}${essay[1] ? '-de' : ''}`) : undefined)
+  ?? (app ? card(`app-${app[1]}`) : undefined)
+  ?? (/^(de\/)?(apps|screens|organizations|flows)(\/|$)/.test(path) ? card('app-library') : undefined)
+  ?? (de ? card('missional-home-de') : undefined)
+  ?? '/assets/og/missional-home.jpg';
 const siteUrl = 'https://missional.design';
 const prefix = de ? `${base}/de` : base;
 const otherHref = altLocalePath(pathname, de ? 'en' : 'de', base);
