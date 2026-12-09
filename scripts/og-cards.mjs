@@ -85,7 +85,7 @@ const firstSentence = (s) => { const t = String(s || '').trim(); const m = t.mat
 function* jobs() {
   const homeShots = ['assets/stills/try-give-church.jpg', 'assets/stills/try-rhythm-weekly.jpg'];
   yield ['missional-home', card({ kicker: 'Patterns and an app library for faith apps', title: 'Apps that point to God', line: `${nPatterns} design patterns to try in a working phone, ${nApps} apps and ${en.format(nScreens)} annotated screens.`, shots: homeShots })];
-  yield ['missional-home-de', card({ kicker: 'Muster und App-Bibliothek für Glaubens-Apps', title: 'Apps, die auf Gott hinweisen', line: `${nPatterns} Gestaltungsmuster zum Ausprobieren, ${nApps} Apps und ${deN.format(nScreens)} annotierte Screenshots.`, url: 'missional.design/de', shots: homeShots })];
+  yield ['missional-home-de', card({ kicker: 'Gestaltungsmuster und App-Bibliothek für Glaubens-Apps', title: 'Apps, die auf Gott hinweisen', line: `${nPatterns} Gestaltungsmuster zum Ausprobieren, ${nApps} Apps und ${deN.format(nScreens)} annotierte Screenshots.`, url: 'missional.design/de', shots: homeShots })];
   yield ['missional-canvas', card({ kicker: 'Missional canvas', title: 'What really is the good news in our context?', line: 'A shared canvas for churches, Christian nonprofits and businesses.', url: 'missional.design/missional-canvas', place: 'assets/editorial/film/poster.jpg', pos: '60% center', credit: 'Still from our neighborhood film' })];
   // Cards the imported reference pages use (home: /patterns/ and its pages; default: everything else). Same art and
   // words as the reference's og_images.py, under the one public name (launch review B7).
@@ -95,7 +95,7 @@ function* jobs() {
   yield ['app-library', card({ kicker: 'App library', title: 'Faith apps, in practice', line: `${nApps} Bible and faith apps and ${en.format(nScreens)} screens, captured and annotated.`, url: 'missional.design/apps', shots: libShots })];
   const essays = [
     ['who-does-the-thinking', '2026-11-20', 'Who Does the Thinking?', 'AI help, Bible study and the parts of faith we shouldn’t hand over.', 'Wer denkt hier eigentlich?', 'KI-Hilfe, Bibelstudium und was wir im Glauben nicht aus der Hand geben sollten.'],
-    ['which-rock', '2026-10-15', 'On Which Rock Are We Building?', 'AI, spiritual formation and the calling of Christian technologists.', 'Auf welchen Fels bauen wir?', 'KI, geistliche Prägung und die Berufung christlicher Technologiegestalter.'],
+    ['which-rock', '2026-10-15', 'On Which Rock Are We Building?', 'AI, spiritual formation and the calling of Christian technologists.', 'Auf welchen Fels bauen wir?', 'KI, geistliche Prägung und die Berufung von Christen, die Technologie gestalten.'],
   ];
   for (const [slug, iso, t, s, tDe, sDe] of essays) {
     yield [`essay-${slug}`, card({ kicker: `Essay · ${dateEn(iso)}`, title: t, line: s, url: `missional.design/blog/${slug}` })];
