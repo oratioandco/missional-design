@@ -5,6 +5,8 @@ import exampleData from '../../public/api/examples.json';
 export const library = data;
 export const apps = data.apps;
 export const organisations = data.organisations;
+// Grids and cards load a 420 px thumbnail (scripts/make-thumbs.py); the screen page uses the full capture (s.full).
+for (const s of data.screens as any[]) { if (!s.full) { s.full = s.image; s.image = s.image.replace('/app-library/screens/', '/app-library/thumbs/'); } }
 export const screens = data.screens;
 export const flows = data.flows;
 export const appFor = (id: string) => apps.find(a => a.id === id)!;

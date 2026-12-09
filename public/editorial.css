@@ -917,3 +917,8 @@ html:not(.motion) .e-line .e-bead{left:100%}
 
 /* The review invitation at the end of a pattern (one line near the top, the full invitation here; EDITORIAL_FORMATS.md). */
 :root:root body.ed .e-status.e-review-end{margin:28px 0;max-width:46rem}
+
+/* Contrast, WCAG AA (pre-share pass, 9 Dec 2026): option labels and numbers in the studio tabs, and the label inside the dark "For your team" box. */
+:root:root body .rail-tabs .tab-num{opacity:.8}
+:root:root body .rail-tabs .prov{opacity:.85}
+:root:root body .decide .exercise .mini-label{color:#cfe1ee}

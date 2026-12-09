@@ -11,7 +11,8 @@ import scales from '@phosphor-icons/core/assets/regular/scales.svg?raw';
 import plant from '@phosphor-icons/core/assets/regular/plant.svg?raw';
 const {app,part='main'}=Astro.props;const a=data.apps.find(x=>x.app_id===app.id);const cost=commercial.apps.find(x=>x.app_id===app.id);
 const names:Record<string,string>={concern_evidenced:'Concern noted',ethical_baseline_observed:'Respectful practice observed',redemptive_candidate:'Possible redemptive practice',redemptive_practice_evidenced:'Redemptive practice observed',mixed:'Strengths and concerns together',not_assessed:'Not reviewed yet',not_applicable:'Not applicable'};
-const findings=a?Object.entries(a.dimensions).filter(([,d])=>!['not_assessed','not_applicable'].includes(d.status)):[];
+const goodOrder:Record<string,number>={redemptive_practice_evidenced:0,redemptive_candidate:1,ethical_baseline_observed:2,mixed:3,concern_evidenced:4};
+const findings=a?Object.entries(a.dimensions).filter(([,d])=>!['not_assessed','not_applicable'].includes(d.status)).sort(([,x],[,y])=>(goodOrder[x.status]??9)-(goodOrder[y.status]??9)):[];
 const reviews=a?.dimension_reviews||{};
 const principleFor=(id:string)=>rubric.principles.find(p=>p.id===id);
 const evidenceScreen=(url:string)=>screenFor(url.split('/').filter(Boolean).at(-1)!);
@@ -37,21 +38,28 @@ const prices:Record<string,string>={
 'com.logos.ilogos':'After 1 month free: Plus $4.99/month or $49.99/year; Premium $9.99/month or $99.99/year.',
 };
 const controls:Record<string,string>={
-'app.hallow.Hallow':'Separate notification categories and a switch to hide the prayer-streak count. Delivery and first-install defaults are untested.',
+'app.hallow.Hallow':'Separate notification categories and a switch to hide the prayer-streak count.',
 'io.dwellapp.dwell':'Reminder days and times are editable. Content, release, announcement and offer notifications have separate controls.',
-'is.abide.abide':'Meditation and bedtime editors offer time and weekday choices. No reminder was saved or delivery tested.',
+'is.abide.abide':'Meditation and bedtime editors offer time and weekday choices.',
 'com.prayapp.pray':'The reminder warns about streak loss. Premium offers two repairs per month; the repair screen also offers Continue.',
-'com.basmo.BibleChat':'Free members may hold two streak freezes; Premium raises capacity to five and includes one repair per month. Execution is untested.',
+'com.basmo.BibleChat':'Free members may hold two streak freezes; Premium raises capacity to five and includes one repair per month.',
 'com.prayer247.lectio365':'Morning, midday and night reminders have separate switches. All were off in the inspected account.',
-'com.soultime.app':'Friend nudges can be automatic or described as asking each time. Consent enforcement and triggering were not tested.',
+'com.soultime.app':'Friend nudges can be automatic or described as asking each time.',
 'com.aura.letspray':'A limited-time offer reappeared after the standard offer was dismissed. Referral rewards depend on a friend subscribing.',
 };
-const accessText=prices[app.id]||firstSentence(money?.review_summary)||cost?.access_scopes[0]?.summary||'The sources reviewed do not establish the free and paid capability boundary.';
-const controlText=controls[app.id]||firstSentence(attention?.review_summary)||'Reminder defaults, pause and missed-day recovery have not been verified.';
-const trustText=truth?firstSentence(truth.reason)+' Other privacy and safeguarding questions remain open.':firstSentence(reviews['truth_authority']?.review_summary)||'Source boundaries, privacy and safeguards need further review. No app-wide assurance is implied.';
+// Scope of each check, shown as a neutral method note under the card rather than inside the observation.
+const scopes:Record<string,string>={
+'app.hallow.Hallow':'Settings reviewed; delivery and first-install defaults were outside this check',
+'is.abide.abide':'Editors reviewed; saving a reminder and delivery were outside this check',
+'com.basmo.BibleChat':'Offer screens reviewed; using a freeze or repair was outside this check',
+'com.soultime.app':'Settings reviewed; how nudges are triggered was outside this check',
+};
+const accessText=prices[app.id]||firstSentence(money?.review_summary)||cost?.access_scopes[0]?.summary||'What is free and what is paid is not yet documented here.';
+const controlText=controls[app.id]||firstSentence(attention?.review_summary)||'Reminder defaults, pause and missed-day recovery are not yet reviewed.';
+const trustText=truth?firstSentence(truth.reason):firstSentence(reviews['truth_authority']?.review_summary)||'Source boundaries, privacy and safeguards are not yet reviewed.';
 const cards=[{title:'Access & cost',icon:wallet,text:accessText,basis:money?'Captured flow · '+dateLabel(money.reviewed):'Publisher information · flow checks pending'},
-{title:'Attention & control',icon:sliders,text:controlText,basis:attention?'Scoped review · '+dateLabel(attention.reviewed):'Controls not yet verified'},
-{title:'Trust & care',icon:shield,text:trustText,basis:truth?'One interaction assessed':reviews['truth_authority']?'Evidence reviewed · checks remain':'Evidence incomplete'}];
+{title:'Attention & control',icon:sliders,text:controlText,basis:(attention?'Scoped review · '+dateLabel(attention.reviewed):'Controls not yet reviewed')+(scopes[app.id]?' · '+scopes[app.id]:'')},
+{title:'Trust & care',icon:shield,text:trustText,basis:truth?'One interaction assessed · wider privacy and safeguarding not yet reviewed':reviews['truth_authority']?'Evidence reviewed · further checks planned':'Not yet reviewed'}];
 // One row per review area, placed on the exploitative → ethical → redemptive spectrum.
 const zones=[{id:'exploitative',label:'Works against the person',short:'Works against',icon:warning},{id:'ethical',label:'Respects the person',short:'Respects',icon:scales},{id:'redemptive',label:'Restores, at the builder’s cost',short:'Restores',icon:plant}];
 const verdicts:Record<string,string>={concern_evidenced:'Works against the person',ethical_baseline_observed:'Respects the person',mixed:'Respects and works against the person',redemptive_candidate:'May restore, at the builder’s cost',redemptive_practice_evidenced:'Restores, at the builder’s cost'};
@@ -75,10 +83,12 @@ const findingTitles:Record<string,string>={
 'is.abide.abide:truth_authority':'This meditation names its author.',
 'com.aimermedia.LiveLent:formation_relationships':'A Sunday pause points toward local church.',
 };
-const placedRows=rows.filter(r=>r.placed.length).map(r=>{const f:any=a!.dimensions[r.id];const shots=f.evidence.map((e:any)=>evidenceScreen(e.url)).filter(Boolean);return {...r,status:f.status,title:findingTitles[app.id+':'+r.id]||f.scope,shot:shots.at(-1)};});
+// Good practice first: restoring, then respecting, then mixed, then concerns.
+const goodFirst:Record<string,number>={redemptive_practice_evidenced:0,redemptive_candidate:1,ethical_baseline_observed:2,mixed:3,concern_evidenced:4};
+const placedRows=rows.filter(r=>r.placed.length).map(r=>{const f:any=a!.dimensions[r.id];const shots=f.evidence.map((e:any)=>evidenceScreen(e.url)).filter(Boolean);return {...r,status:f.status,title:findingTitles[app.id+':'+r.id]||f.scope,shot:shots.at(-1)};}).sort((x,y)=>(goodFirst[x.status]??9)-(goodFirst[y.status]??9));
 ---
 {part==="main"&&<section class="lib-section lib-design-review" id="assessment" aria-labelledby="design-findings-title">
- <header class="review-heading"><div><h2 id="design-findings-title">Design review</h2><p>Observed choices, what they mean, and what still needs checking.</p></div><a href="/apps/assessment/">How we review</a></header>
+ <header class="review-heading"><div><h2 id="design-findings-title">Design review</h2><p>Observed choices and what they mean, with the scope of each check.</p></div><a href="/apps/assessment/">How we review</a></header>
  <div class="review-snapshot">{cards.map(card=><section class="review-fact"><span class="review-icon" aria-hidden="true" set:html={card.icon}/><h3>{card.title}</h3><p>{card.text}</p><span class="review-basis">{card.basis}</span></section>)}</div>
  <p class="review-offer-scope">Offers are dated iOS observations in USD where captured. Eligibility, country and platform can differ. Existing settings are not installation defaults.</p>
 <section class="review-frame-panel" id="redemptive-frame" aria-labelledby="frame-title"><header><h3 id="frame-title">Where the observed choices sit</h3><p>Each row is one scoped observation of a specific flow, not a grade for the whole app.</p></header>
@@ -90,7 +100,7 @@ const placedRows=rows.filter(r=>r.placed.length).map(r=>{const f:any=a!.dimensio
   <p class="review-frame-limit">Works against: a choice subverts the person’s agency. Respects: it respects people and safeguards. Restores: a practice restores at a cost freely borne by the builder{placedRows.some(r=>r.candidate)?'; a lighter segment marks a possible case not yet verified':''}. Price, Christian branding or a free tier alone do not place an area. <a href="/apps/assessment/">How we review</a>.</p></section>
  {findings.length>0&&<div class="review-findings">{findings.map(([id,finding])=>{const evidence=finding.evidence.map(e=>evidenceScreen(e.url)).filter(Boolean);const shot=evidence.at(-1);const dimension=rubric.dimensions.find(d=>d.id===id)!;const zone=zones.find(z=>z.id===(placement[finding.status]||[]).at(-1));return <article class="obs-card" id={'finding-'+id}>
   {shot&&<figure><a href={shot.url}><img src={shot.image} width="1320" height="2868" alt={shot.screen_name} loading="lazy"/></a><figcaption>{shot.screen_name} · {dateLabel(shot.captured)}</figcaption>{evidence.length>1&&<div class="obs-thumbs">{evidence.slice(0,-1).map(s=><a href={s.url} title={s.screen_name}><img src={s.image} alt={s.screen_name} width="1320" height="2868" loading="lazy"/></a>)}</div>}</figure>}
-  <div><p class="obs-tag-line"><span class="obs-tag">{zone&&<span class="obs-zone-icon" aria-hidden="true" set:html={zone.icon}/>}{verdicts[finding.status]}</span><span>{dimension.label}</span></p><h3>{findingTitles[app.id+':'+id]||finding.scope}</h3><h4>What we saw</h4><p>{finding.reason}</p><h4>What this does not show</h4><p class="obs-limit">{finding.limits} Scope: {finding.scope}</p><h4>Principles</h4><p class="obs-chips">{dimension.principle_ids.map(pid=><a href={principleFor(pid)?.url}>{principleFor(pid)?.name}</a>)}</p></div>
+  <div><p class="obs-tag-line"><span class="obs-tag">{zone&&<span class="obs-zone-icon" aria-hidden="true" set:html={zone.icon}/>}{verdicts[finding.status]}</span><span>{dimension.label}</span></p><h3>{findingTitles[app.id+':'+id]||finding.scope}</h3><h4>What we saw</h4><p>{finding.reason}</p><h4>Scope of this observation</h4><p class="obs-limit">{finding.limits} Scope: {finding.scope}</p><h4>Principles</h4><p class="obs-chips">{dimension.principle_ids.map(pid=><a href={principleFor(pid)?.url}>{principleFor(pid)?.name}</a>)}</p></div>
  </article>;})}</div>}
  
 </section>}

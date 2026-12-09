@@ -12,5 +12,5 @@ const base='/screens/?app='+encodeURIComponent(app.id);
  {screens.length>0?<><p class="lib-note">Captured app states, distinct from the publisher’s promotional images. Dates and versions belong to each screen; this is not a complete app walkthrough.</p>
  {counts.length>1&&<nav class="lib-type-chips" aria-label="Screens by type">{counts.map(([t,n])=><a href={base+'&facet=screen_type&category='+encodeURIComponent(t)}>{t} <span>{n}</span></a>)}</nav>}
  <ScreenGrid screens={lead}/>
- {screens.length>lead.length&&<a class="lib-gallery-link" href={base}>See all {screens.length} screens from {app.name}</a>}</>:<p class="lib-muted">No research captures for this app are published yet. Publisher images are available below.</p>}
+ {screens.length>lead.length&&<a class="lib-gallery-link" href={base}>See all {screens.length} screens from {app.name}</a>}</>:<p class="lib-muted">We have not published screens of our own for this app yet. The publisher’s images are below.</p>}
 </section>
