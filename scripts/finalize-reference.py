@@ -9,7 +9,7 @@ import site_shell
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / 'dist'
 urls = []
-OG_VERSION = '2'  # owner, 7 November 2026: cards regenerated in the editorial style
+OG_VERSION = '3'  # 9 Dec 2026: Giving card regenerated from the current prototype (was '2', 7 Nov editorial cards)
 OG_IMAGE = re.compile(r'(<meta (?:property|name)="(?:og|twitter):image" content="[^"?]*/assets/og/[^"?]+\.(?:jpg|png))(?=")')
 pattern_nav.check()
 library = json.loads((ROOT / 'src/data/app-library.json').read_text())
