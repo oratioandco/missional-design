@@ -1,7 +1,7 @@
 // Published essays for the RSS feeds (/rss.xml in English, /de/rss.xml in German).
 // Title, description and full text are read from the built page at build time, so
 // nothing here repeats an essay's words. Add an essay when it is published and
-// listed on /blog/ or /de/blog/; drafts and noindex pages (e.g. churches-and-startups) stay out.
+// listed on /blog/ or /de/blog/; drafts and noindex pages stay out.
 // Dates: the day each essay first went live on missional.design (the merge to master that published it).
 
 import type { Locale } from '../i18n/ui';
@@ -55,6 +55,12 @@ export const articles: Article[] = [
     source: { kind: 'public', file: 'public/calling/index.html' },
   },
   {
+    locale: 'en',
+    path: '/blog/churches-and-startups/',
+    datePublished: '2026-04-14',
+    source: { kind: 'page', load: () => import('../pages/blog/churches-and-startups.astro') },
+  },
+  {
     locale: 'de',
     path: '/de/blog/open/',
     datePublished: '2026-12-09',
@@ -71,6 +77,12 @@ export const articles: Article[] = [
     path: '/de/blog/which-rock/',
     datePublished: '2026-10-15',
     source: { kind: 'page', load: () => import('../pages/de/blog/which-rock.astro') },
+  },
+  {
+    locale: 'de',
+    path: '/de/blog/churches-and-startups/',
+    datePublished: '2026-04-14',
+    source: { kind: 'page', load: () => import('../pages/de/blog/churches-and-startups.astro') },
   },
 ];
 
