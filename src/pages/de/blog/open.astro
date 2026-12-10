@@ -19,6 +19,11 @@ const screens = nf.format(library.screens.length);
  <p>Der schnellste Einstieg ist das <a href={`${base}/patterns/giving/#try-give`} hreflang="en">Muster zum Spenden</a>. Es zeigt in einem bedienbaren Handy-Prototyp elf Wege, wie eine Glaubens-App um Geld bitten kann. Die Spanne reicht von einer App, die jede Gabe an die Gemeinde der spendenden Person weiterleitet, über eine offene Kostenaufstellung bis zu Druck und Versprechen, wie sie manche Apps noch einsetzen. Man kann die Perspektive wechseln, etwa zu jemandem, dem das Geld diesen Monat knapp ist, oder zu jemandem, der gerade ein Gebetsanliegen geteilt hat. Dann sieht man, was jede Option mit diesen Menschen macht. Bezahlt wird dabei nichts.</p>
  <p>Alle Muster sind so aufgebaut. Die Optionen stehen nebeneinander auf einem Spektrum. Zu jeder Option gibt es die Apps, in denen sie vorkommt, die Forschung dazu und was sie erleichtert oder erschwert.</p>
 
+ <figure class="open-fig open-spectrum">
+  <a href={`${base}/patterns/giving/`} hreflang="en"><img src={`${base}/assets/editorial/img/essay-open-spectrum.webp`} width="1600" height="656" alt="Das Spektrum zum Thema Spenden: neun der elf Optionen nebeneinander, von „Giving stays with the church“ bis „A badge for giving“, jeweils mit Einordnung, einem Vorteil, einem Nachteil und einer Handy-Ansicht." loading="lazy" /></a>
+  <figcaption>Auf der einen Seite des Spektrums entscheiden die Spendenden, auf der anderen die App. Alle Handyansichten stammen aus dem Prototyp, nicht aus einer echten App.</figcaption>
+ </figure>
+
  <h2>Was es hier gibt</h2>
  <ul>
   <li><strong><a href={`${base}/patterns/`} hreflang="en">{patterns} Gestaltungsmuster</a></strong> zu Bibellesen, Gebet, Gemeinschaft, KI, Angeboten für Kinder und Geld, jedes mit einem funktionierenden Prototyp.</li>
@@ -27,6 +32,18 @@ const screens = nf.format(library.screens.length);
   <li><strong><a href={`${base}/de/building-tools/`}>Werkzeuge für Teams</a></strong>: den <a href={`${base}/missional-canvas/`} hreflang="en">Missional Canvas</a>, um den eigenen Kontext zu erkunden, ein <a href={`${base}/building-tools/worksheet/`} hreflang="en">Arbeitsblatt zu den Prinzipien</a> und eine <a href={`${base}/guides/decision-review/`} hreflang="en">Entscheidungsprüfung</a>.</li>
   <li><strong><a href={`${base}/de/blog/`}>Essays</a></strong>, zum Beispiel <a href={`${base}/de/blog/who-does-the-thinking/`}>Wer denkt hier eigentlich?</a> über KI-Hilfe, Bibelstudium und das, was wir im Glauben nicht aus der Hand geben sollten.</li>
  </ul>
+
+ <figure class="open-fig open-library">
+  <ul>
+   <li><a href={`${base}/screens/shot-753bd68a8291c6811309/`} hreflang="en"><img src={`${base}/assets/app-library/thumbs/shot-753bd68a8291c6811309.webp`} width="420" height="913" alt="Bibelzeit: Markierungsfarben mit je eigener Bedeutung" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-8ea26d282f5b42e2256a/`} hreflang="en"><img src={`${base}/assets/app-library/thumbs/shot-8ea26d282f5b42e2256a.webp`} width="420" height="913" alt="Dwell: Markus 4 im dunklen Lesemodus, ohne Versnummern" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-0e0a276bdbb34c697886/`} hreflang="en"><img src={`${base}/assets/app-library/thumbs/shot-0e0a276bdbb34c697886.webp`} width="420" height="913" alt="Glorify: Aufforderung, die App weiterzuempfehlen und in einer Rangliste aufzusteigen" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-8def31827b082b8f6e93/`} hreflang="en"><img src={`${base}/assets/app-library/thumbs/shot-8def31827b082b8f6e93.webp`} width="420" height="913" alt="Pray As You Go: das Audio-Gebet des Tages über einer Datumsleiste" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-a43be773810987a7ab8b/`} hreflang="en"><img src={`${base}/assets/app-library/thumbs/shot-a43be773810987a7ab8b.webp`} width="420" height="913" alt="Abide: Tracking-Hinweis der App vor der Systemabfrage" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-d6eae86d87b9eb379f92/`} hreflang="en"><img src={`${base}/assets/app-library/thumbs/shot-d6eae86d87b9eb379f92.webp`} width="420" height="913" alt="PrayerMate: Einführung in die Gebetslisten" loading="lazy" /></a></li>
+  </ul>
+  <figcaption>Sechs von {screens} Screenshots der App-Bibliothek: Bibelzeit, Dwell, Glorify, Pray As You Go, Abide und PrayerMate. Zu jedem ist notiert, was er zeigt und zu welchen Mustern er gehört.</figcaption>
+ </figure>
 
  <h2>Für wen die Seite gedacht ist</h2>
  <p>Für Teams in Produkt, Gestaltung und Entwicklung, die Bibel-, Gebets-, Gemeinde- und KI-Apps bauen. Für Leitende in Gemeinden und Werken, die digitale Werkzeuge auswählen oder in Auftrag geben. Und für alle, die fragen, wie Technologie aussehen kann, die dem Glauben dient.</p>
@@ -39,3 +56,15 @@ const screens = nf.format(library.screens.length);
  <p>Wenn Sie selbst in diesem Feld arbeiten, <EmailLink label="schreiben Sie mir" /> gern, woran Sie arbeiten und wo die Muster helfen oder zu kurz greifen.</p>
  <p>Tobias Treppmann</p>
 </ReflectionLayout>
+<style>
+.open-fig{margin:40px 0 44px;max-width:none}
+.open-fig a{display:block}
+.open-fig img{display:block;width:100%;height:auto;border-radius:6px}
+.open-fig figcaption{margin-top:10px;font-size:14px;line-height:1.45;color:var(--color-muted,#4a5a68);max-width:60ch}
+.open-spectrum{overflow-x:auto}
+.open-spectrum img{min-width:640px;border:1px solid #dfe8ee}
+.open-library ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.open-library li{margin:0}
+.open-library img{border:1px solid #dfe8ee;border-radius:10px;aspect-ratio:420/913;object-fit:cover}
+@media(max-width:640px){.open-library ul{grid-template-columns:repeat(3,1fr)}}
+</style>

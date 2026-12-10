@@ -19,6 +19,11 @@ const screens = nf.format(library.screens.length);
  <p>The quickest way in is the <a href={`${base}/patterns/giving/#try-give`}>giving pattern</a>. It puts eleven ways a faith app can ask for money into one working phone: from an app that sends every gift to the giver’s own church, through an open cost ledger, to the pressure and promises some apps still use. Switch between givers, including someone short of money this month and someone who has just shared a prayer request, and see what each option does to them. Nothing is paid.</p>
  <p>Every pattern works the same way. The options sit side by side on a spectrum, each with the apps where it was observed, the research behind it, and what it makes easier and harder.</p>
 
+ <figure class="open-fig open-spectrum">
+  <a href={`${base}/patterns/giving/`}><img src={`${base}/assets/editorial/img/essay-open-spectrum.webp`} width="1600" height="656" alt="The giving spectrum: nine of eleven options in a row, from “Giving stays with the church” to “A badge for giving,” each with its status, one gain, one cost and a phone screen." loading="lazy" /></a>
+  <figcaption>The giving spectrum runs from options where the giver decides to options where the app decides. Every phone shows the working prototype, not a real app.</figcaption>
+ </figure>
+
  <h2>What is here</h2>
  <ul>
   <li><strong><a href={`${base}/patterns/`}>{patterns} design patterns</a></strong> for reading, prayer, community, AI, children and money, each with a working prototype.</li>
@@ -27,6 +32,18 @@ const screens = nf.format(library.screens.length);
   <li><strong><a href={`${base}/building-tools/`}>Tools for teams</a></strong>: the <a href={`${base}/missional-canvas/`}>missional canvas</a> for discerning a context, a <a href={`${base}/building-tools/worksheet/`}>principle worksheet</a> and a <a href={`${base}/guides/decision-review/`}>decision review</a>.</li>
   <li><strong><a href={`${base}/blog/`}>Essays</a></strong>, starting with <a href={`${base}/blog/who-does-the-thinking/`}>Who Does the Thinking?</a> on AI help, Bible study and the parts of faith we shouldn’t hand over.</li>
  </ul>
+
+ <figure class="open-fig open-library">
+  <ul>
+   <li><a href={`${base}/screens/shot-753bd68a8291c6811309/`}><img src={`${base}/assets/app-library/thumbs/shot-753bd68a8291c6811309.webp`} width="420" height="913" alt="A highlight palette in Bibelzeit with a meaning for each color" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-8ea26d282f5b42e2256a/`}><img src={`${base}/assets/app-library/thumbs/shot-8ea26d282f5b42e2256a.webp`} width="420" height="913" alt="Dwell’s dark reader showing Mark 4 without verse numbers" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-0e0a276bdbb34c697886/`}><img src={`${base}/assets/app-library/thumbs/shot-0e0a276bdbb34c697886.webp`} width="420" height="913" alt="Glorify inviting the user to share the app and climb a leaderboard" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-8def31827b082b8f6e93/`}><img src={`${base}/assets/app-library/thumbs/shot-8def31827b082b8f6e93.webp`} width="420" height="913" alt="A daily audio prayer in Pray As You Go above a date carousel" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-a43be773810987a7ab8b/`}><img src={`${base}/assets/app-library/thumbs/shot-a43be773810987a7ab8b.webp`} width="420" height="913" alt="Abide’s own sheet explaining tracking before the system prompt" loading="lazy" /></a></li>
+   <li><a href={`${base}/screens/shot-d6eae86d87b9eb379f92/`}><img src={`${base}/assets/app-library/thumbs/shot-d6eae86d87b9eb379f92.webp`} width="420" height="913" alt="PrayerMate’s introduction to prayer lists" loading="lazy" /></a></li>
+  </ul>
+  <figcaption>Six of the {screens} screens in the app library, from Bibelzeit, Dwell, Glorify, Pray As You Go, Abide and PrayerMate. Each screen is annotated with what it shows and the patterns it informs.</figcaption>
+ </figure>
 
  <h2>Who it is for</h2>
  <p>Product teams, designers and developers building Bible, prayer, church and AI apps. Church and ministry leaders choosing or commissioning digital tools. And anyone asking what faithful technology could look like.</p>
@@ -39,3 +56,15 @@ const screens = nf.format(library.screens.length);
  <p>If you build in this space, <EmailLink label="write to me" /> about what you are working on and where the patterns help or fall short.</p>
  <p>Tobias Treppmann</p>
 </ReflectionLayout>
+<style>
+.open-fig{margin:40px 0 44px;max-width:none}
+.open-fig a{display:block}
+.open-fig img{display:block;width:100%;height:auto;border-radius:6px}
+.open-fig figcaption{margin-top:10px;font-size:14px;line-height:1.45;color:var(--color-muted,#4a5a68);max-width:60ch}
+.open-spectrum{overflow-x:auto}
+.open-spectrum img{min-width:640px;border:1px solid #dfe8ee}
+.open-library ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.open-library li{margin:0}
+.open-library img{border:1px solid #dfe8ee;border-radius:10px;aspect-ratio:420/913;object-fit:cover}
+@media(max-width:640px){.open-library ul{grid-template-columns:repeat(3,1fr)}}
+</style>
