@@ -12,7 +12,7 @@
  },
  "working_example": {
   "url": "https://missional.design/demos/first/",
-  "situation": "Someone has just installed a faith app. Choose what kind of app it is: a Bible reader, a prayer app or an AI companion. Then choose who is arriving: someone curious, someone in a hard night, or someone coming back after years away or after being hurt in a church. Count what each option asks before they reach what they came for, and see where help is. In “Asking for payment”, compare asking for payment up front with asking after a first use."
+  "situation": "Someone has just installed a faith app. Choose what kind of app it is: a Bible reader, a prayer app or an AI companion. Then choose who is arriving: someone curious, someone in a hard night, or someone coming back after years away or after being hurt in a church. Count what each option asks before they reach what they came for, and see where help is: the AI companion, where people write, owes a way to a person; a Bible reader or prayer app with nowhere to write owes no crisis screen. In “Asking for payment”, compare asking for payment up front with asking after a first use."
  },
  "options": [
   {
@@ -34,9 +34,9 @@
    "origin": "Familiar from the Gideon Bible, whose front pages carry “topical indexes to point the reader to what the Bible says about various topics, problems and life situations”. Not observed in this form in an app. The situations, passages and help line are chosen for this example; the TelefonSeelsorge numbers are from its own website, checked 11 October 2026.",
    "gain": "A way in without a reference",
    "cost": "Someone chose the passages",
-   "makes_easier": "A way in for someone without a reference, with help at the top.",
+   "makes_easier": "A way in for someone without a reference; in the AI companion, help at the top.",
    "costs": "Someone chose the passages, and the list can feel like a diagnosis.",
-   "ask_your_team": "Who chose these situations and passages, and what comes first for someone in danger?",
+   "ask_your_team": "Who chose these situations and passages, and, where people can write, what comes first for someone in danger?",
    "still": "https://missional.design/assets/stills/try-first-start.jpg"
   },
   {
@@ -119,7 +119,7 @@
    "gain": "Pays for the work",
    "cost": "Up front, it asks before giving",
    "makes_easier": "Asked after a first use, honestly, it keeps the work going.",
-   "costs": "Asked before anything is given, it turns people away and puts help behind a wall.",
+   "costs": "Asked before anything is given, it turns people away and, in an AI companion, puts help behind a wall.",
    "ask_your_team": "What is free, what costs you money, and does the person know before they pay?",
    "still": "https://missional.design/assets/stills/try-first-pay.jpg"
   }

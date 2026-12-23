@@ -57,9 +57,9 @@
    "provenance": "Leave it out",
    "origin": "Leave the answer out: the app finds matching passages and shows them, with no summary.",
    "gain": "No generated interpretation",
-   "cost": "No answer, and no care",
+   "cost": "No help joining passages",
    "makes_easier": "Nothing is put in the Bible’s mouth. Readers meet the text directly and draw their own conclusions.",
-   "costs": "No help connecting passages or explaining disagreement. A plain search finds words, as a concordance does, and owes no pastoral answer. Where the box invites people to bring their troubles, a word of care helps; this example shows one above the results for sensitive searches.",
+   "costs": "No help connecting passages or explaining disagreement. A plain search finds words, as a concordance does, and owes no pastoral answer. Where the box invites people to bring their troubles, a word of care helps; with the search box set to invite them, this example shows one above the results for sensitive searches.",
    "ask_your_team": "What would a reader lose without the answer, and what would they be spared?",
    "still": "https://missional.design/assets/stills/try-citations-none.jpg"
   }
