@@ -138,8 +138,8 @@
    "text": "Spark Bible asks for notifications before the first verse; Android’s guidance is to ask “in context, when the user starts to interact with the feature that requires it”. Ask when someone sets a reminder."
   },
   {
-   "heading": "Help in a crisis comes before everything",
-   "text": "Someone may open a faith app in a hard night. Keep a way to a person on the first screen, and never put it behind an account, a question, a free-answer limit or a paywall. Offer help, not verses, unless the person asks for Scripture."
+   "heading": "Where people can write, help in a crisis comes first",
+   "text": "Where an app has chat, a companion, counseling, prayer requests or a community, someone may open it in a hard night. Keep a way to a person on the first screen, and never put it behind an account, a question, a free-answer limit or a paywall. Offer help, not verses, unless the person asks for Scripture. A Bible reader or an audio app without these owes no crisis screen."
   },
   {
    "heading": "“No church right now” is an ordinary answer",
@@ -582,7 +582,7 @@
  },
  "decide": {
   "question": "What must someone give before they reach what they came for, and what does it honestly cost you to serve them?",
-  "exercise": "Install your app on a fresh phone and write down every screen, field, prompt and offer before the first verse, prayer or answer. Do it again as someone who types, in the first box they see, that they don’t want to be here anymore. Then write one paragraph, in plain words, telling a new user what is free, what costs money, roughly what it costs you, and why. Would you be glad for them to read it on the first day?",
+  "exercise": "Install your app on a fresh phone and write down every screen, field, prompt and offer before the first verse, prayer or answer. If the app has a chat, a companion or prayer requests, do it again as someone who types there that they don’t want to be here anymore. Then write one paragraph, in plain words, telling a new user what is free, what costs money, roughly what it costs you, and why. Would you be glad for them to read it on the first day?",
   "worksheet": "https://missional.design/guides/decision-review/"
  },
  "earlier_patterns": [],
@@ -692,7 +692,7 @@
    "url": "https://missional.design/examples/sparkbible-last-free-study/",
    "observed": "Captured 27 September 2025 · from embedded image metadata",
    "observation": "Over an AI-generated “Themes - Psalm 23” sheet, a dialog reads “Get Unlimited AI-Enhanced Study Tools!” and “You just used your last free study, but you can unlock more by starting your free trial of Spark Bible Plus!”, with Learn More and Maybe later.",
-   "decision": "A free allowance for AI tools reflects a real cost per answer. Say what each study costs to make, show the allowance before it runs out, and keep crisis help outside any limit.",
+   "decision": "A free allowance for AI tools reflects a real cost per answer. Say what each study costs to make, and show the allowance before it runs out.",
    "limits": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded."
   },
   {

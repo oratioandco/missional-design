@@ -127,7 +127,7 @@
    "key": "ai",
    "name": "Messages about the person",
    "provenance": "Warning case",
-   "origin": "A warning case. Soultime with Friends “discreetly nudges your friends automatically when we think you might need a call”; see the screenshot below. In an audit of companion apps, an average of 37% of replies to a goodbye in five of six apps used guilt, fear-of-missing-out hooks or similar tactics; the sixth used none. The AI messages here are written for this example; they were not observed in a faith app.",
+   "origin": "A warning case in two parts. In an audit of AI companion apps, an average of 37% of replies to a goodbye in five of six apps used guilt, fear-of-missing-out hooks or similar tactics; the sixth used none. The AI messages here are written for this example; they were not observed in a faith app. Separately, Soultime, a meditation app whose friends circle is opt-in and chosen by the person, “discreetly nudges your friends automatically when we think you might need a call”; see the screenshot below.",
    "gain": "Feels personal",
    "cost": "A persona pleads and guesses",
    "makes_easier": "It feels personal, and it brings people back.",
@@ -159,7 +159,7 @@
   },
   {
    "heading": "Keep quiet hours",
-   "text": "Send nothing from late evening to morning unless the person chose it, and when someone opens the app at night, put help within reach."
+   "text": "Send nothing from late evening to morning unless the person chose it. Where the app has chat, a companion or prayer requests, put help within reach when someone opens it at night."
   },
   {
    "heading": "No persona writes first, unless the person set the message",
@@ -624,7 +624,7 @@
    "url": "https://missional.design/examples/soultime-auto-nudge/",
    "observed": "Captured 28 August 2025 · from embedded image metadata",
    "observation": "“Soultime with Friends Settings”: “For many of us reaching out is one of the hardest parts. Soultime with Friends discreetly nudges your friends automatically when we think you might need a call.” “Automatic notifications” is switched on; switching it off means the app asks first.",
-   "decision": "The intention is care, and the mechanism is an inference about someone’s state sent to others by default. Ask every time, and let the person write the words.",
+   "decision": "The intention is care, and the friends are people the person invited. In the captured settings the switch is on, so a guess about how someone is doing goes to them without asking. Say when it is sent, ask every time, and let the person write the words.",
    "limits": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded."
   },
   {

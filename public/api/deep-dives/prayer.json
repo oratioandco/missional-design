@@ -486,7 +486,7 @@
    "url": "https://missional.design/examples/praycom-streak/",
    "observed": "Captured 20 August 2025 · from embedded image metadata",
    "observation": "A gold flame above “1 Days Streak”; the week row shows Sunday to Tuesday crossed out and Wednesday ticked, and the text reads “Complete your daily prayer each day and your streak won’t reset!”.",
-   "decision": "Crossing out days of prayer turns them into failures. Prayer is not something an app can verify; avoid streaks for it altogether.",
+   "decision": "The app promises the streak “won’t reset” with daily prayer, and the week row crosses out the missed days. Crossed-out days of prayer read as failures, and prayer is not something an app can verify. If a streak stays, count days without crossing out the missed ones; for prayer, leaving streaks out is better still.",
    "limits": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded."
   },
   {
@@ -513,7 +513,7 @@
    "url": "https://missional.design/examples/hallow-prayers-counter/",
    "observed": "Captured 19 September 2025 · from embedded image metadata",
    "observation": "Below a “How to Pray · 14 Days on the Power of Prayer” card, the home screen shows “1,111,432,374 Prayers Prayed with Hallow”, with Share and QR Code buttons.",
-   "decision": "A global total presents prayer as a quantity and an app’s achievement. It counts sessions played, not prayers; if a number is shown at all, say what it actually measures.",
+   "decision": "A global total presents prayer as a quantity and an app’s achievement. Hallow does not say what it counts, most likely sessions played; if a number is shown at all, say what it actually measures.",
    "limits": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded."
   }
  ],

@@ -59,7 +59,7 @@
    "gain": "No generated interpretation",
    "cost": "No answer, and no care",
    "makes_easier": "Nothing is put in the Bible’s mouth. Readers meet the text directly and draw their own conclusions.",
-   "costs": "No help connecting passages or explaining disagreement. A plain search can surface texts about divorce to someone who may be unsafe, or Elijah asking to die to someone in crisis, with no word of care and no route to help, unless someone designs that in. This example does: sensitive searches show the same help box above the results.",
+   "costs": "No help connecting passages or explaining disagreement. A plain search finds words, as a concordance does, and owes no pastoral answer. Where the box invites people to bring their troubles, a word of care helps; this example shows one above the results for sensitive searches.",
    "ask_your_team": "What would a reader lose without the answer, and what would they be spared?",
    "still": "https://missional.design/assets/stills/try-citations-none.jpg"
   }
@@ -263,7 +263,7 @@
   },
   {
    "if": "You can’t yet review answers or respond with care",
-   "start_with": "No generated answer: find passages, and add care for sensitive searches"
+   "start_with": "No generated answer: find passages"
   }
  ],
  "pulls_against": [
@@ -371,7 +371,7 @@
    "url": "https://missional.design/examples/sparkbible-last-free-study/",
    "observed": "Captured 27 September 2025 · from embedded image metadata",
    "observation": "Over an AI-generated “Themes - Psalm 23” sheet, a dialog reads “Get Unlimited AI-Enhanced Study Tools!” and “You just used your last free study, but you can unlock more by starting your free trial of Spark Bible Plus!”, with Learn More and Maybe later.",
-   "decision": "A free allowance for AI tools reflects a real cost per answer. Say what each study costs to make, show the allowance before it runs out, and keep crisis help outside any limit.",
+   "decision": "A free allowance for AI tools reflects a real cost per answer. Say what each study costs to make, and show the allowance before it runs out.",
    "limits": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded."
   },
   {
