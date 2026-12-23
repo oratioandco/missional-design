@@ -420,7 +420,7 @@
    "url": "https://missional.design/examples/soultime-health-report/",
    "observed": "Captured 28 August 2025 · from embedded image metadata",
    "observation": "A web report headed with the user’s name (blurred here) and “Your Soultime Emotional and Spiritual Health Report · Full report · 31 Oct, 2022”, with “See how you’ve changed · Retake the Test”. The text invites the reader to read slowly and ponder each section, and says the results built “a tailored course of audio meditations”.",
-   "decision": "Inviting slow, reflective reading is careful. Calling it a health report and inviting retakes to see change frames the soul as something measured; say how the report was produced and what it cannot know.",
+   "decision": "Soultime presents itself as a tool for emotional and spiritual health, and inviting slow, reflective reading is careful. Still, calling it a health report and inviting retakes to see change frames the soul as something measured; say how the report was produced and what it cannot know.",
    "limits": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded."
   },
   {
@@ -456,7 +456,7 @@
    "url": "https://missional.design/examples/soultime-auto-nudge/",
    "observed": "Captured 28 August 2025 · from embedded image metadata",
    "observation": "“Soultime with Friends Settings”: “For many of us reaching out is one of the hardest parts. Soultime with Friends discreetly nudges your friends automatically when we think you might need a call.” “Automatic notifications” is switched on; switching it off means the app asks first.",
-   "decision": "The intention is care, and the mechanism is an inference about someone’s state sent to others by default. Ask every time, and let the person write the words.",
+   "decision": "The intention is care, and the friends are people the person invited. In the captured settings the switch is on, so a guess about how someone is doing goes to them without asking. Say when it is sent, ask every time, and let the person write the words.",
    "limits": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded."
   }
  ],

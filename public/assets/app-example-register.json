@@ -1469,7 +1469,7 @@
     "reviewed": "6 October 2026",
     "source": null,
     "observation": "A gold flame above “1 Days Streak”; the week row shows Sunday to Tuesday crossed out and Wednesday ticked, and the text reads “Complete your daily prayer each day and your streak won’t reset!”.",
-    "decision": "Crossing out days of prayer turns them into failures. Prayer is not something an app can verify; avoid streaks for it altogether.",
+    "decision": "The app promises the streak “won’t reset” with daily prayer, and the week row crosses out the missed days. Crossed-out days of prayer read as failures, and prayer is not something an app can verify. If a streak stays, count days without crossing out the missed ones; for prayer, leaving streaks out is better still.",
     "limit": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded.",
     "patterns": [
       "prayer"
@@ -1511,7 +1511,7 @@
     "reviewed": "6 October 2026",
     "source": null,
     "observation": "“Soultime with Friends Settings” explains: “For many of us reaching out is one of the hardest parts. Soultime with Friends discretely nudges your friends automatically when we think you might need a call.” An “Automatic notifications” switch is on, with the note “Select ‘off’ if you would like us to ask you each time before we send your friends a notification.”",
-    "decision": "Reaching out is hard, and the app tries to help. But an inference about someone’s mood, sent to friends by default, is a disclosure they did not make. Ask each time by default, and say what the friends are told.",
+    "decision": "Reaching out is hard, and the app tries to help: the friends are a circle the person invited, and Soultime promises “We never share your mood data with your friends”. In the captured settings the automatic nudge is on; whether that is the default is not visible here. A nudge still tells friends something the person did not say themselves. Say when it is sent and what the friends are told, and consider asking each time.",
     "limit": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded.",
     "patterns": [
       "sharing-with-a-group",
@@ -2136,7 +2136,7 @@
     "reviewed": "6 October 2026",
     "source": null,
     "observation": "Over an AI-generated “Themes - Psalm 23” sheet, a dialog reads “Get Unlimited AI-Enhanced Study Tools!” and “You just used your last free study, but you can unlock more by starting your free trial of Spark Bible Plus!”, with Learn More and Maybe later.",
-    "decision": "A free allowance for AI tools reflects a real cost per answer. Say what each study costs to make, show the allowance before it runs out, and keep crisis help outside any limit.",
+    "decision": "A free allowance for AI tools reflects a real cost per answer. Say what each study costs to make, and show the allowance before it runs out.",
     "limit": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded.",
     "patterns": [
       "first-use",
@@ -2331,7 +2331,7 @@
     "reviewed": "6 October 2026",
     "source": null,
     "observation": "A web report headed with the user’s name (blurred here) and “Your Soultime Emotional and Spiritual Health Report · Full report · 31 Oct, 2022”, with “See how you’ve changed · Retake the Test”. The text invites the reader to read slowly and ponder each section, and says the results built “a tailored course of audio meditations”.",
-    "decision": "Inviting slow, reflective reading is careful. Calling it a health report and inviting retakes to see change frames the soul as something measured; say how the report was produced and what it cannot know.",
+    "decision": "Soultime presents itself as a tool for emotional and spiritual health, and inviting slow, reflective reading is careful. Still, calling it a health report and inviting retakes to see change frames the soul as something measured; say how the report was produced and what it cannot know.",
     "limit": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded.",
     "patterns": [
       "check-ins-and-assessments"
@@ -2551,7 +2551,7 @@
     "reviewed": "6 October 2026",
     "source": null,
     "observation": "Below a “How to Pray · 14 Days on the Power of Prayer” card, the home screen shows “1,111,432,374 Prayers Prayed with Hallow”, with Share and QR Code buttons.",
-    "decision": "A global total presents prayer as a quantity and an app’s achievement. It counts sessions played, not prayers; if a number is shown at all, say what it actually measures.",
+    "decision": "A global total presents prayer as a quantity and an app’s achievement. Hallow does not say what it counts, most likely sessions played; if a number is shown at all, say what it actually measures.",
     "limit": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded.",
     "patterns": [
       "prayer"
@@ -2595,7 +2595,7 @@
     "reviewed": "6 October 2026",
     "source": null,
     "observation": "“Soultime with Friends Settings”: “For many of us reaching out is one of the hardest parts. Soultime with Friends discreetly nudges your friends automatically when we think you might need a call.” “Automatic notifications” is switched on; switching it off means the app asks first.",
-    "decision": "The intention is care, and the mechanism is an inference about someone’s state sent to others by default. Ask every time, and let the person write the words.",
+    "decision": "The intention is care, and the friends are people the person invited. In the captured settings the switch is on, so a guess about how someone is doing goes to them without asking. Say when it is sent, ask every time, and let the person write the words.",
     "limit": "A still image shows one interface state. Gestures, timing, accessibility, persistence and what happens next were not tested. App version not recorded.",
     "patterns": [
       "notifications",
