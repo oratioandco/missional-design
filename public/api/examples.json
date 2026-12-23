@@ -2247,6 +2247,57 @@
    "deep_dives": [
     "giving"
    ]
+  },
+  {
+   "app": "FORGED",
+   "title": "A switch that quiets the Home display, with progress kept",
+   "slug": "forged-show-knight-setting",
+   "url": "https://missional.design/examples/forged-show-knight-setting/",
+   "image": "/assets/examples/forged-show-knight-setting.jpg",
+   "app_profile": null,
+   "screen": null,
+   "platform": "iOS app · iPhone 16 Pro Max",
+   "observed": "Captured 17 December 2026 · on the editor’s phone with WebDriverAgent",
+   "observation": "In Settings, under Sound & touch, a switch reads “Show Knight, Bastion & rank”. The note below it says: “Off keeps a calm, plain program. Your progress is still saved and returns when you switch it back on. Prayer and protocols are always silent.”",
+   "decision": "Separating what Home shows from what someone has earned lets them quiet the display without losing their record. Say plainly that progress is kept, as this note does, so switching the display off doesn’t feel like giving something up.",
+   "limits": "Captured on Day 1 of a new season, so little had been earned yet. With the display on, the Knight, Bastion stones and armor fill in over the 90-day season, and most of that progression is in the paid tier. After one missed day the earned stone and armor stayed; a Grace Day banked on Day 1 covered the gap. A missed day with no Grace Day banked was not tested.",
+   "deep_dives": [
+    "progress-and-streaks"
+   ]
+  },
+  {
+   "app": "FORGED",
+   "title": "Home with the Knight, rank and flame count hidden",
+   "slug": "forged-home-plain",
+   "url": "https://missional.design/examples/forged-home-plain/",
+   "image": "/assets/examples/forged-home-plain.jpg",
+   "app_profile": null,
+   "screen": null,
+   "platform": "iOS app · iPhone 16 Pro Max",
+   "observed": "Captured 17 December 2026 · on the editor’s phone with WebDriverAgent",
+   "observation": "With the switch off, Home shows a “0/3 Today” ring where the Knight on the anvil was. The rank shield, flame count, Forge Chest and rank card are gone; Body, Mind and Spirit, the phase bar and “Day 7 · Belt of Truth” stay. The Knight tab in the bottom bar still opens the Knight with its rank.",
+   "decision": "A calm Home can keep the day’s tasks and the season’s direction while dropping the rewards. Say where the record still appears, here the Knight tab, so hiding it on Home isn’t mistaken for switching it off.",
+   "limits": "Captured on Day 1 of a new season, so little had been earned yet. With the display on, the Knight, Bastion stones and armor fill in over the 90-day season, and most of that progression is in the paid tier. After one missed day the earned stone and armor stayed; a Grace Day banked on Day 1 covered the gap. A missed day with no Grace Day banked was not tested.",
+   "deep_dives": [
+    "progress-and-streaks"
+   ]
+  },
+  {
+   "app": "FORGED",
+   "title": "Coming back after a missed day: “Grace held the wall last night.”",
+   "slug": "forged-grace-held",
+   "url": "https://missional.design/examples/forged-grace-held/",
+   "image": "/assets/examples/forged-grace-held.jpg",
+   "app_profile": null,
+   "screen": null,
+   "platform": "iOS app · iPhone 16 Pro Max",
+   "observed": "Captured 19 December 2026 · on the editor’s phone with WebDriverAgent",
+   "observation": "Day 1 was completed and the app was not opened the next day. On Day 3, Home opens with a dismissible banner that reads “Grace held the wall last night.” Below it, the Knight still wears the armor earned on Day 1. The flame count still reads 1; the Journey shows 1 of 90 stones set. The day’s Body, Mind and Spirit are ready as usual, with nothing asking to make up the missed day.",
+   "decision": "Meeting someone with grace instead of a broken count makes coming back easy. Spending a banked Grace Day automatically, and saying so in one line, keeps the record honest without asking for an explanation.",
+   "limits": "One missed day, in the paid tier, with a Grace Day banked from the first day’s chest. A missed day with no Grace Day banked, several missed days, and the free tier were not tested. The evening before, a notification read “One stone left: You’ll sleep better with the stone set. You know it.” That notification is not in this image.",
+   "deep_dives": [
+    "progress-and-streaks"
+   ]
   }
  ],
  "licence": {
